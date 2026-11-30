@@ -6,7 +6,7 @@
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 106,
-    "fetched_at": "2026-11-29T14:14:25.216928+00:00"
+    "fetched_at": "2026-11-30T16:54:09.745894+00:00"
   },
   "models": [
     {
@@ -17,7 +17,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1351,
+      "elo": 1349,
       "ci_95": 19,
       "ci95_range": "-19/+19"
     },
@@ -29,7 +29,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1344,
+      "elo": 1345,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -41,7 +41,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1341,
+      "elo": 1340,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -53,7 +53,7 @@
         "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
         "name": "StepFun"
       },
-      "elo": 1309,
+      "elo": 1310,
       "ci_95": 16,
       "ci95_range": "-16/+16"
     },
@@ -94,18 +94,6 @@
       "ci95_range": "-12/+12"
     },
     {
-      "id": "7cb7b052-fd60-41ca-b718-b298f4ebf5a0",
-      "name": "Lightning V3.1 Pro (Oct 2026)",
-      "slug": "lightning-v3-1-pro-oct-2026",
-      "creator": {
-        "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
-        "name": "Smallest.ai"
-      },
-      "elo": 1280,
-      "ci_95": 14,
-      "ci95_range": "-14/+14"
-    },
-    {
       "id": "93cb64af-01fd-4f98-bec7-4f70c6c07abb",
       "name": "Fish Audio Drama 3",
       "slug": "drama3",
@@ -116,6 +104,18 @@
       "elo": 1280,
       "ci_95": 15,
       "ci95_range": "-15/+15"
+    },
+    {
+      "id": "7cb7b052-fd60-41ca-b718-b298f4ebf5a0",
+      "name": "Lightning V3.1 Pro (Oct 2026)",
+      "slug": "lightning-v3-1-pro-oct-2026",
+      "creator": {
+        "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
+        "name": "Smallest.ai"
+      },
+      "elo": 1279,
+      "ci_95": 14,
+      "ci95_range": "-14/+14"
     },
     {
       "id": "359b0666-ac70-4eb2-9804-c2bd02e06f9a",
@@ -190,18 +190,6 @@
       "ci95_range": "-12/+12"
     },
     {
-      "id": "2921a8a0-35f6-483d-b183-0c8a1c8bab30",
-      "name": "v3 Conversational",
-      "slug": "mitty",
-      "creator": {
-        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
-        "name": "ElevenLabs"
-      },
-      "elo": 1220,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "abed0fa5-3a5e-4346-8559-5c9090924546",
       "name": "Gemini 3.1 Flash TTS",
       "slug": "gemini-3-1-tts",
@@ -214,6 +202,18 @@
       "ci95_range": "-10/+10"
     },
     {
+      "id": "2921a8a0-35f6-483d-b183-0c8a1c8bab30",
+      "name": "v3 Conversational",
+      "slug": "mitty",
+      "creator": {
+        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
+        "name": "ElevenLabs"
+      },
+      "elo": 1219,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
+    },
+    {
       "id": "bd4e5333-0162-46b3-9e16-4f61159eec6a",
       "name": "Realtime TTS-2 Flash",
       "slug": "realtime-tts-2-flash-research-preview",
@@ -221,7 +221,7 @@
         "id": "3aab6d2e-04b0-43ee-996f-d8ef76ac3232",
         "name": "Inworld"
       },
-      "elo": 1217,
+      "elo": 1216,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -245,7 +245,7 @@
         "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
         "name": "Mistral"
       },
-      "elo": 1212,
+      "elo": 1211,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -305,7 +305,7 @@
         "id": "2ec53bc5-5f0a-4614-b05b-ddefb9c5d4a5",
         "name": "Soniox"
       },
-      "elo": 1181,
+      "elo": 1182,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -473,7 +473,7 @@
         "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
         "name": "async"
       },
-      "elo": 1134,
+      "elo": 1133,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -485,7 +485,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1126,
+      "elo": 1127,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -497,7 +497,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1126,
+      "elo": 1125,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -509,7 +509,7 @@
         "id": "2f5ee776-6f01-4c17-8ce2-335e235f45f8",
         "name": "Rime"
       },
-      "elo": 1119,
+      "elo": 1120,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -557,7 +557,7 @@
         "id": "a7dece53-2775-474b-8a96-8be0a1e0ea38",
         "name": "Gradium"
       },
-      "elo": 1107,
+      "elo": 1108,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -646,24 +646,24 @@
       "ci95_range": "-10/+10"
     },
     {
-      "id": "953aeced-7f15-4a02-a2f5-3c9cfccbbb39",
-      "name": "Speech-02-Turbo",
-      "slug": "speech-02-turbo",
-      "creator": {
-        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
-        "name": "MiniMax"
-      },
-      "elo": 1089,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "6d2c7daa-7585-4b85-b1db-239c1c29b9a3",
       "name": "Speech 2.6",
       "slug": "speech-2-6",
       "creator": {
         "id": "c00228db-bdc5-4af4-85ac-44d760b35279",
         "name": "Hithink"
+      },
+      "elo": 1090,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
+    },
+    {
+      "id": "953aeced-7f15-4a02-a2f5-3c9cfccbbb39",
+      "name": "Speech-02-Turbo",
+      "slug": "speech-02-turbo",
+      "creator": {
+        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+        "name": "MiniMax"
       },
       "elo": 1089,
       "ci_95": 11,
@@ -689,7 +689,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1084,
+      "elo": 1085,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -749,7 +749,7 @@
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
       },
-      "elo": 1071,
+      "elo": 1070,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -809,7 +809,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1063,
+      "elo": 1062,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -858,8 +858,8 @@
         "name": "Rime"
       },
       "elo": 1053,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
+      "ci_95": 12,
+      "ci95_range": "-12/+12"
     },
     {
       "id": "77d660c1-f881-41ab-9982-167e09938218",
@@ -941,7 +941,7 @@
         "id": "a6194e19-3b44-47d8-97b8-7eb2564c5b91",
         "name": "Hume AI"
       },
-      "elo": 1039,
+      "elo": 1038,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -1025,7 +1025,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1028,
+      "elo": 1026,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -1061,7 +1061,7 @@
         "id": "bf5e5871-bb86-4c30-8485-681169debc31",
         "name": "Krafton"
       },
-      "elo": 1008,
+      "elo": 1007,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -1097,7 +1097,7 @@
         "id": "4a331525-1ba3-4722-b939-f3191c168ece",
         "name": "OpenVoice"
       },
-      "elo": 957,
+      "elo": 955,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -1162,18 +1162,6 @@
       "ci95_range": "-13/+13"
     },
     {
-      "id": "f2f2989e-69d1-4b1c-a419-ee316e6c1c3d",
-      "name": "XTTS v2",
-      "slug": "xtts-v2",
-      "creator": {
-        "id": "40cc2505-fa7e-428a-aeca-2c53b5589f07",
-        "name": "Coqui"
-      },
-      "elo": 918,
-      "ci_95": 15,
-      "ci95_range": "-15/+15"
-    },
-    {
       "id": "16ad3e89-cc78-4478-a5a0-a048b5c72cfb",
       "name": "WaveNet",
       "slug": "wavenet",
@@ -1184,6 +1172,18 @@
       "elo": 917,
       "ci_95": 12,
       "ci95_range": "-12/+12"
+    },
+    {
+      "id": "f2f2989e-69d1-4b1c-a419-ee316e6c1c3d",
+      "name": "XTTS v2",
+      "slug": "xtts-v2",
+      "creator": {
+        "id": "40cc2505-fa7e-428a-aeca-2c53b5589f07",
+        "name": "Coqui"
+      },
+      "elo": 917,
+      "ci_95": 15,
+      "ci95_range": "-15/+15"
     },
     {
       "id": "5d922a1e-af77-4dae-adb4-7428dd634d5a",
@@ -1222,18 +1222,6 @@
       "ci95_range": "-12/+12"
     },
     {
-      "id": "3b322e37-a016-4b2e-aacb-1aef8df00829",
-      "name": "StyleTTS 2",
-      "slug": "styletts-2",
-      "creator": {
-        "id": "26d4eeda-75bd-48e2-ac45-543879b9a9de",
-        "name": "StyleTTS "
-      },
-      "elo": 888,
-      "ci_95": 15,
-      "ci95_range": "-15/+15"
-    },
-    {
       "id": "7efc9790-17f6-44a5-8b4f-897deaeb0088",
       "name": "Standard",
       "slug": "standard",
@@ -1244,6 +1232,18 @@
       "elo": 887,
       "ci_95": 13,
       "ci95_range": "-13/+13"
+    },
+    {
+      "id": "3b322e37-a016-4b2e-aacb-1aef8df00829",
+      "name": "StyleTTS 2",
+      "slug": "styletts-2",
+      "creator": {
+        "id": "26d4eeda-75bd-48e2-ac45-543879b9a9de",
+        "name": "StyleTTS "
+      },
+      "elo": 887,
+      "ci_95": 15,
+      "ci95_range": "-15/+15"
     },
     {
       "id": "e48743dc-d44e-491b-810f-654756e08508",
