@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free](https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free)
-- Fetched at: 2026-12-03T04:59:37.388180+00:00
-- Model count: 107
+- Fetched at: 2026-12-04T05:56:29.258608+00:00
+- Model count: 108
 
 > Generated from `internal/text-to-speech.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -53,6 +53,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 365ea52f-0abb-4d28-a292-3d77e32fe468 | Speech 2.6 Turbo | speech-2.6-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1127 | 10 | -10/+10 |
 | 0b68ecd2-8ad5-4035-bafc-e76e61bb536b | Speech 2.6 HD | speech-2.6-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1125 | 10 | -10/+10 |
 | 4d22c37d-8a05-4865-a7a4-9f3b3b6f8249 | Coda v2 | rime-coda-v2 | 2f5ee776-6f01-4c17-8ce2-335e235f45f8 | Rime | 1120 | 13 | -13/+13 |
+| ae30f7ac-a820-4e67-beb1-93d50b5985bf | SILMA TTS v2 | silma-tts-v2 | de9fca17-0f5d-4dbe-9ce3-1cb835a3721d | SILMA AI | 1118 | 13 | -13/+13 |
 | fd453d8f-75f5-45b4-84ba-47cfd5ca2a93 | Simba 3.0 | simba-3-0 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1113 | 11 | -11/+11 |
 | 06b8f3e3-e4fe-4cf7-9774-30816972bb59 | Chatterbox HD | chatterbox-hd | cca8a754-6c73-4b9f-aaad-aa10f0adb8e4 | Resemble AI | 1113 | 11 | -11/+11 |
 | 4a2776b8-a0c6-42f2-8ebe-db364f1ddf13 | TTS-1 HD | tts-1-hd | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1109 | 11 | -11/+11 |

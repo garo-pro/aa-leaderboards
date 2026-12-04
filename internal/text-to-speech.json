@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free",
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 107,
-    "fetched_at": "2026-12-03T04:59:37.388180+00:00"
+    "model_count": 108,
+    "fetched_at": "2026-12-04T05:56:29.258608+00:00"
   },
   "models": [
     {
@@ -522,6 +522,18 @@
         "name": "Rime"
       },
       "elo": 1120,
+      "ci_95": 13,
+      "ci95_range": "-13/+13"
+    },
+    {
+      "id": "ae30f7ac-a820-4e67-beb1-93d50b5985bf",
+      "name": "SILMA TTS v2",
+      "slug": "silma-tts-v2",
+      "creator": {
+        "id": "de9fca17-0f5d-4dbe-9ce3-1cb835a3721d",
+        "name": "SILMA AI"
+      },
+      "elo": 1118,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },

@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-image/models/free",
     "source_description": "Text-to-image arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 118,
-    "fetched_at": "2026-12-03T04:59:37.388180+00:00"
+    "model_count": 120,
+    "fetched_at": "2026-12-04T05:56:29.258608+00:00"
   },
   "models": [
     {
@@ -80,6 +80,30 @@
       "elo": 1195,
       "ci_95": 11,
       "ci95_range": "-11/+11"
+    },
+    {
+      "id": "b0751958-4d0b-4fda-a056-efeb47fa076d",
+      "name": "FLUX 3.1 Image (Quality)",
+      "slug": "flux-3-1-image-quality",
+      "creator": {
+        "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
+        "name": "Black Forest Labs"
+      },
+      "elo": 1185,
+      "ci_95": 12,
+      "ci95_range": "-12/+12"
+    },
+    {
+      "id": "9d1bf57a-e701-4583-963a-81d0146e0a99",
+      "name": "FLUX 3.1 Image (Fast)",
+      "slug": "flux-3-1-image-fast",
+      "creator": {
+        "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
+        "name": "Black Forest Labs"
+      },
+      "elo": 1184,
+      "ci_95": 12,
+      "ci95_range": "-12/+12"
     },
     {
       "id": "c1c59bcb-5836-4bd0-aac8-09fdee960eec",
