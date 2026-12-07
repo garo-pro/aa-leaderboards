@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free",
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 108,
-    "fetched_at": "2026-12-06T14:24:15.185305+00:00"
+    "model_count": 109,
+    "fetched_at": "2026-12-07T16:58:29.590991+00:00"
   },
   "models": [
     {
@@ -418,18 +418,6 @@
       "ci95_range": "-11/+11"
     },
     {
-      "id": "59719e55-ec01-44c4-8c40-8ec20242520d",
-      "name": "Azure HD 2.5",
-      "slug": "azure-hd-2-5",
-      "creator": {
-        "id": "ef5ce458-9986-4652-915a-e31fac5506b0",
-        "name": "Microsoft"
-      },
-      "elo": 1154,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "06e8b0ac-d729-4e81-a9d9-bf5730451311",
       "name": "Falcon 2.1",
       "slug": "falcon-2.1",
@@ -440,6 +428,18 @@
       "elo": 1154,
       "ci_95": 14,
       "ci95_range": "-14/+14"
+    },
+    {
+      "id": "59719e55-ec01-44c4-8c40-8ec20242520d",
+      "name": "Azure HD 2.5",
+      "slug": "azure-hd-2-5",
+      "creator": {
+        "id": "ef5ce458-9986-4652-915a-e31fac5506b0",
+        "name": "Microsoft"
+      },
+      "elo": 1154,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
     },
     {
       "id": "827b69bd-3c20-415c-b5cd-9228e439c326",
@@ -488,6 +488,18 @@
       "elo": 1135,
       "ci_95": 11,
       "ci95_range": "-11/+11"
+    },
+    {
+      "id": "dcf9eb55-0ddc-43b8-a990-bf89ebd4da75",
+      "name": "Pearl TTS v2 Flash",
+      "slug": "pearl-tts-v2-flash",
+      "creator": {
+        "id": "5f005a90-5f39-4c82-8daf-4039e44384bf",
+        "name": "NLPearl"
+      },
+      "elo": 1132,
+      "ci_95": 16,
+      "ci95_range": "-16/+16"
     },
     {
       "id": "365ea52f-0abb-4d28-a292-3d77e32fe468",
@@ -634,24 +646,24 @@
       "ci95_range": "-10/+10"
     },
     {
-      "id": "46730007-0d7b-4395-8077-2b5104ea79b0",
-      "name": "OpenAudio S1",
-      "slug": "openaudio-s1",
-      "creator": {
-        "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
-        "name": "Fish Audio"
-      },
-      "elo": 1094,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "b424cd2e-abb9-4131-8f47-7731bdbff455",
       "name": "Voxtral TTS",
       "slug": "voxtral-tts",
       "creator": {
         "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
         "name": "Mistral"
+      },
+      "elo": 1094,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
+    },
+    {
+      "id": "46730007-0d7b-4395-8077-2b5104ea79b0",
+      "name": "OpenAudio S1",
+      "slug": "openaudio-s1",
+      "creator": {
+        "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
+        "name": "Fish Audio"
       },
       "elo": 1094,
       "ci_95": 11,
@@ -670,18 +682,6 @@
       "ci95_range": "-10/+10"
     },
     {
-      "id": "78588185-b188-46fb-8d06-c06f52009715",
-      "name": "TTS-1",
-      "slug": "tts-1",
-      "creator": {
-        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
-        "name": "OpenAI"
-      },
-      "elo": 1089,
-      "ci_95": 10,
-      "ci95_range": "-10/+10"
-    },
-    {
       "id": "953aeced-7f15-4a02-a2f5-3c9cfccbbb39",
       "name": "Speech-02-Turbo",
       "slug": "speech-02-turbo",
@@ -692,6 +692,18 @@
       "elo": 1089,
       "ci_95": 11,
       "ci95_range": "-11/+11"
+    },
+    {
+      "id": "78588185-b188-46fb-8d06-c06f52009715",
+      "name": "TTS-1",
+      "slug": "tts-1",
+      "creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "elo": 1089,
+      "ci_95": 10,
+      "ci95_range": "-10/+10"
     },
     {
       "id": "6d2c7daa-7585-4b85-b1db-239c1c29b9a3",
@@ -730,18 +742,6 @@
       "ci95_range": "-11/+11"
     },
     {
-      "id": "cccb3742-da05-4447-910c-43a5d3eda5b7",
-      "name": "Flash v2.5",
-      "slug": "flash-v2-5",
-      "creator": {
-        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
-        "name": "ElevenLabs"
-      },
-      "elo": 1075,
-      "ci_95": 10,
-      "ci95_range": "-10/+10"
-    },
-    {
       "id": "02265a20-67bc-4892-89d0-f54545b6b4a1",
       "name": "Studio",
       "slug": "studio",
@@ -752,6 +752,18 @@
       "elo": 1075,
       "ci_95": 11,
       "ci95_range": "-11/+11"
+    },
+    {
+      "id": "cccb3742-da05-4447-910c-43a5d3eda5b7",
+      "name": "Flash v2.5",
+      "slug": "flash-v2-5",
+      "creator": {
+        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
+        "name": "ElevenLabs"
+      },
+      "elo": 1075,
+      "ci_95": 10,
+      "ci95_range": "-10/+10"
     },
     {
       "id": "0707d10e-e111-484c-8fd5-5dbb0a78029e",
@@ -838,18 +850,6 @@
       "ci95_range": "-11/+11"
     },
     {
-      "id": "6de03a42-66ce-484a-9c01-95fe9b4d7422",
-      "name": "Kokoro 82M v1.0",
-      "slug": "kokoro-82m-v1-0",
-      "creator": {
-        "id": "7aef44e5-4337-4f96-afc5-ceb076e18afb",
-        "name": "Kokoro"
-      },
-      "elo": 1060,
-      "ci_95": 10,
-      "ci95_range": "-10/+10"
-    },
-    {
       "id": "b4a9f921-ae13-4c12-b907-6e9c6bedaf58",
       "name": "Octave 2",
       "slug": "ocateve-2",
@@ -860,6 +860,18 @@
       "elo": 1060,
       "ci_95": 11,
       "ci95_range": "-11/+11"
+    },
+    {
+      "id": "6de03a42-66ce-484a-9c01-95fe9b4d7422",
+      "name": "Kokoro 82M v1.0",
+      "slug": "kokoro-82m-v1-0",
+      "creator": {
+        "id": "7aef44e5-4337-4f96-afc5-ceb076e18afb",
+        "name": "Kokoro"
+      },
+      "elo": 1060,
+      "ci_95": 10,
+      "ci95_range": "-10/+10"
     },
     {
       "id": "5d986332-116b-470b-84d4-4d9bf33cc7a9",
@@ -934,18 +946,6 @@
       "ci95_range": "-12/+12"
     },
     {
-      "id": "765fd2b5-acb4-490f-a402-eaad710f23e1",
-      "name": "Async Flash v1.0",
-      "slug": "asyncflow-v2",
-      "creator": {
-        "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
-        "name": "async"
-      },
-      "elo": 1044,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "226b8eae-c73f-4f81-a454-243d7e048043",
       "name": "OpenAudio S1 Mini",
       "slug": "openaudio-s1-mini",
@@ -956,6 +956,18 @@
       "elo": 1044,
       "ci_95": 20,
       "ci95_range": "-20/+20"
+    },
+    {
+      "id": "765fd2b5-acb4-490f-a402-eaad710f23e1",
+      "name": "Async Flash v1.0",
+      "slug": "asyncflow-v2",
+      "creator": {
+        "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
+        "name": "async"
+      },
+      "elo": 1044,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
     },
     {
       "id": "2e9ecf4e-7aca-41ac-9436-a5c0c5664fe0",
@@ -1186,18 +1198,6 @@
       "ci95_range": "-13/+13"
     },
     {
-      "id": "16ad3e89-cc78-4478-a5a0-a048b5c72cfb",
-      "name": "WaveNet",
-      "slug": "wavenet",
-      "creator": {
-        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
-        "name": "Google"
-      },
-      "elo": 917,
-      "ci_95": 12,
-      "ci95_range": "-12/+12"
-    },
-    {
       "id": "f2f2989e-69d1-4b1c-a419-ee316e6c1c3d",
       "name": "XTTS v2",
       "slug": "xtts-v2",
@@ -1208,6 +1208,18 @@
       "elo": 917,
       "ci_95": 15,
       "ci95_range": "-15/+15"
+    },
+    {
+      "id": "16ad3e89-cc78-4478-a5a0-a048b5c72cfb",
+      "name": "WaveNet",
+      "slug": "wavenet",
+      "creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "elo": 917,
+      "ci_95": 12,
+      "ci95_range": "-12/+12"
     },
     {
       "id": "5d922a1e-af77-4dae-adb4-7428dd634d5a",
