@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-10T20:52:15.910253+00:00",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T21:57:06.094382+00:00",
   "source": "https://artificialanalysis.ai/data-api",
   "source_type": "official_api_free_tier",
   "parser_version": "official-api-v1",
   "endpoints": {
     "llms": {
-      "model_count": 789,
+      "model_count": 799,
       "source_type": "official_api_free_tier",
       "source_url": "https://artificialanalysis.ai/api/v2/language/models/free"
     },
     "text-to-image": {
-      "model_count": 121,
+      "model_count": 87,
       "source_type": "official_api_free_tier",
       "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-image/models/free"
     },
     "image-editing": {
-      "model_count": 90,
+      "model_count": 62,
       "source_type": "official_api_free_tier",
       "source_url": "https://artificialanalysis.ai/api/v2/media/image-editing/models/free"
     },

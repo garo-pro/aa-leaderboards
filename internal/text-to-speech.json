@@ -6,7 +6,7 @@
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 110,
-    "fetched_at": "2026-12-10T20:52:15.910253+00:00"
+    "fetched_at": "2026-12-11T21:57:06.094382+00:00"
   },
   "models": [
     {
@@ -29,7 +29,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1347,
+      "elo": 1346,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -125,7 +125,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1281,
+      "elo": 1280,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -161,7 +161,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1266,
+      "elo": 1265,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -209,7 +209,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1220,
+      "elo": 1219,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -245,7 +245,7 @@
         "id": "3aab6d2e-04b0-43ee-996f-d8ef76ac3232",
         "name": "Inworld"
       },
-      "elo": 1215,
+      "elo": 1214,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -437,7 +437,7 @@
         "id": "b4f8bea1-3777-4cfb-a062-0487d3ea1de6",
         "name": "Murf AI"
       },
-      "elo": 1152,
+      "elo": 1153,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -485,7 +485,7 @@
         "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
         "name": "async"
       },
-      "elo": 1135,
+      "elo": 1134,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -545,7 +545,7 @@
         "id": "de9fca17-0f5d-4dbe-9ce3-1cb835a3721d",
         "name": "SILMA AI"
       },
-      "elo": 1113,
+      "elo": 1112,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -593,7 +593,7 @@
         "id": "a7dece53-2775-474b-8a96-8be0a1e0ea38",
         "name": "Gradium"
       },
-      "elo": 1105,
+      "elo": 1104,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -965,7 +965,7 @@
         "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
         "name": "async"
       },
-      "elo": 1042,
+      "elo": 1041,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -1013,7 +1013,7 @@
         "id": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
         "name": "Amazon"
       },
-      "elo": 1034,
+      "elo": 1033,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -1049,7 +1049,7 @@
         "id": "3ab10c2e-eaa1-472e-b59c-d79818a52469",
         "name": "Bland AI"
       },
-      "elo": 1031,
+      "elo": 1030,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },

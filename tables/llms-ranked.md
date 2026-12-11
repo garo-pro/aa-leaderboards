@@ -2,8 +2,8 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-- Fetched at: 2026-12-10T20:52:15.910253+00:00
-- Model count: 98
+- Fetched at: 2026-12-11T21:57:06.094382+00:00
+- Model count: 100
 
 Models with an Intelligence Index, sorted by it. Variants of the same model (effort levels) are collapsed to the highest-scoring one.
 
@@ -11,104 +11,106 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 
 | rank | model | creator | intelligence | coding | agentic | $/1M in | $/1M out | tokens/s | release_date |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Claude Fable 5.2 (Max, Default Fallback) | Anthropic | 65 |  |  | 8 | 40 | 93 | 2026-11-09 |
-| 2 | Gemini 4 Neon (Xhigh) | Google | 62 |  |  | 3 | 15 | 137 | 2026-11-18 |
-| 3 | GPT-6.2 Astra (Xhigh) | OpenAI | 62 |  |  | 8 | 40 | 38 | 2026-11-17 |
-| 4 | Gemini 4 Carbon (High) | Google | 60 |  |  | 4 | 20 | 104 | 2026-10-28 |
-| 5 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 59 |  |  | 4 | 20 | 96 | 2026-09-22 |
-| 6 | GPT-6 Astra (Max) | OpenAI | 57 |  |  | 10 | 50 | 51 | 2026-09-03 |
-| 7 | GPT-6.2 Sol (Max) | OpenAI | 57 |  |  | 2 | 10 | 70 | 2026-11-17 |
-| 8 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 55 |  |  | 2 | 10 | 130 | 2026-09-28 |
-| 9 | GPT-6.1 Sol (Max) | OpenAI | 55 |  |  | 2 | 10 | 52 | 2026-09-29 |
-| 10 | Gemini 4 Hydrogen (Xhigh) | Google | 54 |  |  | 1.5 | 7.5 | 239 | 2026-11-12 |
-| 11 | GPT-6.1 Terra (Max) | OpenAI | 51 |  |  | 1 | 5 | 86 | 2026-10-26 |
-| 12 | Gemini 4 Argon (High) | Google | 51 |  |  | 4 | 20 | 74 | 2026-09-30 |
-| 13 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 50 |  |  | 10 | 50 | 59 | 2026-09-01 |
-| 14 | Muse Wonder Full (Max) | Meta | 50 |  |  |  |  |  | 2026-10-12 |
-| 15 | MiniMax-M4 (Max) | MiniMax | 47 |  |  | 0.8 | 3.1 | 76 | 2026-12-03 |
-| 16 | Kimi K3.1 Pro | Kimi | 47 |  |  | 2 | 10 | 29 | 2026-10-23 |
-| 17 | Muse Wonder (Max) | Meta | 44 |  |  | 4 | 20 | 111 | 2026-10-12 |
-| 18 | Claude Opus 5 (Max) | Anthropic | 44 |  |  | 5 | 25 | 51 | 2026-07-24 |
-| 19 | GPT-6 Sol (Max) | OpenAI | 44 |  |  | 2 | 10 | 132 | 2026-09-22 |
-| 20 | Qwen4 Max | Alibaba | 43 |  |  | 1.5 | 4.5 | 87 | 2026-11-16 |
-| 21 | GLM-5.4 (Max) | Z AI | 42 |  |  | 1.4 | 4.4 | 104 | 2026-12-02 |
-| 22 | Muse Ember 1.1 (Max) | Meta | 41 |  |  | 0.07 | 0.35 | 357 | 2026-12-08 |
-| 23 | Step 5 | StepFun | 40 |  |  | 1 | 2.7 | 141 | 2026-11-30 |
-| 24 | Amazon Ergo | Amazon | 38 |  |  | 1 | 3 | 433 | 2026-12-01 |
-| 25 | Claude Haiku 5.5 (Max) | Anthropic | 37 |  |  | 0.1 | 0.5 | 229 | 2026-10-07 |
-| 26 | Muse Spark 1.3 (Max) | Meta | 37 |  |  | 1.25 | 4.25 | 153 | 2026-09-02 |
-| 27 | Muse Ember (Max) | Meta | 36 |  |  | 0.1 | 0.5 | 374 | 2026-11-09 |
-| 28 | Grok 4.7 (High) | SpaceXAI | 35 |  |  | 2 | 6 | 100 | 2026-09-21 |
-| 29 | Tencent Hy4 | Tencent | 35 |  |  | 0.83 | 2.5 | 107 | 2026-11-03 |
-| 30 | Qwen3.8 Max (0902) | Alibaba | 34 |  |  | 2 | 6 | 43 | 2026-09-02 |
-| 31 | Ling 3.2 Flash | InclusionAI | 33 |  |  | 0.075 | 0.22 | 113 | 2026-12-05 |
-| 32 | DeepSeek V4.1 Flash 1017 (Max) | DeepSeek | 32 |  |  | 0.3 | 1.2 | 202 | 2026-10-17 |
-| 33 | GPT-5.6 Terra (Max) | OpenAI | 32 |  |  | 2 | 12 | 105 | 2026-07-09 |
-| 34 | GLM-5.3 (Max) | Z AI | 32 |  |  | 1.4 | 4.4 | 93 | 2026-08-18 |
-| 35 | ERNIE 5.5 Flash Preview | Baidu | 31 |  |  | 0.28 | 1.13 | 238 | 2026-11-23 |
-| 36 | Gemini 3.8 Flash (High) | Google | 31 |  |  | 0.75 | 3.75 | 120 | 2026-09-02 |
-| 37 | Grok 4.6 (Xhigh) | SpaceXAI | 31 |  |  | 2 | 6 | 91 | 2026-08-12 |
-| 38 | Inkling 2 Small | Thinking Machines | 31 |  |  | 0.3 | 1 | 116 | 2026-11-05 |
-| 39 | MiMo-V2.6-Pro | Xiaomi | 30 |  |  | 0.43 | 0.87 | 44 | 2026-09-21 |
-| 40 | Ling 3.1 Flash 1019 | InclusionAI | 30 |  |  | 0.3 | 0.9 |  | 2026-10-22 |
-| 41 | Step 5 Preview | StepFun | 29 |  |  | 1 | 2.7 | 113 | 2026-09-18 |
-| 42 | MiniMax-M3.1-Flash | MiniMax | 29 |  |  | 0.15 | 0.6 | 102 | 2026-10-19 |
-| 43 | GLM-5.3-Flash (Max) | Z AI | 28 |  |  | 0.15 | 0.5 | 62 | 2026-08-26 |
-| 44 | GPT-6 Luna (Max) | OpenAI | 28 |  |  | 0.1 | 0.5 | 159 | 2026-09-22 |
-| 45 | JoyAI-VL-Preview | Joy Future Academy | 28 |  |  |  |  |  | 2026-11-17 |
-| 46 | Qwen3.8-Flash-Next | Alibaba | 28 |  |  | 0.15 | 0.47 | 89 | 2026-08-26 |
-| 47 | MiMo-V2.6-Flash | Xiaomi | 27 |  |  | 0.14 | 0.28 | 36 | 2026-09-21 |
-| 48 | Mistral Large 4 (High) | Mistral | 26 |  |  | 0.7 | 2.1 | 96 | 2026-10-29 |
-| 49 | Mistral Large 4 Preview | Mistral | 25 |  |  | 0.7 | 2.1 | 94 | 2026-10-06 |
-| 50 | Muse Spark Open (Xhigh) | Meta | 25 |  |  | 1.25 | 4.25 | 221 | 2026-10-15 |
-| 51 | Qwen4 35B A3B (Xhigh) | Alibaba | 25 |  |  | 0.06 | 0.36 | 114 | 2026-12-04 |
-| 52 | GPT-5.6 Luna (Max) | OpenAI | 24 |  |  | 0.2 | 1.2 | 115 | 2026-07-09 |
-| 53 | Tencent Hy4 Flash | Tencent | 24 |  |  | 0.07 | 0.28 | 174 | 2026-11-16 |
-| 54 | Solar Mini 4.5 | Upstage | 24 |  |  | 0.1 | 0.4 | 273 | 2026-12-08 |
-| 55 | Agnes 2.5 Pro Theta | Sapiens AI | 24 |  |  | 0.1 | 0.3 | 186 | 2026-11-07 |
-| 56 | Quasar 1.2 358B (Max, Based on GLM-5.3) | Multiverse Computing | 23 |  |  | 0.11 | 0.33 | 155 | 2026-10-07 |
-| 57 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 23 |  |  | 1.32 | 3.96 | 74 | 2026-08-13 |
-| 58 | Ling-3.2-air | InclusionAI | 23 |  |  |  |  |  | 2026-11-23 |
-| 59 | Qwen3.8 27B (Xhigh) | Alibaba | 20 |  |  | 0.5 | 3 | 68 | 2026-08-14 |
-| 60 | Nanbeige4.3-33B | Nanbeige | 20 |  |  |  |  |  | 2026-10-25 |
-| 61 | Inkling 2 Mini | Thinking Machines | 20 |  |  | 0.15 | 0.5 | 118 | 2026-11-20 |
-| 62 | MiniMax-M3 | MiniMax | 19 |  |  | 0.3 | 1.2 | 98 | 2026-06-01 |
-| 63 | JT-4.1 Flash 236B A21B | China Mobile | 19 |  |  |  |  |  | 2026-11-11 |
-| 64 | Beam 1.0 | Reflection | 18 |  |  | 0.4 | 1.2 | 391 | 2026-10-16 |
-| 65 | K2 Horizon 375B A23B | Institute of Foundation Models | 18 |  |  | 0 | 0 | 899 | 2026-09-03 |
-| 66 | Kimi K3 (Low) | Kimi | 17 |  |  | 3 | 15 | 55 | 2026-07-16 |
-| 67 | Nanbeige4.3-3B | Nanbeige | 15 |  |  |  |  |  | 2026-12-10 |
-| 68 | Apodex 1.1 | Apodex | 14 |  |  | 0.3 | 3 | 177 | 2026-08-30 |
-| 69 | Solar Pro 4 | Upstage | 14 |  |  | 0.3 | 1.2 | 240 | 2026-08-06 |
-| 70 | K2 Horizon MoVA 36B A4B | Institute of Foundation Models | 14 |  |  |  |  |  | 2026-09-03 |
-| 71 | K2 Horizon 32B | Institute of Foundation Models | 14 |  |  |  |  |  | 2026-09-03 |
-| 72 | Nemotron 3.5 Super VL | NVIDIA | 14 |  |  | 0.15 | 0.5 | 424 | 2026-10-15 |
-| 73 | Inkling (Xhigh) | Thinking Machines | 13 |  |  | 1 | 4.05 | 126 | 2026-07-15 |
-| 74 | Inkling Small | Thinking Machines | 13 |  |  | 0.3 | 1.2 | 173 | 2026-07-30 |
-| 75 | Gemini 3.5 Flash-Lite | Google | 12 |  |  | 0.3 | 2.5 | 434 | 2026-07-21 |
-| 76 | Nemotron 3 Ultra 550B A55B (Reasoning) | NVIDIA | 12 |  |  | 0.55 | 2.3 | 264 | 2026-06-04 |
-| 77 | K2 Horizon 7B | Institute of Foundation Models | 11 |  |  |  |  |  | 2026-09-03 |
-| 78 | Mi:dm K 3.0 Pro | Korea Telecom | 11 |  |  |  |  |  | 2026-11-29 |
-| 79 | MiniCPM5-15B-A2.5B | OpenBMB | 11 |  |  | 0 | 0 | 157 | 2026-12-03 |
-| 80 | A.X-K2 | SK Telecom | 9 |  |  |  |  |  | 2026-08-12 |
-| 81 | K-EXAONE 2.0 | LG AI Research | 8 |  |  |  |  |  | 2026-08-12 |
-| 82 | K2 Horizon 3.7B | Institute of Foundation Models | 8 |  |  |  |  |  | 2026-09-03 |
-| 83 | Claude 4.5 Haiku (Reasoning) | Anthropic | 7 |  |  | 1 | 5 | 85 | 2025-10-15 |
-| 84 | Nemotron 3.5 Lightning | NVIDIA | 6 |  |  | 0.06 | 0.2 | 344 | 2026-08-11 |
-| 85 | Command A+ | Cohere | 6 |  |  | 0 | 0 | 179 | 2026-05-20 |
-| 86 | Muse Glimmer (High) | Meta | 6 |  |  | 0.3 | 1.2 | 98 | 2026-08-10 |
-| 87 | Gemini 3.1 Flash-Lite | Google | 6 |  |  | 0.25 | 1.5 | 340 | 2026-03-03 |
-| 88 | LFM3-1.7B | Liquid AI | 6 |  |  | 0.08 | 0.2 | 369 | 2026-10-27 |
-| 89 | Gemma 4 E4B (Reasoning) | Google | 5 |  |  |  |  |  | 2026-04-03 |
-| 90 | Mistral Medium 3.5 | Mistral | 5 |  |  | 1.5 | 7.5 | 170 | 2026-04-29 |
-| 91 | Mistral Small 4 (Reasoning) | Mistral | 4 |  |  | 0.15 | 0.6 | 151 | 2026-03-16 |
-| 92 | Gemma 4 26B A4B (Reasoning) | Google | 4 |  |  | 0.09 | 0.3 | 116 | 2026-04-02 |
-| 93 | Gemma 4 31B (Reasoning) | Google | 4 |  |  | 0 | 0 | 36 | 2026-04-02 |
-| 94 | gpt-oss-120b (High) | OpenAI | 4 |  |  | 0.15 | 0.6 | 243 | 2025-08-05 |
-| 95 | North Mini Code | Cohere | 3 |  |  | 0 | 0 | 312 | 2026-06-09 |
-| 96 | K2 Horizon 0.9B | Institute of Foundation Models | 3 |  |  |  |  |  | 2026-09-03 |
-| 97 | LFM3-VL-2B | Liquid AI | 2 |  |  | 0.1 | 0.5 | 379 | 2026-10-27 |
-| 98 | NVIDIA Nemotron 3 Nano 4B | NVIDIA | 2 |  |  |  |  |  | 2026-03-16 |
+| 1 | Claude Fable 5.2 (Max, Default Fallback) | Anthropic | 65 |  |  | 8 | 40 |  | 2026-11-09 |
+| 2 | GPT-6.3 Astra (Max) | OpenAI | 64 |  |  | 8 | 40 |  | 2026-12-11 |
+| 3 | Gemini 4 Neon (Xhigh) | Google | 62 |  |  | 3 | 15 |  | 2026-11-18 |
+| 4 | GPT-6.2 Astra (Xhigh) | OpenAI | 62 |  |  | 8 | 40 |  | 2026-11-17 |
+| 5 | Gemini 4 Carbon (High) | Google | 60 |  |  | 4 | 20 |  | 2026-10-28 |
+| 6 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 59 |  |  | 4 | 20 |  | 2026-09-22 |
+| 7 | GPT-6 Astra (Max) | OpenAI | 57 |  |  | 10 | 50 |  | 2026-09-03 |
+| 8 | GPT-6.2 Sol (Max) | OpenAI | 57 |  |  | 2 | 10 |  | 2026-11-17 |
+| 9 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 55 |  |  | 2 | 10 |  | 2026-09-28 |
+| 10 | GPT-6.1 Sol (Max) | OpenAI | 55 |  |  | 2 | 10 |  | 2026-09-29 |
+| 11 | Gemini 4 Hydrogen (Xhigh) | Google | 54 |  |  | 1.5 | 7.5 |  | 2026-11-12 |
+| 12 | GPT-6.1 Terra (Max) | OpenAI | 51 |  |  | 1 | 5 |  | 2026-10-26 |
+| 13 | Gemini 4 Argon (High) | Google | 51 |  |  | 4 | 20 |  | 2026-09-30 |
+| 14 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 50 |  |  | 10 | 50 |  | 2026-09-01 |
+| 15 | Muse Wonder Full (Max) | Meta | 50 |  |  |  |  |  | 2026-10-12 |
+| 16 | MiniMax-M4 (Max) | MiniMax | 47 |  |  | 0.8 | 3.1 |  | 2026-12-03 |
+| 17 | Kimi K3.1 Pro | Kimi | 47 |  |  | 2 | 10 |  | 2026-10-23 |
+| 18 | Muse Wonder (Max) | Meta | 44 |  |  | 4 | 20 |  | 2026-10-12 |
+| 19 | Claude Opus 5 (Max) | Anthropic | 44 |  |  | 5 | 25 |  | 2026-07-24 |
+| 20 | GPT-6 Sol (Max) | OpenAI | 44 |  |  | 2 | 10 |  | 2026-09-22 |
+| 21 | Qwen4 Max | Alibaba | 43 |  |  | 1.5 | 4.5 |  | 2026-11-16 |
+| 22 | GLM-5.4 (Max) | Z AI | 42 |  |  | 1.4 | 4.4 |  | 2026-12-02 |
+| 23 | Muse Ember 1.1 (Max) | Meta | 41 |  |  | 0.07 | 0.35 |  | 2026-12-08 |
+| 24 | Step 5 | StepFun | 40 |  |  | 1 | 2.7 |  | 2026-11-30 |
+| 25 | Amazon Ergo | Amazon | 38 |  |  | 1 | 3 |  | 2026-12-01 |
+| 26 | Claude Haiku 5.5 (Max) | Anthropic | 37 |  |  | 0.1 | 0.5 |  | 2026-10-07 |
+| 27 | Muse Spark 1.3 (Max) | Meta | 37 |  |  | 1.25 | 4.25 |  | 2026-09-02 |
+| 28 | Muse Ember (Max) | Meta | 36 |  |  | 0.1 | 0.5 |  | 2026-11-09 |
+| 29 | Grok 4.7 (High) | SpaceXAI | 35 |  |  | 2 | 6 |  | 2026-09-21 |
+| 30 | Tencent Hy4 | Tencent | 35 |  |  | 0.83 | 2.5 |  | 2026-11-03 |
+| 31 | Qwen3.8 Max (0902) | Alibaba | 34 |  |  | 2 | 6 |  | 2026-09-02 |
+| 32 | Ling 3.2 Flash | InclusionAI | 33 |  |  | 0.075 | 0.22 |  | 2026-12-05 |
+| 33 | DeepSeek V4.1 Flash 1017 (Max) | DeepSeek | 32 |  |  | 0.3 | 1.2 |  | 2026-10-17 |
+| 34 | GPT-5.6 Terra (Max) | OpenAI | 32 |  |  | 2 | 12 |  | 2026-07-09 |
+| 35 | GLM-5.3 (Max) | Z AI | 32 |  |  | 1.4 | 4.4 |  | 2026-08-18 |
+| 36 | ERNIE 5.5 Flash Preview | Baidu | 31 |  |  | 0.28 | 1.13 |  | 2026-11-23 |
+| 37 | Gemini 3.8 Flash (High) | Google | 31 |  |  | 0.75 | 3.75 |  | 2026-09-02 |
+| 38 | Grok 4.6 (Xhigh) | SpaceXAI | 31 |  |  | 2 | 6 |  | 2026-08-12 |
+| 39 | Inkling 2 Small | Thinking Machines | 31 |  |  | 0.3 | 1 |  | 2026-11-05 |
+| 40 | Beam 2.0 (Pre-RL Checkpoint) | Reflection | 31 |  |  |  |  |  | 2026-12-11 |
+| 41 | MiMo-V2.6-Pro | Xiaomi | 30 |  |  | 0.43 | 0.87 |  | 2026-09-21 |
+| 42 | Ling 3.1 Flash 1019 | InclusionAI | 30 |  |  | 0.3 | 0.9 |  | 2026-10-22 |
+| 43 | Step 5 Preview | StepFun | 29 |  |  | 1 | 2.7 |  | 2026-09-18 |
+| 44 | MiniMax-M3.1-Flash | MiniMax | 29 |  |  | 0.15 | 0.6 |  | 2026-10-19 |
+| 45 | GLM-5.3-Flash (Max) | Z AI | 28 |  |  | 0.15 | 0.5 |  | 2026-08-26 |
+| 46 | GPT-6 Luna (Max) | OpenAI | 28 |  |  | 0.1 | 0.5 |  | 2026-09-22 |
+| 47 | JoyAI-VL-Preview | Joy Future Academy | 28 |  |  |  |  |  | 2026-11-17 |
+| 48 | Qwen3.8-Flash-Next | Alibaba | 28 |  |  | 0.15 | 0.47 |  | 2026-08-26 |
+| 49 | MiMo-V2.6-Flash | Xiaomi | 27 |  |  | 0.14 | 0.28 |  | 2026-09-21 |
+| 50 | Mistral Large 4 (High) | Mistral | 26 |  |  | 0.7 | 2.1 |  | 2026-10-29 |
+| 51 | Qwen4 35B A3B (Xhigh) | Alibaba | 25 |  |  | 0.06 | 0.36 |  | 2026-12-04 |
+| 52 | Mistral Large 4 Preview | Mistral | 25 |  |  | 0.7 | 2.1 |  | 2026-10-06 |
+| 53 | Muse Spark Open (Xhigh) | Meta | 25 |  |  | 1.25 | 4.25 |  | 2026-10-15 |
+| 54 | GPT-5.6 Luna (Max) | OpenAI | 24 |  |  | 0.2 | 1.2 |  | 2026-07-09 |
+| 55 | Tencent Hy4 Flash | Tencent | 24 |  |  | 0.07 | 0.28 |  | 2026-11-16 |
+| 56 | Solar Mini 4.5 | Upstage | 24 |  |  | 0.1 | 0.4 |  | 2026-12-08 |
+| 57 | Agnes 2.5 Pro Theta | Sapiens AI | 24 |  |  | 0.1 | 0.3 |  | 2026-11-07 |
+| 58 | Quasar 1.2 358B (Max, Based on GLM-5.3) | Multiverse Computing | 23 |  |  | 0.11 | 0.33 |  | 2026-10-07 |
+| 59 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 23 |  |  | 1.32 | 3.96 |  | 2026-08-13 |
+| 60 | Ling-3.2-air | InclusionAI | 23 |  |  |  |  |  | 2026-11-23 |
+| 61 | Qwen3.8 27B (Xhigh) | Alibaba | 20 |  |  | 0.5 | 3 |  | 2026-08-14 |
+| 62 | Nanbeige4.3-33B | Nanbeige | 20 |  |  |  |  |  | 2026-10-25 |
+| 63 | Inkling 2 Mini | Thinking Machines | 20 |  |  | 0.15 | 0.5 |  | 2026-11-20 |
+| 64 | MiniMax-M3 | MiniMax | 19 |  |  | 0.3 | 1.2 |  | 2026-06-01 |
+| 65 | JT-4.1 Flash 236B A21B | China Mobile | 19 |  |  |  |  |  | 2026-11-11 |
+| 66 | Beam 1.0 | Reflection | 18 |  |  | 0.4 | 1.2 |  | 2026-10-16 |
+| 67 | K2 Horizon 375B A23B | Institute of Foundation Models | 18 |  |  | 0 | 0 |  | 2026-09-03 |
+| 68 | Kimi K3 (Low) | Kimi | 17 |  |  | 3 | 15 |  | 2026-07-16 |
+| 69 | Nanbeige4.3-3B | Nanbeige | 15 |  |  |  |  |  | 2026-12-10 |
+| 70 | Apodex 1.1 | Apodex | 14 |  |  | 0.3 | 3 |  | 2026-08-30 |
+| 71 | Solar Pro 4 | Upstage | 14 |  |  | 0.3 | 1.2 |  | 2026-08-06 |
+| 72 | K2 Horizon MoVA 36B A4B | Institute of Foundation Models | 14 |  |  |  |  |  | 2026-09-03 |
+| 73 | K2 Horizon 32B | Institute of Foundation Models | 14 |  |  |  |  |  | 2026-09-03 |
+| 74 | Nemotron 3.5 Super VL | NVIDIA | 14 |  |  | 0.15 | 0.5 |  | 2026-10-15 |
+| 75 | Inkling (Xhigh) | Thinking Machines | 13 |  |  | 1 | 4.05 |  | 2026-07-15 |
+| 76 | Inkling Small | Thinking Machines | 13 |  |  | 0.3 | 1.2 |  | 2026-07-30 |
+| 77 | Gemini 3.5 Flash-Lite | Google | 12 |  |  | 0.3 | 2.5 |  | 2026-07-21 |
+| 78 | Nemotron 3 Ultra 550B A55B (Reasoning) | NVIDIA | 12 |  |  | 0.55 | 2.3 |  | 2026-06-04 |
+| 79 | K2 Horizon 7B | Institute of Foundation Models | 11 |  |  |  |  |  | 2026-09-03 |
+| 80 | Mi:dm K 3.0 Pro | Korea Telecom | 11 |  |  |  |  |  | 2026-11-29 |
+| 81 | MiniCPM5-15B-A2.5B | OpenBMB | 11 |  |  | 0 | 0 |  | 2026-12-03 |
+| 82 | A.X-K2 | SK Telecom | 9 |  |  |  |  |  | 2026-08-12 |
+| 83 | K-EXAONE 2.0 | LG AI Research | 8 |  |  |  |  |  | 2026-08-12 |
+| 84 | K2 Horizon 3.7B | Institute of Foundation Models | 8 |  |  |  |  |  | 2026-09-03 |
+| 85 | Claude 4.5 Haiku (Reasoning) | Anthropic | 7 |  |  | 1 | 5 |  | 2025-10-15 |
+| 86 | Nemotron 3.5 Lightning | NVIDIA | 6 |  |  | 0.06 | 0.2 |  | 2026-08-11 |
+| 87 | Command A+ | Cohere | 6 |  |  | 0 | 0 |  | 2026-05-20 |
+| 88 | Muse Glimmer (High) | Meta | 6 |  |  | 0.3 | 1.2 |  | 2026-08-10 |
+| 89 | Gemini 3.1 Flash-Lite | Google | 6 |  |  | 0.25 | 1.5 |  | 2026-03-03 |
+| 90 | LFM3-1.7B | Liquid AI | 6 |  |  | 0.08 | 0.2 |  | 2026-10-27 |
+| 91 | Gemma 4 E4B (Reasoning) | Google | 5 |  |  |  |  |  | 2026-04-03 |
+| 92 | Mistral Medium 3.5 | Mistral | 5 |  |  | 1.5 | 7.5 |  | 2026-04-29 |
+| 93 | Mistral Small 4 (Reasoning) | Mistral | 4 |  |  | 0.15 | 0.6 |  | 2026-03-16 |
+| 94 | Gemma 4 26B A4B (Reasoning) | Google | 4 |  |  | 0.09 | 0.3 |  | 2026-04-02 |
+| 95 | Gemma 4 31B (Reasoning) | Google | 4 |  |  | 0 | 0 |  | 2026-04-02 |
+| 96 | gpt-oss-120b (High) | OpenAI | 4 |  |  | 0.15 | 0.6 |  | 2025-08-05 |
+| 97 | North Mini Code | Cohere | 3 |  |  | 0 | 0 |  | 2026-06-09 |
+| 98 | K2 Horizon 0.9B | Institute of Foundation Models | 3 |  |  |  |  |  | 2026-09-03 |
+| 99 | LFM3-VL-2B | Liquid AI | 2 |  |  | 0.1 | 0.5 |  | 2026-10-27 |
+| 100 | NVIDIA Nemotron 3 Nano 4B | NVIDIA | 2 |  |  |  |  |  | 2026-03-16 |
 
 ---
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
