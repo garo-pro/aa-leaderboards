@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free](https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free)
-- Fetched at: 2026-12-11T21:57:06.094382+00:00
+- Fetched at: 2026-12-12T20:43:06.337746+00:00
 - Model count: 110
 
 > Generated from `internal/text-to-speech.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -22,7 +22,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 93cb64af-01fd-4f98-bec7-4f70c6c07abb | Fish Audio Drama 3 | drama3 | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1280 | 14 | -14/+14 |
 | 359b0666-ac70-4eb2-9804-c2bd02e06f9a | Realtime TTS-2 | realtime-tts-2 | 3aab6d2e-04b0-43ee-996f-d8ef76ac3232 | Inworld | 1275 | 12 | -12/+12 |
 | 0bacd380-cb3b-4fc9-956d-dd50711ba8bf | Gemini 3.8 Flash-Lite TTS | gemini-3-8-flash-lite-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1269 | 11 | -11/+11 |
-| 0e0fb28e-5626-439f-a816-e7f05896daf9 | Qwen-Audio-3.0-TTS-Plus | qwen-audio-3-0-tts-plus | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1265 | 12 | -12/+12 |
+| 0e0fb28e-5626-439f-a816-e7f05896daf9 | Qwen-Audio-3.0-TTS-Plus | qwen-audio-3-0-tts-plus | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1266 | 12 | -12/+12 |
 | 5177af39-8605-4e2f-b13a-b97f94cb8022 | Simba 3.2 | simba-3-2 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1257 | 11 | -11/+11 |
 | e0d591c1-c69a-421b-9e73-6c19c3de6c30 | Fish Audio Drama 3 Preview | drama3-preview | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1240 | 12 | -12/+12 |
 | d1fcdeff-86ab-46af-b163-bbd062cc80e7 | Breeze TTS 2 | breeze-tts-2 | 8cdb637a-ba81-4e96-98b5-6f8d743c20ee | BreezeBlue | 1230 | 11 | -11/+11 |
@@ -55,8 +55,8 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 0b68ecd2-8ad5-4035-bafc-e76e61bb536b | Speech 2.6 HD | speech-2.6-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1125 | 10 | -10/+10 |
 | 4d22c37d-8a05-4865-a7a4-9f3b3b6f8249 | Coda v2 | rime-coda-v2 | 2f5ee776-6f01-4c17-8ce2-335e235f45f8 | Rime | 1124 | 12 | -12/+12 |
 | ae30f7ac-a820-4e67-beb1-93d50b5985bf | SILMA TTS v2 | silma-tts-v2 | de9fca17-0f5d-4dbe-9ce3-1cb835a3721d | SILMA AI | 1112 | 13 | -13/+13 |
-| 06b8f3e3-e4fe-4cf7-9774-30816972bb59 | Chatterbox HD | chatterbox-hd | cca8a754-6c73-4b9f-aaad-aa10f0adb8e4 | Resemble AI | 1111 | 11 | -11/+11 |
 | fd453d8f-75f5-45b4-84ba-47cfd5ca2a93 | Simba 3.0 | simba-3-0 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1110 | 10 | -10/+10 |
+| 06b8f3e3-e4fe-4cf7-9774-30816972bb59 | Chatterbox HD | chatterbox-hd | cca8a754-6c73-4b9f-aaad-aa10f0adb8e4 | Resemble AI | 1110 | 11 | -11/+11 |
 | 4a2776b8-a0c6-42f2-8ebe-db364f1ddf13 | TTS-1 HD | tts-1-hd | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1109 | 10 | -10/+10 |
 | 05bb1e1a-09ec-4192-9be4-168267324f30 | Phonon 31M (English) | phonon-31m-en | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1104 | 12 | -12/+12 |
 | 794ee34e-8276-4119-9aae-eff196fee678 | Fish Audio S2 Pro | fish-audio-s2-pro | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1102 | 11 | -11/+11 |

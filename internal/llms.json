@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/language/models/free",
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 799,
-    "fetched_at": "2026-12-11T21:57:06.094382+00:00"
+    "model_count": 800,
+    "fetched_at": "2026-12-12T20:43:06.337746+00:00"
   },
   "models": [
     {
@@ -7054,6 +7054,41 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc",
+      "name": "Nex N3-Flash-Preview (max)",
+      "slug": "nex-n3-flash-preview",
+      "release_date": "2026-12-11",
+      "creator": {
+        "id": "e29a151f-9037-4b84-88c9-cd551a0cc92f",
+        "name": "MOSS AI",
+        "color": "#000000"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 30,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 51,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 39
       },
       "intelligence_index_cost": null,
       "pricing": {
