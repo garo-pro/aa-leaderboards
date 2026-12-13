@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-- Fetched at: 2026-12-12T20:43:06.337746+00:00
+- Fetched at: 2026-12-13T19:54:58.602552+00:00
 - Model count: 101
 
 Models with an Intelligence Index, sorted by it. Variants of the same model (effort levels) are collapsed to the highest-scoring one.
@@ -52,7 +52,7 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 39 | Inkling 2 Small | Thinking Machines | 31 |  |  | 0.3 | 1 |  | 2026-11-05 |
 | 40 | Beam 2.0 (Pre-RL Checkpoint) | Reflection | 31 |  |  |  |  |  | 2026-12-11 |
 | 41 | MiMo-V2.6-Pro | Xiaomi | 30 |  |  | 0.43 | 0.87 |  | 2026-09-21 |
-| 42 | Nex N3-Flash-Preview (max) | MOSS AI | 30 |  |  |  |  |  | 2026-12-11 |
+| 42 | Nex N3-Flash-Preview (max) | Shanghai Innovation Institute | 30 |  |  |  |  |  | 2026-12-11 |
 | 43 | Ling 3.1 Flash 1019 | InclusionAI | 30 |  |  | 0.3 | 0.9 |  | 2026-10-22 |
 | 44 | Step 5 Preview | StepFun | 29 |  |  | 1 | 2.7 |  | 2026-09-18 |
 | 45 | MiniMax-M3.1-Flash | MiniMax | 29 |  |  | 0.15 | 0.6 |  | 2026-10-19 |

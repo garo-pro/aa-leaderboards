@@ -6,7 +6,7 @@
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 800,
-    "fetched_at": "2026-12-12T20:43:06.337746+00:00"
+    "fetched_at": "2026-12-13T19:54:58.602552+00:00"
   },
   "models": [
     {
@@ -6856,7 +6856,7 @@
       "release_date": "2026-06-02",
       "creator": {
         "id": "b2c5c58a-a26f-46f2-80ea-3bd23dfbd3ca",
-        "name": "Nex AGI",
+        "name": "Shanghai Innovation Institute",
         "color": "#0351bc"
       },
       "evaluations": {
@@ -7075,9 +7075,9 @@
       "slug": "nex-n3-flash-preview",
       "release_date": "2026-12-11",
       "creator": {
-        "id": "e29a151f-9037-4b84-88c9-cd551a0cc92f",
-        "name": "MOSS AI",
-        "color": "#000000"
+        "id": "b2c5c58a-a26f-46f2-80ea-3bd23dfbd3ca",
+        "name": "Shanghai Innovation Institute",
+        "color": "#0351bc"
       },
       "evaluations": {
         "artificial_analysis_intelligence_index": 30,

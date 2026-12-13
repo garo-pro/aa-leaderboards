@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-12T20:43:06.337746+00:00
+- Fetched at: 2026-12-13T19:54:58.602552+00:00
 - Model count: 800
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -199,13 +199,13 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 392063ba-c3b5-47e8-ba67-a7b0b34f6824 | GPT-5.4 mini (Medium) | gpt-5-4-mini-medium | 2026-03-17 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.75 | 4.5 | 0.075 |  |  |  |  |  |  |  |
 | 39b64e04-7a69-4aa2-9e2e-fe38c24681ec | Olmo 3.1 32B Think | olmo-3-1-32b-think | 2025-12-12 | ab6c5270-d7b9-4c09-92fe-62662618c631 | Allen Institute for AI | #F0529C |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3b156101-b0d7-4438-b350-2d1f1168f40a | Qwen3.6 27B (Non-reasoning) | qwen3-6-27b-non-reasoning | 2026-04-22 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.6 | 3.6 |  |  |  |  |  |  |  |  |
-| 3b5ba264-ad25-429b-a460-4d8698205f0d | Nex-N2-Pro (Based on Qwen3.5-397B-A17B) | nex-n2-pro | 2026-06-02 | b2c5c58a-a26f-46f2-80ea-3bd23dfbd3ca | Nex AGI | #0351bc |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3b5ba264-ad25-429b-a460-4d8698205f0d | Nex-N2-Pro (Based on Qwen3.5-397B-A17B) | nex-n2-pro | 2026-06-02 | b2c5c58a-a26f-46f2-80ea-3bd23dfbd3ca | Shanghai Innovation Institute | #0351bc |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3b608b70-6434-4baa-99ad-45d499703c67 | GPT-4.1 | gpt-4-1 | 2025-04-14 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 8 | 0.5 |  |  |  |  |  |  |  |
 | 3b7de71c-e034-4591-8ca6-6b6be2fa471f | Claude Fable 5.1 (Medium, Default Fallback) | claude-fable-5-1-medium | 2026-09-01 | f0aa413f-e8ae-4fcd-9c48-0e049f4f3128 | Anthropic | #cc785c | 43 |  |  | 47 | 52 | 48 | 45 | 50 | 50 |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  | 4896.58 | 5.56 |
 | 3b84fee3-b70a-41bc-819e-5fbdef9a0042 | GPT-6.1 Sol (High) | gpt-6-1-sol-high | 2026-09-29 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f | 50 |  |  | 53 | 55 | 52 | 49 | 55 | 53 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 611.84 | 0.64 |
 | 3bc32f13-5afa-4e28-bce1-10e57376686b | Command A | command-a | 2025-03-13 | 671d3708-c407-4b8f-b350-f728e4689d26 | Cohere | #D18EE2 |  |  |  |  |  |  |  |  |  |  | 2.5 | 10 |  |  |  |  |  |  |  |  |
 | 3c5289e5-1c62-434c-bc44-c51c39f640a1 | LFM2.5-VL-1.6B | lfm2-5-vl-1-6b | 2026-01-05 | 5b1886c4-43ba-4007-b840-9d21a2b7d42c | Liquid AI | #7B3AED |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc | Nex N3-Flash-Preview (max) | nex-n3-flash-preview | 2026-12-11 | e29a151f-9037-4b84-88c9-cd551a0cc92f | MOSS AI | #000000 | 30 |  |  | 45 | 51 | 43 |  | 37 | 39 |  |  |  |  |  |  |  |  |  |  |  |
+| 3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc | Nex N3-Flash-Preview (max) | nex-n3-flash-preview | 2026-12-11 | b2c5c58a-a26f-46f2-80ea-3bd23dfbd3ca | Shanghai Innovation Institute | #0351bc | 30 |  |  | 45 | 51 | 43 |  | 37 | 39 |  |  |  |  |  |  |  |  |  |  |  |
 | 3cf875b8-b6b5-42c0-ad70-617d5be59d00 | Qwen3 VL 8B Instruct | qwen3-vl-8b-instruct | 2025-10-14 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3d4e7366-928c-4eff-a8b0-2919c7d334c9 | JT-MINI | jt-mini | 2026-04-15 | 7e7b7290-eacc-420e-a35f-7c8eb4e5205d | China Mobile | #00b8ea |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3d64bf83-232e-427e-8590-26b478bae4a8 | Ling-mini-2.0 | ling-mini-2-0 | 2025-09-09 | 4df238a9-d4fd-4cf2-ab1e-d12956c41f9b | InclusionAI | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
