@@ -5,10 +5,34 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-video/models/free",
     "source_description": "Text-to-video arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 45,
-    "fetched_at": "2026-12-13T19:54:58.602552+00:00"
+    "model_count": 46,
+    "fetched_at": "2026-12-14T22:36:35.377536+00:00"
   },
   "models": [
+    {
+      "id": "52a6a6fb-cc43-480d-882b-c51da5ac89c5",
+      "name": "HappyWan",
+      "slug": "happywan",
+      "creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "elo": 1195,
+      "ci_95": 17,
+      "ci95_range": "-17/+17"
+    },
+    {
+      "id": "c624ed63-f983-452a-8cff-cda3d566687b",
+      "name": "Kung Fu Santa Preview",
+      "slug": "kung-fu-santa-preview",
+      "creator": {
+        "id": "cf2d7d79-416c-4b66-913c-ab727b2b0984",
+        "name": "Kung Fu Santa"
+      },
+      "elo": 1194,
+      "ci_95": 14,
+      "ci95_range": "-14/+14"
+    },
     {
       "id": "48635dd3-c2f3-400e-b739-49a29c61c0ad",
       "name": "Utopai X",
@@ -18,18 +42,6 @@
         "name": "Utopai Studios"
       },
       "elo": 1145,
-      "ci_95": 14,
-      "ci95_range": "-14/+14"
-    },
-    {
-      "id": "d7018295-eeba-4a37-9be0-63d5a60b6070",
-      "name": "Kung Fu Santa Preview",
-      "slug": "kung-fu-santa-preview",
-      "creator": {
-        "id": "cf2d7d79-416c-4b66-913c-ab727b2b0984",
-        "name": "Kung Fu Santa"
-      },
-      "elo": 1144,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },

@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-- Fetched at: 2026-12-13T19:54:58.602552+00:00
+- Fetched at: 2026-12-14T22:36:35.377536+00:00
 - Model count: 101
 
 Models with an Intelligence Index, sorted by it. Variants of the same model (effort levels) are collapsed to the highest-scoring one.

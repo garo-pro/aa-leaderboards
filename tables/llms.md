@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-13T19:54:58.602552+00:00
+- Fetched at: 2026-12-14T22:36:35.377536+00:00
 - Model count: 800
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -36,7 +36,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 050c61cd-cddc-463a-a30a-a82aaa37be59 | GPT-5.6 Luna (Low) | gpt-5-6-luna-low | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.2 | 0.02 | 0.25 |  |  |  |  |  |  |
 | 05776db7-f5c0-40f7-b824-079160f8cfa8 | Claude Fable 5.1 (Low, Default Fallback) | claude-fable-5-1-low | 2026-09-01 | f0aa413f-e8ae-4fcd-9c48-0e049f4f3128 | Anthropic | #cc785c | 39 |  |  | 48 | 51 | 47 | 44 | 46 | 48 |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  | 3885.94 | 4.47 |
 | 05a32e26-e609-4377-951b-8fa23d329926 | Mistral Medium 3.1 | mistral-medium-3-1 | 2025-08-12 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 05e45a36-b5c6-47a1-8adb-9ddc19add5b3 | GPT-5 nano (Minimal) | gpt-5-nano-minimal | 2025-08-07 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.05 | 0.4 | 0.005 |  |  |  |  |  |  |  |
+| 05e45a36-b5c6-47a1-8adb-9ddc19add5b3 | GPT-5 nano (Minimal) | gpt-5-nano-minimal | 2025-08-07 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 073b5329-c4b3-4f1f-8f97-4753aadf4398 | Gemini 2.5 Pro Preview (May' 25) | gemini-2-5-pro-05-06 | 2025-05-06 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |
 | 076f2674-bc4b-4925-be59-50832eb8c090 | o3-mini (High) | o3-mini-high | 2025-01-31 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 078f4dc8-5350-40a2-a5ea-e8359f795b70 | o1-preview | o1-preview | 2024-09-12 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 16.5 | 66 | 8.25 |  |  |  |  |  |  |  |
@@ -86,7 +86,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963 | Solar Pro 4 | solar-pro4 | 2026-08-06 | 64ff7f06-c6fb-42ea-ba24-9cd103ab2d61 | Upstage | #7c59f5 | 14 |  |  | 28 | 22 | 25 |  | 24 | 27 |  | 0.3 | 1.2 | 0.06 |  |  |  |  |  | 1039.04 | 1.33 |
 | 16149b9c-a1e9-4669-a5cb-ff3c00d78f89 | gpt-oss-20b (Low) | gpt-oss-20b-low | 2025-08-05 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.07 | 0.3 | 0.07 |  |  |  |  |  |  |  |
 | 169e47f5-3d4d-4ad4-8f8b-ab46f0c73f67 | Qwen3.5 27B (Reasoning) | qwen3-5-27b | 2026-02-24 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.3 | 2.4 |  |  |  |  |  |  |  |  |
-| 16c5b637-8bce-4252-81f2-1b87a36a4e4c | o3 | o3 | 2025-04-16 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 8 | 0.5 |  |  |  |  |  |  |  |
+| 16c5b637-8bce-4252-81f2-1b87a36a4e4c | o3 | o3 | 2025-04-16 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 16f2578b-1b28-4be3-b371-700c2677bcd6 | Gemini 1.5 Pro (May '24) | gemini-1-5-pro-may-2024 | 2024-05-15 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 17822bbd-acfc-4d8f-8a6a-2fdd8296c259 | Step 5 | step-5 | 2026-11-30 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | #00F5E7 | 40 |  |  | 52 | 53 | 47 | 47 | 48 | 48 |  | 1 | 2.7 | 0.1 |  |  |  |  |  | 1096.84 | 1.48 |
 | 178d9aca-b55a-441d-89f7-aec7f9ad3fda | Quasar 1.2 358B (Max, Based on GLM-5.3) | quasar-1-2-358b | 2026-10-07 | 7d59f244-cf07-4d56-8f28-e1f1379f31c8 | Multiverse Computing | #f11338 | 23 |  |  | 31 | 39 | 26 |  | 28 | 28 |  | 0.11 | 0.33 | 0.006 |  |  |  |  |  | 123.81 | 0.13 |
@@ -100,7 +100,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 1a8ba535-df18-459b-ad40-3199191296d7 | Llama 3.3 Nemotron Super 49B v1 (Reasoning) | llama-3-3-nemotron-super-49b-reasoning | 2025-03-18 | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1aa3694e-b656-4dbe-8f84-0c65d8897abb | Step 3.5 Flash 2603 | step-3-5-flash | 2026-04-02 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | #00F5E7 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.3 | 0.02 |  |  |  |  |  |  |  |
 | 1b05e346-e86a-4a20-8feb-7da8c65a99aa | Mistral Large 2 (Jul '24) | mistral-large-2407 | 2024-07-24 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 |  |  |  |  |  |  |  |  |  |  | 2 | 6 |  |  |  |  |  |  |  |  |
-| 1bb40beb-8574-4b7a-94ed-501ebca201d2 | GPT-6.3 Astra (Max) | gpt-6-3-astra | 2026-12-11 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f | 64 |  |  | 61 | 63 | 58 |  | 68 | 62 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 5799.8 | 6.13 |
+| 1bb40beb-8574-4b7a-94ed-501ebca201d2 | GPT-6.3 Astra (Max) | gpt-6-3-astra | 2026-12-11 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f | 64 |  |  | 61 | 63 | 58 | 58 | 68 | 62 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 5799.8 | 6.13 |
 | 1cb96708-f6c1-4668-9804-5db6ecac01ed | DBRX Instruct | dbrx | 2024-03-27 | 650e5ce8-a549-4207-bbd4-9c4815bc2d49 | Databricks | #e4462f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1cf439b8-0cfd-47b2-9de2-9a2157e6762b | GLM-4.5 (Reasoning) | glm-4.5 | 2025-07-28 | 67437eb6-7dc1-4e93-befd-22c8b8ec2065 | Z AI | #1c7ff8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1d0db5a3-3132-4213-a94b-c2e395d08283 | Qwen2.5 Instruct 32B | qwen2.5-32b-instruct | 2024-09-19 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -606,7 +606,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | bbc2ffea-cf6b-43be-8c41-1769347e234d | Claude Sonnet 5.5 (Low, Default Fallback) | claude-sonnet-5-5-low | 2026-09-28 | f0aa413f-e8ae-4fcd-9c48-0e049f4f3128 | Anthropic | #cc785c | 26 |  |  | 36 | 42 | 37 | 37 | 33 | 35 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 499.2 | 0.51 |
 | bbd93ebe-80da-4594-bb19-61e69d0331df | Gemini 3.1 Pro Preview | gemini-3-1-pro-preview | 2026-02-19 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  | 2 | 12 | 0.2 |  |  |  |  |  |  |  |
 | bbe6d782-e630-48d5-b11c-3ce37f373f1e | Qwen3 235B A22B (Reasoning) | qwen3-235b-a22b-instruct-reasoning | 2025-04-28 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| bc26bfdb-4923-4442-a6ca-e77392923581 | GPT-5 mini (Minimal) | gpt-5-mini-minimal | 2025-08-07 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.25 | 2 | 0.025 |  |  |  |  |  |  |  |
+| bc26bfdb-4923-4442-a6ca-e77392923581 | GPT-5 mini (Minimal) | gpt-5-mini-minimal | 2025-08-07 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | bc4579d2-9c46-46c3-ace0-454039bf21bb | DeepSeek-V2.5 (Dec '24) | deepseek-v2-5 | 2024-12-10 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | bcca0e70-7e80-4c07-b1fa-b33bcfb19e51 | Gemini 2.0 Flash (Feb '25) | gemini-2-0-flash | 2025-02-05 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | bcf8db0a-3bb6-4d82-9516-0f57370c85a6 | GPT-5.6 Terra (Max) | gpt-5-6-terra | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f | 32 |  |  | 35 | 45 | 32 | 37 | 37 | 36 |  | 2 | 12 | 0.2 | 2.5 |  |  |  |  | 3366.83 | 3.87 |

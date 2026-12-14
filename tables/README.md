@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-Snapshot fetched at: 2026-12-13T19:54:58.602552+00:00
+Snapshot fetched at: 2026-12-14T22:36:35.377536+00:00
 
 | Leaderboard | Table |
 |---|---|

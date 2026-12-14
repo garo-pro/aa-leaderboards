@@ -3,15 +3,16 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-video/models/free](https://artificialanalysis.ai/api/v2/media/text-to-video/models/free)
-- Fetched at: 2026-12-13T19:54:58.602552+00:00
-- Model count: 45
+- Fetched at: 2026-12-14T22:36:35.377536+00:00
+- Model count: 46
 
 > Generated from `internal/text-to-video.json` by `scripts/render_tables.py`. Do not edit by hand.
 
 | id | name | slug | creator.id | creator.name | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1195 | 17 | -17/+17 |
+| c624ed63-f983-452a-8cff-cda3d566687b | Kung Fu Santa Preview | kung-fu-santa-preview | cf2d7d79-416c-4b66-913c-ab727b2b0984 | Kung Fu Santa | 1194 | 14 | -14/+14 |
 | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | a38daf25-05f7-417a-9d4f-2ebfbab51ae5 | Utopai Studios | 1145 | 14 | -14/+14 |
-| d7018295-eeba-4a37-9be0-63d5a60b6070 | Kung Fu Santa Preview | kung-fu-santa-preview | cf2d7d79-416c-4b66-913c-ab727b2b0984 | Kung Fu Santa | 1144 | 14 | -14/+14 |
 | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 319e519d-a916-49f0-8708-ce0b54073a3c | Sand.ai | 1144 | 13 | -13/+13 |
 | af7808f7-e0bf-4832-9e2e-65c036899b95 | HeyGen Video 1 | heygen-video-1 | 42a993bf-a299-4dfa-add5-a90343098244 | HeyGen | 1142 | 13 | -13/+13 |
 | ceee978e-c560-4ba9-9405-f7d390a47709 | Wan 3.0 | wan-3-0 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1139 | 13 | -13/+13 |

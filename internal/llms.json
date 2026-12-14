@@ -6,7 +6,7 @@
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 800,
-    "fetched_at": "2026-12-13T19:54:58.602552+00:00"
+    "fetched_at": "2026-12-14T22:36:35.377536+00:00"
   },
   "models": [
     {
@@ -957,9 +957,9 @@
       },
       "intelligence_index_cost": null,
       "pricing": {
-        "price_1m_input_tokens": 0.05,
-        "price_1m_output_tokens": 0.4,
-        "price_1m_cache_hit_tokens": 0.005,
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -2772,9 +2772,9 @@
       },
       "intelligence_index_cost": null,
       "pricing": {
-        "price_1m_input_tokens": 2,
-        "price_1m_output_tokens": 8,
-        "price_1m_cache_hit_tokens": 0.5,
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -3281,7 +3281,7 @@
         "artificial_analysis_finance_and_accounting_index": 61,
         "artificial_analysis_strategy_and_ops_index": 63,
         "artificial_analysis_legal_index": 58,
-        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_healthcare_and_medical_index": 58,
         "artificial_analysis_engineering_index": 68,
         "artificial_analysis_economics_index": 62
       },
@@ -21477,9 +21477,9 @@
       },
       "intelligence_index_cost": null,
       "pricing": {
-        "price_1m_input_tokens": 0.25,
-        "price_1m_output_tokens": 2,
-        "price_1m_cache_hit_tokens": 0.025,
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
       "performance": {

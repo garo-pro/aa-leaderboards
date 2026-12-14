@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "fetched_at": "2026-12-13T19:54:58.602552+00:00",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T22:36:35.377536+00:00",
   "source": "https://artificialanalysis.ai/data-api",
   "source_type": "official_api_free_tier",
   "parser_version": "official-api-v1",
@@ -26,12 +26,12 @@
       "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free"
     },
     "text-to-video": {
-      "model_count": 45,
+      "model_count": 46,
       "source_type": "official_api_free_tier",
       "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-video/models/free"
     },
     "image-to-video": {
-      "model_count": 47,
+      "model_count": 48,
       "source_type": "official_api_free_tier",
       "source_url": "https://artificialanalysis.ai/api/v2/media/image-to-video/models/free"
     }
