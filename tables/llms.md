@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-14T22:36:35.377536+00:00
-- Model count: 800
+- Fetched at: 2026-12-16T01:09:42.563158+00:00
+- Model count: 801
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -364,7 +364,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 6d9a176d-feb8-4dac-8872-afe32b31897f | DeepSeek V3.2 (Non-reasoning) | deepseek-v3-2 | 2025-12-01 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.28 | 0.42 |  |  |  |  |  |  |  |  |
 | 6da314d3-a984-4734-8f31-47dd32fb4699 | Qwen3 VL 32B Instruct | qwen3-vl-32b-instruct | 2025-10-21 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 6dd8ba55-5680-44a9-b309-82928165d5f0 | GPT-5.2 (Non-reasoning) | gpt-5-2-non-reasoning | 2025-12-11 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.75 | 14 | 0.17 |  |  |  |  |  |  |  |
-| 6e1b44ff-c227-496b-aef4-19b70cd18c76 | Gemma 4 26B A4B (Reasoning) | gemma-4-26b-a4b | 2026-04-02 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 | 4 |  |  | 7 | 5 | 7 |  | 11 | 8 |  | 0.09 | 0.3 | 0.05 |  |  |  |  |  | 162.69 | 0.16 |
+| 6e1b44ff-c227-496b-aef4-19b70cd18c76 | Gemma 4 26B A4B (Reasoning) | gemma-4-26b-a4b | 2026-04-02 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 | 4 |  |  | 7 | 5 | 7 |  | 11 | 8 |  | 0.08 | 0.3 | 0.05 |  |  |  |  |  | 156 | 0.15 |
 | 6e2a2572-ed8d-4616-8d7d-68d125fc8ee7 | DeepSeek V4 Pro 0424 (Non-reasoning) | deepseek-v4-pro-0424-non-reasoning | 2026-04-24 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 |  |  |  |  |  |  |  |  |  |  | 1.74 | 3.48 | 0.14 |  |  |  |  |  |  |  |
 | 6e6e02fd-9cbd-417f-9bfc-673df89c313d | NVIDIA Nemotron Nano 12B v2 VL (Reasoning) | nvidia-nemotron-nano-12b-v2-vl-reasoning | 2025-10-28 | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 6f174934-5b7d-4333-86cb-f5ebf4a862e3 | GPT-5.6 Sol (Medium) | gpt-5-6-sol-medium | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 | 6.25 |  |  |  |  |  |  |
@@ -429,6 +429,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 7f3c9423-3ee3-4369-a6d9-3f2a40aff00e | GPT-5 (Low) | gpt-5-low | 2025-08-07 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |
 | 8014c311-fa23-4a4b-8485-8a864db8a113 | Celeris-1 | celeris-1 | 2026-07-24 | 13f5bdc0-3810-40bf-a333-a50d88ad9144 | Celeris | #ff8a75 |  |  |  |  |  |  |  |  |  |  | 0.2 | 0.7 | 0.02 |  |  |  |  |  |  |  |
 | 806032ff-6252-4c22-ba99-a126e411b7a4 | Qwen3 Max Thinking | qwen3-max-thinking | 2026-01-26 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 | 41 |  |  | 45 | 53 | 40 |  | 45 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 623.06 | 0.86 |
 | 80f7860a-7665-4658-9f05-15bccf5f832f | Llama 3.2 Instruct 1B | llama-3-2-instruct-1b | 2024-09-25 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 81444bc8-72f9-4a2d-ad43-27e3f0d2f461 | Tiny Aya Global | tiny-aya-global | 2026-02-17 | 671d3708-c407-4b8f-b350-f728e4689d26 | Cohere | #D18EE2 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |
 | 81972fba-1219-477e-bbfb-18c656a63ff7 | GPT-5.6 Terra (High) | gpt-5-6-terra-high | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  | 29 | 36 | 28 | 30 |  | 30 |  | 2 | 12 | 0.2 | 2.5 |  |  |  |  |  |  |
@@ -703,7 +704,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | dae31abc-0587-44d0-ba53-f78e96b6e486 | K2-V2 (Low) | k2-v2-low | 2025-12-05 | 8b8b84fb-4b24-45be-b9e2-74ed50d00ff7 | Institute of Foundation Models | #1521a9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | dafbb6d2-4825-43d1-a927-feedcfd2e998 | Granite 4.0 H 1B | granite-4-0-h-nano-1b | 2025-10-28 | 512ef1e4-e02e-4532-a5f2-d11a40962498 | IBM | #0f62fe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | dbbcf240-a69e-4078-8f16-7c94c7a8c514 | Reka Flash 3 | reka-flash-3 | 2025-03-10 | 4571a280-f096-486f-b220-dffc3e522b0f | Reka AI | #172136 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.2 |  |  |  |  |  |  |  |  |
-| dbe7c625-3100-4463-b479-a228c41f75dd | DeepSeek V4.1 Flash (Max) | deepseek-v4-1-flash | 2026-09-10 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  |  |  |
+| dbe7c625-3100-4463-b479-a228c41f75dd | DeepSeek V4.1 Flash (Max) | deepseek-v4-1-flash-0910 | 2026-09-10 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  |  |  |
 | dbf63365-127f-41ee-9e51-81173adb3502 | Muse Ember (Max) | muse-ember | 2026-11-09 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | #0089f4 | 36 |  |  | 45 | 49 | 38 | 41 | 42 | 41 |  | 0.1 | 0.5 | 0.004 |  |  |  |  |  | 145.45 | 0.18 |
 | dc64f856-3ded-497d-9527-d41d31267ed5 | GPT-5.6 Luna (Non-reasoning) | gpt-5-6-luna-non-reasoning | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.2 | 0.02 | 0.25 |  |  |  |  |  |  |
 | dd059b25-d82a-4ead-82a4-4adceaaec48b | Mistral Medium 3.5 | mistral-medium-3-5 | 2026-04-29 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 | 5 |  |  | 11 | 9 | 10 | 11 | 12 | 12 |  | 1.5 | 7.5 | 0.15 |  |  |  |  |  | 1103.02 | 1.04 |
@@ -804,7 +805,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | fe2c2289-d261-4433-8681-46448372c1f6 | Grok 4.3 (Low) | grok-4-3-low | 2026-04-30 | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | #736cd3 |  |  |  |  |  |  |  |  |  |  | 1.25 | 2.5 | 0.2 |  |  |  |  |  |  |  |
 | fe4c0848-e284-4e52-a79d-cdc28392f1a9 | DeepSeek V4 Flash 0731 (Max) | deepseek-v4-flash | 2026-07-31 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.28 | 0.028 |  |  |  |  |  |  |  |
 | fe959a7a-944c-4ba8-8e41-349712599b39 | GPT-6.2 Astra (High) | gpt-6-2-astra-high | 2026-11-17 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f | 60 |  |  | 59 | 62 | 56 | 54 | 64 | 58 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 2006.78 | 2.07 |
-| feb02d3b-ff8d-4ed4-b165-13f8d4a7192c | Gemma 4 12B (Reasoning) | gemma-4-12b | 2026-06-03 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  | 5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| feb02d3b-ff8d-4ed4-b165-13f8d4a7192c | Gemma 4 12B (Reasoning) | gemma-4-12b | 2026-06-03 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 | 3 |  |  | 8 | 5 | 7 |  | 10 | 8 |  |  |  |  |  |  |  |  |  |  |  |
 | fef6625d-9097-45f6-95c0-bcaa06e3d8e1 | Qwen4 Max | qwen4-max | 2026-11-16 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 | 43 |  |  | 54 | 57 | 50 | 48 | 50 | 51 |  | 1.5 | 4.5 | 0.075 |  |  |  |  |  | 2394.31 | 3.27 |
 | ff2f3f3d-783f-4e27-8a39-47237501a313 | Muse Wonder (Max) | muse-wonder | 2026-10-12 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | #0089f4 | 44 |  |  | 51 | 54 | 47 | 49 | 50 | 50 |  | 4 | 20 | 0.2 |  |  |  |  |  | 5414.45 | 6.95 |
 | ff51be8f-e362-4a7e-9043-687ba15de207 | Claude Opus 5 (Medium) | claude-opus-5-medium | 2026-07-24 | f0aa413f-e8ae-4fcd-9c48-0e049f4f3128 | Anthropic | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |

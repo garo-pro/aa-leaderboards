@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/language/models/free",
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 800,
-    "fetched_at": "2026-12-14T22:36:35.377536+00:00"
+    "model_count": 801,
+    "fetched_at": "2026-12-16T01:09:42.563158+00:00"
   },
   "models": [
     {
@@ -12776,13 +12776,13 @@
         "artificial_analysis_economics_index": 8
       },
       "intelligence_index_cost": {
-        "total_cost": 162.69,
+        "total_cost": 156,
         "cost_per_task": {
-          "total_cost": 0.16
+          "total_cost": 0.15
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.09,
+        "price_1m_input_tokens": 0.08,
         "price_1m_output_tokens": 0.3,
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
@@ -15090,6 +15090,46 @@
         "price_1m_input_tokens": null,
         "price_1m_output_tokens": null,
         "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "slug": "deepseek-v4-1-flash",
+      "release_date": "2026-12-14",
+      "creator": {
+        "id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
+        "name": "DeepSeek",
+        "color": "#2243e6"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 41,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 45,
+        "artificial_analysis_economics_index": 43
+      },
+      "intelligence_index_cost": {
+        "total_cost": 623.06,
+        "cost_per_task": {
+          "total_cost": 0.86
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.3,
+        "price_1m_output_tokens": 1.2,
+        "price_1m_cache_hit_tokens": 0.006,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -24972,7 +25012,7 @@
     {
       "id": "dbe7c625-3100-4463-b479-a228c41f75dd",
       "name": "DeepSeek V4.1 Flash (Max)",
-      "slug": "deepseek-v4-1-flash",
+      "slug": "deepseek-v4-1-flash-0910",
       "release_date": "2026-09-10",
       "creator": {
         "id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
@@ -28635,15 +28675,15 @@
         "color": "#34A853"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_intelligence_index": 3,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_finance_and_accounting_index": 8,
         "artificial_analysis_strategy_and_ops_index": 5,
-        "artificial_analysis_legal_index": null,
+        "artificial_analysis_legal_index": 7,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": null
+        "artificial_analysis_engineering_index": 10,
+        "artificial_analysis_economics_index": 8
       },
       "intelligence_index_cost": null,
       "pricing": {

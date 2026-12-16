@@ -3,23 +3,23 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/image-to-video/models/free](https://artificialanalysis.ai/api/v2/media/image-to-video/models/free)
-- Fetched at: 2026-12-14T22:36:35.377536+00:00
-- Model count: 48
+- Fetched at: 2026-12-16T01:09:42.563158+00:00
+- Model count: 49
 
 > Generated from `internal/image-to-video.json` by `scripts/render_tables.py`. Do not edit by hand.
 
 | id | name | slug | creator.id | creator.name | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1183 | 16 | -16/+16 |
-| c624ed63-f983-452a-8cff-cda3d566687b | Kung Fu Santa Preview | kung-fu-santa-preview | cf2d7d79-416c-4b66-913c-ab727b2b0984 | Kung Fu Santa | 1175 | 14 | -14/+14 |
+| c624ed63-f983-452a-8cff-cda3d566687b | PixVerse V7 | pixverse-v7 | 1942f8d6-ab55-4408-99dd-2f99c70353f6 | PixVerse | 1175 | 14 | -14/+14 |
 | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 319e519d-a916-49f0-8708-ce0b54073a3c | Sand.ai | 1155 | 13 | -13/+13 |
+| 332b987c-6a2a-4c65-a67c-d75724e6256f | Bach 1.0 Pro | bach-1-0-pro | 8fd60081-cd8e-4838-bd7c-01f705ed7f7e | Video Rebirth | 1148 | 14 | -14/+14 |
 | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | a38daf25-05f7-417a-9d4f-2ebfbab51ae5 | Utopai Studios | 1146 | 14 | -14/+14 |
 | 62bcfc85-c517-4e66-be96-9a130187273b | HiDream-O1-Video-1.1 | hidream-o1-video-1-1 | 040f2c41-5df4-4708-8c77-6a2030be2539 | HiDream | 1130 | 13 | -13/+13 |
 | 19004fef-bfc0-43c4-b9bb-a7a101e322a7 | Kling 4.0 | kling-4-0 | 62cc833b-f55a-4489-bcae-54806d4b04ff | KlingAI | 1130 | 14 | -14/+14 |
 | 57913d03-a959-4752-8027-8991612448ed | Dreamina Seedance 2.5 | seedance-2-5-1080p | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1126 | 13 | -13/+13 |
 | f1da1147-517d-431a-8d98-886d71546d66 | MiniMax H3 Max | minimax-h3-max-oct | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 1123 | 13 | -13/+13 |
 | d55f3c1f-f2c8-4093-aeab-7d8816f6aae7 | Hyperflow H3 | hyperflow-h3 | 8fd60081-cd8e-4838-bd7c-01f705ed7f7e | Video Rebirth | 1122 | 14 | -14/+14 |
-| c66de5cb-2ff1-4554-bff4-f3d347f2f7fd | Bach 1.0 Pro | bach-1-0-pro | 8fd60081-cd8e-4838-bd7c-01f705ed7f7e | Video Rebirth | 1121 | 13 | -13/+13 |
 | e57f1c3d-a585-497f-84c6-818adea1abe9 | Boreal-H3 | boreal-h3 | 033e3219-6b49-43b4-a86f-b92a63e3ebb2 | Creatify | 1121 | 14 | -14/+14 |
 | 58ced33a-e967-4ed9-8d78-2f1eb30f4972 | SkyReels V4 | skyreels-v4 | 67b5ce4d-0c81-4edc-b4c3-370acc2df555 | Skywork AI | 1115 | 13 | -13/+13 |
 | 5518540d-d1bc-48cc-9ad3-8f20769c021e | Agnes-Video-2.5 | agnes-video-2-5 | 5db3af1a-e372-4c62-98bd-f6027eeaf990 | Sapiens AI | 1111 | 13 | -13/+13 |
@@ -31,6 +31,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0 | Dreamina Seedance 2.0 | seedance-2-0-1080p | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1089 | 14 | -14/+14 |
 | ceee978e-c560-4ba9-9405-f7d390a47709 | Wan 3.0 | wan-3-0 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1088 | 13 | -13/+13 |
 | 747aed35-d2f4-44ca-b74d-e02ba0039595 | HiDream-O1-Video-1.0 | hidream-o1-video-1-0 | 040f2c41-5df4-4708-8c77-6a2030be2539 | HiDream | 1087 | 14 | -14/+14 |
+| 9e606178-a9cc-4bc1-bd91-6ff497d8f4de | FLUX 3.1 (Quality) | flux-3-1-quality | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1066 | 16 | -16/+16 |
 | 939dcfbc-2322-4224-bfdb-5395c4046b6c | Gemini Omni Flash 1.2 | gemini-omni-flash-1-2 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1054 | 14 | -14/+14 |
 | 0c062f7b-ef60-484b-b9a6-8f5b6abeee49 | PixVerse V6 Max | pixverse-v6-max | 1942f8d6-ab55-4408-99dd-2f99c70353f6 | PixVerse | 1053 | 14 | -14/+14 |
 | a7f0b4bb-703a-4563-a318-c6644415cae9 | FLUX 3 Max | flux-3-max | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 1044 | 13 | -13/+13 |
