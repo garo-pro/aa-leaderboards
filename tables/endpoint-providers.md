@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-Snapshot fetched at: 2026-12-16T01:09:42.563158+00:00
+Snapshot fetched at: 2026-12-16T15:57:38.883603+00:00
 - Provider count: 121
 - Model count: 1155
 
@@ -568,7 +568,7 @@ Model count: 42
 | LLM Leaderboard | 75e1c197-f239-4361-a9d6-66dccfead236 | DeepSeek V3 0324 | deepseek-v3-0324 | 2025-03-25 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7707a46f-895f-4247-b7a8-ddab87c9a11d | DeepSeek V4 Flash Vision (Max) | deepseek-v4-flash-vision | 2026-08-21 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.44 | 1.32 | 0.014 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7764d514-694f-444c-8d60-bdc6e24e223f | DeepSeek LLM 67B Chat (V1) | deepseek-llm-67b-chat | 2023-11-29 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | #2243e6 | 41 |  |  | 45 | 53 | 40 |  | 45 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 623.06 | 0.86 |
+| LLM Leaderboard | 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | #2243e6 | 41 |  |  | 45 | 53 | 40 | 44 | 45 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 623.06 | 0.86 |
 | LLM Leaderboard | 83173329-c09a-41f1-a028-a282a5f908d7 | DeepSeek V4 Pro 0813 (Max) | deepseek-v4-pro | 2026-08-13 | #2243e6 | 23 |  |  | 30 | 41 | 28 |  | 30 | 29 |  | 1.32 | 3.96 | 0.044 |  |  |  |  |  | 1401.88 | 1.77 |
 | LLM Leaderboard | 89a2c945-1fab-4ee4-9f45-83a9f46cb221 | DeepSeek V4 Flash 0420 (High) | deepseek-v4-flash-0420-high | 2026-04-24 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.11 | 0.23 | 0.0235 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 8a24865b-90d9-4e2b-a2fd-6851c2e9d627 | DeepSeek-V2.5 | deepseek-v2-5-sep-2024 | 2024-09-06 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

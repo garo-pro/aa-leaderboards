@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-16T01:09:42.563158+00:00
+- Fetched at: 2026-12-16T15:57:38.883603+00:00
 - Model count: 801
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -429,7 +429,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 7f3c9423-3ee3-4369-a6d9-3f2a40aff00e | GPT-5 (Low) | gpt-5-low | 2025-08-07 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |
 | 8014c311-fa23-4a4b-8485-8a864db8a113 | Celeris-1 | celeris-1 | 2026-07-24 | 13f5bdc0-3810-40bf-a333-a50d88ad9144 | Celeris | #ff8a75 |  |  |  |  |  |  |  |  |  |  | 0.2 | 0.7 | 0.02 |  |  |  |  |  |  |  |
 | 806032ff-6252-4c22-ba99-a126e411b7a4 | Qwen3 Max Thinking | qwen3-max-thinking | 2026-01-26 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 | 41 |  |  | 45 | 53 | 40 |  | 45 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 623.06 | 0.86 |
+| 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | 58b835bf-4c87-4f87-a846-df4b692c6e7d | DeepSeek | #2243e6 | 41 |  |  | 45 | 53 | 40 | 44 | 45 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 623.06 | 0.86 |
 | 80f7860a-7665-4658-9f05-15bccf5f832f | Llama 3.2 Instruct 1B | llama-3-2-instruct-1b | 2024-09-25 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 81444bc8-72f9-4a2d-ad43-27e3f0d2f461 | Tiny Aya Global | tiny-aya-global | 2026-02-17 | 671d3708-c407-4b8f-b350-f728e4689d26 | Cohere | #D18EE2 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |
 | 81972fba-1219-477e-bbfb-18c656a63ff7 | GPT-5.6 Terra (High) | gpt-5-6-terra-high | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  | 29 | 36 | 28 | 30 |  | 30 |  | 2 | 12 | 0.2 | 2.5 |  |  |  |  |  |  |

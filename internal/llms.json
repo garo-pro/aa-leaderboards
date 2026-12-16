@@ -6,7 +6,7 @@
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 801,
-    "fetched_at": "2026-12-16T01:09:42.563158+00:00"
+    "fetched_at": "2026-12-16T15:57:38.883603+00:00"
   },
   "models": [
     {
@@ -15116,7 +15116,7 @@
         "artificial_analysis_finance_and_accounting_index": 45,
         "artificial_analysis_strategy_and_ops_index": 53,
         "artificial_analysis_legal_index": 40,
-        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_healthcare_and_medical_index": 44,
         "artificial_analysis_engineering_index": 45,
         "artificial_analysis_economics_index": 43
       },
