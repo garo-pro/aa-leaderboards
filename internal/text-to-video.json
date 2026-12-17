@@ -5,10 +5,22 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-video/models/free",
     "source_description": "Text-to-video arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 46,
-    "fetched_at": "2026-12-16T15:57:38.883603+00:00"
+    "model_count": 47,
+    "fetched_at": "2026-12-17T11:39:52.962643+00:00"
   },
   "models": [
+    {
+      "id": "0cc9dd73-bd38-4732-8952-109312487d8e",
+      "name": "Muse Video 2 (720p)",
+      "slug": "muse-video-2-720p",
+      "creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta"
+      },
+      "elo": 1248,
+      "ci_95": 15,
+      "ci95_range": "-15/+15"
+    },
     {
       "id": "c624ed63-f983-452a-8cff-cda3d566687b",
       "name": "PixVerse V7",

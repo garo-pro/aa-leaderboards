@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/image-editing/models/free](https://artificialanalysis.ai/api/v2/media/image-editing/models/free)
-- Fetched at: 2026-12-16T15:57:38.883603+00:00
-- Model count: 62
+- Fetched at: 2026-12-17T11:39:52.962643+00:00
+- Model count: 61
 
 > Generated from `internal/image-editing.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -38,7 +38,6 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1117 | 11 | -11/+11 |
 | 6a5056eb-6854-43c4-bf18-01d185ce9e2f | Nano Banana Pro (Gemini 3 Pro Image) | gemini_nano-banana-pro | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1115 | 11 | -11/+11 |
 | 7c9dfc60-7a3f-4ff9-98f8-05633c3d22cf | HiDream-O1-Edit-2.0 | hidream-o1-edit-2-0 | 040f2c41-5df4-4708-8c77-6a2030be2539 | HiDream | 1108 | 12 | -12/+12 |
-| 9fe07c8f-8d20-4908-a991-65c00e5ef260 | grok-imagine-image-quality | grok-imagine-image-quality | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1099 | 11 | -11/+11 |
 | e23a6328-1441-4633-b53c-bb2c40c5a647 | MAI-Image-2.5-Flash | mai-image-2-5-flash | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1096 | 11 | -11/+11 |
 | 5538a039-fb86-4cd7-a207-4d692f358032 | Qwen-Image-3.0-Pro | qwen-image-3-0-pro | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1093 | 11 | -11/+11 |
 | ac3abb25-ef1d-43be-967e-9cd48d9d786a | HunyuanImage 3.5 (Preview) | hunyuanimage-3-5-preview | a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826 | Tencent | 1092 | 12 | -12/+12 |

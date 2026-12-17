@@ -6,7 +6,7 @@
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 110,
-    "fetched_at": "2026-12-16T15:57:38.883603+00:00"
+    "fetched_at": "2026-12-17T11:39:52.962643+00:00"
   },
   "models": [
     {
@@ -101,7 +101,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1286,
+      "elo": 1287,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -209,7 +209,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1219,
+      "elo": 1220,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -221,7 +221,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1218,
+      "elo": 1219,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -274,24 +274,24 @@
       "ci95_range": "-13/+13"
     },
     {
-      "id": "49285d46-f230-416c-aa92-6322c9f60629",
-      "name": "Eleven v3",
-      "slug": "eleven-v3",
-      "creator": {
-        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
-        "name": "ElevenLabs"
-      },
-      "elo": 1197,
-      "ci_95": 10,
-      "ci95_range": "-10/+10"
-    },
-    {
       "id": "bddcb936-9715-4242-a936-510d8f276e4c",
       "name": "Sonic 3.5",
       "slug": "sonic-3-5",
       "creator": {
         "id": "1fa5b287-d75e-4268-a1c1-c04c0a9e512a",
         "name": "Cartesia"
+      },
+      "elo": 1198,
+      "ci_95": 10,
+      "ci95_range": "-10/+10"
+    },
+    {
+      "id": "49285d46-f230-416c-aa92-6322c9f60629",
+      "name": "Eleven v3",
+      "slug": "eleven-v3",
+      "creator": {
+        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
+        "name": "ElevenLabs"
       },
       "elo": 1197,
       "ci_95": 10,
@@ -317,7 +317,7 @@
         "id": "1b623c0b-db8b-401a-b26c-f0a48e0c17e1",
         "name": "VUI Labs"
       },
-      "elo": 1181,
+      "elo": 1182,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -329,7 +329,7 @@
         "id": "a7dece53-2775-474b-8a96-8be0a1e0ea38",
         "name": "Gradium"
       },
-      "elo": 1178,
+      "elo": 1179,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -342,8 +342,8 @@
         "name": "Fish Audio"
       },
       "elo": 1177,
-      "ci_95": 12,
-      "ci95_range": "-12/+12"
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
     },
     {
       "id": "ca36ae0c-ad25-43bb-b4fe-d2a6378c0e10",
@@ -353,7 +353,7 @@
         "id": "501421c0-4870-4151-b8c0-fa31662a0b7e",
         "name": "Ant Group"
       },
-      "elo": 1174,
+      "elo": 1175,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -365,7 +365,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1171,
+      "elo": 1172,
       "ci_95": 9,
       "ci95_range": "-9/+9"
     },
@@ -377,7 +377,7 @@
         "id": "a7dece53-2775-474b-8a96-8be0a1e0ea38",
         "name": "Gradium"
       },
-      "elo": 1170,
+      "elo": 1171,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -389,7 +389,7 @@
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
         "name": "SpaceXAI"
       },
-      "elo": 1165,
+      "elo": 1166,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -449,7 +449,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1150,
+      "elo": 1151,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -497,7 +497,7 @@
         "id": "5f005a90-5f39-4c82-8daf-4039e44384bf",
         "name": "NLPearl"
       },
-      "elo": 1128,
+      "elo": 1129,
       "ci_95": 15,
       "ci95_range": "-15/+15"
     },
@@ -545,21 +545,9 @@
         "id": "de9fca17-0f5d-4dbe-9ce3-1cb835a3721d",
         "name": "SILMA AI"
       },
-      "elo": 1114,
+      "elo": 1115,
       "ci_95": 12,
       "ci95_range": "-12/+12"
-    },
-    {
-      "id": "06b8f3e3-e4fe-4cf7-9774-30816972bb59",
-      "name": "Chatterbox HD",
-      "slug": "chatterbox-hd",
-      "creator": {
-        "id": "cca8a754-6c73-4b9f-aaad-aa10f0adb8e4",
-        "name": "Resemble AI"
-      },
-      "elo": 1109,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
     },
     {
       "id": "fd453d8f-75f5-45b4-84ba-47cfd5ca2a93",
@@ -574,6 +562,18 @@
       "ci95_range": "-10/+10"
     },
     {
+      "id": "06b8f3e3-e4fe-4cf7-9774-30816972bb59",
+      "name": "Chatterbox HD",
+      "slug": "chatterbox-hd",
+      "creator": {
+        "id": "cca8a754-6c73-4b9f-aaad-aa10f0adb8e4",
+        "name": "Resemble AI"
+      },
+      "elo": 1109,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
+    },
+    {
       "id": "4a2776b8-a0c6-42f2-8ebe-db364f1ddf13",
       "name": "TTS-1 HD",
       "slug": "tts-1-hd",
@@ -581,7 +581,7 @@
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
       },
-      "elo": 1108,
+      "elo": 1109,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -617,7 +617,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1099,
+      "elo": 1100,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -629,7 +629,7 @@
         "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
         "name": "StepFun"
       },
-      "elo": 1098,
+      "elo": 1099,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -653,7 +653,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1093,
+      "elo": 1094,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -665,7 +665,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1091,
+      "elo": 1092,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -677,7 +677,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1090,
+      "elo": 1091,
       "ci_95": 10,
       "ci95_range": "-10/+10"
     },
@@ -713,7 +713,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1086,
+      "elo": 1087,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -737,7 +737,19 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1076,
+      "elo": 1077,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
+    },
+    {
+      "id": "02265a20-67bc-4892-89d0-f54545b6b4a1",
+      "name": "Studio",
+      "slug": "studio",
+      "creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "elo": 1075,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -749,21 +761,9 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1074,
+      "elo": 1075,
       "ci_95": 10,
       "ci95_range": "-10/+10"
-    },
-    {
-      "id": "02265a20-67bc-4892-89d0-f54545b6b4a1",
-      "name": "Studio",
-      "slug": "studio",
-      "creator": {
-        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
-        "name": "Google"
-      },
-      "elo": 1074,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
     },
     {
       "id": "0707d10e-e111-484c-8fd5-5dbb0a78029e",
@@ -833,7 +833,19 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1061,
+      "elo": 1062,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
+    },
+    {
+      "id": "b4a9f921-ae13-4c12-b907-6e9c6bedaf58",
+      "name": "Octave 2",
+      "slug": "ocateve-2",
+      "creator": {
+        "id": "a6194e19-3b44-47d8-97b8-7eb2564c5b91",
+        "name": "Hume AI"
+      },
+      "elo": 1060,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -850,18 +862,6 @@
       "ci95_range": "-10/+10"
     },
     {
-      "id": "b4a9f921-ae13-4c12-b907-6e9c6bedaf58",
-      "name": "Octave 2",
-      "slug": "ocateve-2",
-      "creator": {
-        "id": "a6194e19-3b44-47d8-97b8-7eb2564c5b91",
-        "name": "Hume AI"
-      },
-      "elo": 1060,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "49198771-e5ea-4c4e-bad9-e57671a92291",
       "name": "Magpie-Multilingual 357M (Feb 2026)",
       "slug": "magpie-multilingual-357m-feb-2026",
@@ -869,7 +869,7 @@
         "id": "0c303112-430d-4367-a484-51defaa2e166",
         "name": "NVIDIA"
       },
-      "elo": 1059,
+      "elo": 1060,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -881,7 +881,7 @@
         "id": "2dc2b41d-fb75-4fec-8e91-c55cfd34814f",
         "name": "Maya Research"
       },
-      "elo": 1052,
+      "elo": 1053,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -893,7 +893,7 @@
         "id": "5147c8b4-61d5-4070-9324-8adf8aa144c2",
         "name": "Xiaomi"
       },
-      "elo": 1050,
+      "elo": 1051,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -908,6 +908,18 @@
       "elo": 1049,
       "ci_95": 12,
       "ci95_range": "-12/+12"
+    },
+    {
+      "id": "081709c5-d010-462f-b6ad-ef128df78cbd",
+      "name": "Maya1",
+      "slug": "maya-1",
+      "creator": {
+        "id": "2dc2b41d-fb75-4fec-8e91-c55cfd34814f",
+        "name": "Maya Research"
+      },
+      "elo": 1047,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
     },
     {
       "id": "cddf7ab5-43d6-488f-be03-1dcfbb8955d3",
@@ -934,18 +946,6 @@
       "ci95_range": "-12/+12"
     },
     {
-      "id": "081709c5-d010-462f-b6ad-ef128df78cbd",
-      "name": "Maya1",
-      "slug": "maya-1",
-      "creator": {
-        "id": "2dc2b41d-fb75-4fec-8e91-c55cfd34814f",
-        "name": "Maya Research"
-      },
-      "elo": 1047,
-      "ci_95": 11,
-      "ci95_range": "-11/+11"
-    },
-    {
       "id": "226b8eae-c73f-4f81-a454-243d7e048043",
       "name": "OpenAudio S1 Mini",
       "slug": "openaudio-s1-mini",
@@ -965,7 +965,7 @@
         "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
         "name": "async"
       },
-      "elo": 1040,
+      "elo": 1041,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -977,7 +977,7 @@
         "id": "a6194e19-3b44-47d8-97b8-7eb2564c5b91",
         "name": "Hume AI"
       },
-      "elo": 1038,
+      "elo": 1039,
       "ci_95": 11,
       "ci95_range": "-11/+11"
     },
@@ -989,7 +989,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1037,
+      "elo": 1038,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -1001,7 +1001,7 @@
         "id": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
         "name": "Amazon"
       },
-      "elo": 1033,
+      "elo": 1034,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -1013,9 +1013,9 @@
         "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
         "name": "Smallest.ai"
       },
-      "elo": 1033,
-      "ci_95": 12,
-      "ci95_range": "-12/+12"
+      "elo": 1034,
+      "ci_95": 11,
+      "ci95_range": "-11/+11"
     },
     {
       "id": "7255e62a-855d-49f2-948c-2ea36bc603aa",
@@ -1030,6 +1030,18 @@
       "ci95_range": "-20/+20"
     },
     {
+      "id": "49dc49c3-828e-4af5-8527-49606b4f6e14",
+      "name": "Higgs Audio V3 TTS",
+      "slug": "higgs-audio-v3-tts",
+      "creator": {
+        "id": "8342a503-53a9-4cb5-bc5b-daaa9e13dc23",
+        "name": "Boson AI"
+      },
+      "elo": 1030,
+      "ci_95": 12,
+      "ci95_range": "-12/+12"
+    },
+    {
       "id": "58e4baac-f1c7-4a67-b812-bb7feda26a3b",
       "name": "Bland Speech v3",
       "slug": "bland-0830",
@@ -1040,18 +1052,6 @@
       "elo": 1029,
       "ci_95": 11,
       "ci95_range": "-11/+11"
-    },
-    {
-      "id": "49dc49c3-828e-4af5-8527-49606b4f6e14",
-      "name": "Higgs Audio V3 TTS",
-      "slug": "higgs-audio-v3-tts",
-      "creator": {
-        "id": "8342a503-53a9-4cb5-bc5b-daaa9e13dc23",
-        "name": "Boson AI"
-      },
-      "elo": 1029,
-      "ci_95": 12,
-      "ci95_range": "-12/+12"
     },
     {
       "id": "c8c8fcf1-03cb-4b63-a6c9-d72cab227b3f",
@@ -1133,7 +1133,7 @@
         "id": "ef5ce458-9986-4652-915a-e31fac5506b0",
         "name": "Microsoft"
       },
-      "elo": 956,
+      "elo": 957,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -1145,7 +1145,7 @@
         "id": "4a331525-1ba3-4722-b939-f3191c168ece",
         "name": "OpenVoice"
       },
-      "elo": 954,
+      "elo": 955,
       "ci_95": 13,
       "ci95_range": "-13/+13"
     },
@@ -1157,7 +1157,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 941,
+      "elo": 942,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -1181,7 +1181,7 @@
         "id": "b3c6f289-a15c-4591-a8c4-ea0d42a976a7",
         "name": "KugelAudio"
       },
-      "elo": 929,
+      "elo": 930,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -1217,7 +1217,7 @@
         "id": "40cc2505-fa7e-428a-aeca-2c53b5589f07",
         "name": "Coqui"
       },
-      "elo": 915,
+      "elo": 914,
       "ci_95": 15,
       "ci95_range": "-15/+15"
     },
@@ -1241,7 +1241,7 @@
         "id": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
         "name": "Amazon"
       },
-      "elo": 896,
+      "elo": 898,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -1253,7 +1253,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 890,
+      "elo": 891,
       "ci_95": 12,
       "ci95_range": "-12/+12"
     },
@@ -1289,7 +1289,7 @@
         "id": "bbdb8b42-981b-4085-b6b4-40e6b8f9d3ee",
         "name": "Noiz"
       },
-      "elo": 860,
+      "elo": 861,
       "ci_95": 14,
       "ci95_range": "-14/+14"
     },
@@ -1301,7 +1301,7 @@
         "id": "8a26d3c0-0f13-41c9-b563-20a843f48c52",
         "name": "Airy"
       },
-      "elo": 852,
+      "elo": 853,
       "ci_95": 19,
       "ci95_range": "-19/+19"
     },
@@ -1313,7 +1313,7 @@
         "id": "f3b30c3c-550d-4a90-870a-9a2f506c333e",
         "name": "MetaVoice"
       },
-      "elo": 838,
+      "elo": 839,
       "ci_95": 18,
       "ci95_range": "-18/+18"
     },

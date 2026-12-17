@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-- Fetched at: 2026-12-16T15:57:38.883603+00:00
+- Fetched at: 2026-12-17T11:39:52.962643+00:00
 - Model count: 103
 
 Models with an Intelligence Index, sorted by it. Variants of the same model (effort levels) are collapsed to the highest-scoring one.
@@ -32,7 +32,7 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 19 | Claude Opus 5 (Max) | Anthropic | 44 |  |  | 5 | 25 |  | 2026-07-24 |
 | 20 | GPT-6 Sol (Max) | OpenAI | 44 |  |  | 2 | 10 |  | 2026-09-22 |
 | 21 | Qwen4 Max | Alibaba | 43 |  |  | 1.5 | 4.5 |  | 2026-11-16 |
-| 22 | GLM-5.4 (Max) | Z AI | 42 |  |  | 1.4 | 4.4 |  | 2026-12-02 |
+| 22 | GLM-5.4 (Max) | Z.ai | 42 |  |  | 1.4 | 4.4 |  | 2026-12-02 |
 | 23 | Muse Ember 1.1 (Max) | Meta | 41 |  |  | 0.07 | 0.35 |  | 2026-12-08 |
 | 24 | DeepSeek V4.1 Flash 1214 (Max) | DeepSeek | 41 |  |  | 0.3 | 1.2 |  | 2026-12-14 |
 | 25 | Step 5 | StepFun | 40 |  |  | 1 | 2.7 |  | 2026-11-30 |
@@ -46,7 +46,7 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 33 | Ling 3.2 Flash | InclusionAI | 33 |  |  | 0.075 | 0.22 |  | 2026-12-05 |
 | 34 | DeepSeek V4.1 Flash 1017 (Max) | DeepSeek | 32 |  |  | 0.3 | 1.2 |  | 2026-10-17 |
 | 35 | GPT-5.6 Terra (Max) | OpenAI | 32 |  |  | 2 | 12 |  | 2026-07-09 |
-| 36 | GLM-5.3 (Max) | Z AI | 32 |  |  | 1.4 | 4.4 |  | 2026-08-18 |
+| 36 | GLM-5.3 (Max) | Z.ai | 32 |  |  | 1.4 | 4.4 |  | 2026-08-18 |
 | 37 | ERNIE 5.5 Flash Preview | Baidu | 31 |  |  | 0.28 | 1.13 |  | 2026-11-23 |
 | 38 | Gemini 3.8 Flash (High) | Google | 31 |  |  | 0.75 | 3.75 |  | 2026-09-02 |
 | 39 | Grok 4.6 (Xhigh) | SpaceXAI | 31 |  |  | 2 | 6 |  | 2026-08-12 |
@@ -57,7 +57,7 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 44 | Ling 3.1 Flash 1019 | InclusionAI | 30 |  |  | 0.3 | 0.9 |  | 2026-10-22 |
 | 45 | Step 5 Preview | StepFun | 29 |  |  | 1 | 2.7 |  | 2026-09-18 |
 | 46 | MiniMax-M3.1-Flash | MiniMax | 29 |  |  | 0.15 | 0.6 |  | 2026-10-19 |
-| 47 | GLM-5.3-Flash (Max) | Z AI | 28 |  |  | 0.15 | 0.5 |  | 2026-08-26 |
+| 47 | GLM-5.3-Flash (Max) | Z.ai | 28 |  |  | 0.15 | 0.5 |  | 2026-08-26 |
 | 48 | GPT-6 Luna (Max) | OpenAI | 28 |  |  | 0.1 | 0.5 |  | 2026-09-22 |
 | 49 | JoyAI-VL-Preview | Joy Future Academy | 28 |  |  |  |  |  | 2026-11-17 |
 | 50 | Qwen3.8-Flash-Next | Alibaba | 28 |  |  | 0.15 | 0.47 |  | 2026-08-26 |
