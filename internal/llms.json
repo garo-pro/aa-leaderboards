@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/language/models/free",
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 801,
-    "fetched_at": "2026-12-17T11:39:52.962643+00:00"
+    "model_count": 806,
+    "fetched_at": "2026-12-18T11:17:09.822987+00:00"
   },
   "models": [
     {
@@ -5195,6 +5195,41 @@
       }
     },
     {
+      "id": "2b290c78-dce3-433a-b75b-567399a84909",
+      "name": "Kimi K3.1 Pro (High)",
+      "slug": "kimi-k3-1-pro-high",
+      "release_date": "2026-10-23",
+      "creator": {
+        "id": "0a177021-87dd-4250-9a37-f01df196bfe0",
+        "name": "Kimi",
+        "color": "#047AFE"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_strategy_and_ops_index": null,
+        "artificial_analysis_legal_index": null,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_economics_index": null
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
       "name": "Gemini 4 Neon (Medium)",
       "slug": "gemini-4-neon-medium",
@@ -8305,6 +8340,46 @@
       }
     },
     {
+      "id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "name": "Mistral 5 Flash (Max)",
+      "slug": "mistral-5-0-flash",
+      "release_date": "2026-12-17",
+      "creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral",
+        "color": "#f32e02"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 40,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 48,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 44,
+        "artificial_analysis_healthcare_and_medical_index": 46,
+        "artificial_analysis_engineering_index": 45,
+        "artificial_analysis_economics_index": 45
+      },
+      "intelligence_index_cost": {
+        "total_cost": 587.24,
+        "cost_per_task": {
+          "total_cost": 0.83
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.21,
+        "price_1m_output_tokens": 0.6,
+        "price_1m_cache_hit_tokens": 0.025,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "44db6283-aa82-4799-af4a-679fe0530845",
       "name": "Solar Pro 2 (Non-reasoning)",
       "slug": "solar-pro-2",
@@ -9245,6 +9320,46 @@
         "price_1m_input_tokens": null,
         "price_1m_output_tokens": null,
         "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "name": "Mistral 5 Nano (Max)",
+      "slug": "mistral-5-0-nano",
+      "release_date": "2026-12-17",
+      "creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral",
+        "color": "#f32e02"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 51,
+        "artificial_analysis_legal_index": 39,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 41,
+        "artificial_analysis_economics_index": 43
+      },
+      "intelligence_index_cost": {
+        "total_cost": 322.24,
+        "cost_per_task": {
+          "total_cost": 0.48
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.1,
+        "price_1m_output_tokens": 0.3,
+        "price_1m_cache_hit_tokens": 0.0125,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -15729,6 +15844,41 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": 21,
         "artificial_analysis_economics_index": 22
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "86143cec-92ed-42dc-98ab-222062133229",
+      "name": "Inkling Interaction",
+      "slug": "inkling-interaction",
+      "release_date": "2026-12-17",
+      "creator": {
+        "id": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
+        "name": "Thinking Machines",
+        "color": "#676767"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_strategy_and_ops_index": null,
+        "artificial_analysis_legal_index": null,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_economics_index": null
       },
       "intelligence_index_cost": null,
       "pricing": {
@@ -26231,6 +26381,41 @@
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "slug": "deepseek-v4-1-flash-1214-high",
+      "release_date": "2026-12-14",
+      "creator": {
+        "id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
+        "name": "DeepSeek",
+        "color": "#2243e6"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 39,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 42
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
       },
       "performance": {
         "median_output_tokens_per_second": null,
