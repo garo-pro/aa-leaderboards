@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free](https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free)
-- Fetched at: 2026-12-18T11:17:09.822987+00:00
-- Model count: 111
+- Fetched at: 2026-12-19T10:45:22.316145+00:00
+- Model count: 112
 
 > Generated from `internal/text-to-speech.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -12,71 +12,72 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7c372343-eb8f-48dd-b6a7-006cb3e7aa5d | Qwen-Audio-3.1-TTS-Plus | qwen-audio-3-1-tts-plus-provider-voice | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1360 | 18 | -18/+18 |
 | 1743efcc-71b5-415c-9a64-f03c739127ef | Eleven v4 Turbo | eleven-v4-turbo | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1345 | 13 | -13/+13 |
-| 5731ba67-aafe-4ebd-be07-5b7f86454d01 | Eleven v4 | eleven-v4 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1341 | 13 | -13/+13 |
-| be67286c-ce75-41aa-948b-1a39235f4132 | Fish Audio S3 Pro | s3-pro | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1341 | 18 | -18/+18 |
-| 2b4a0975-2444-413e-a68d-8085651556b5 | MOSS-TTS-2.0-Pro-Preview | moss-tts-2-0-pro-preview | e29a151f-9037-4b84-88c9-cd551a0cc92f | MOSS AI | 1310 | 16 | -16/+16 |
-| 115a5db6-9345-48df-a046-918f3126f8f6 | StepAudio 3 TTS | stepaudio-3-tts | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1309 | 15 | -15/+15 |
+| be67286c-ce75-41aa-948b-1a39235f4132 | Fish Audio S3 Pro | s3-pro | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1342 | 18 | -18/+18 |
+| 5731ba67-aafe-4ebd-be07-5b7f86454d01 | Eleven v4 | eleven-v4 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1342 | 13 | -13/+13 |
+| 115a5db6-9345-48df-a046-918f3126f8f6 | StepAudio 3 TTS | stepaudio-3-tts | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1310 | 14 | -14/+14 |
+| 2b4a0975-2444-413e-a68d-8085651556b5 | MOSS-TTS-2.0-Pro-Preview | moss-tts-2-0-pro-preview | e29a151f-9037-4b84-88c9-cd551a0cc92f | MOSS AI | 1309 | 16 | -16/+16 |
 | f65ccaf3-a765-4f09-9813-acbac77de69e | Simba 3.5 | simba-3-5 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1299 | 14 | -14/+14 |
 | d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be | Sonic 3.6 | sonic-3-6 | 1fa5b287-d75e-4268-a1c1-c04c0a9e512a | Cartesia | 1296 | 12 | -12/+12 |
-| e4a3c98a-0ac3-4039-a189-a820368ec76c | Gemini 3.8 Flash TTS | gemini-3-8-flash-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1286 | 12 | -12/+12 |
-| 7cb7b052-fd60-41ca-b718-b298f4ebf5a0 | Lightning V3.1 Pro (Oct 2026) | lightning-v3-1-pro-oct-2026 | 000cfce6-a1fa-478d-a83c-16a4928d91cf | Smallest.ai | 1281 | 13 | -13/+13 |
+| e4a3c98a-0ac3-4039-a189-a820368ec76c | Gemini 3.8 Flash TTS | gemini-3-8-flash-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1287 | 11 | -11/+11 |
+| 7cb7b052-fd60-41ca-b718-b298f4ebf5a0 | Lightning V3.1 Pro (Oct 2026) | lightning-v3-1-pro-oct-2026 | 000cfce6-a1fa-478d-a83c-16a4928d91cf | Smallest.ai | 1282 | 13 | -13/+13 |
 | 93cb64af-01fd-4f98-bec7-4f70c6c07abb | Fish Audio Drama 3 | drama3 | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1280 | 14 | -14/+14 |
-| 359b0666-ac70-4eb2-9804-c2bd02e06f9a | Realtime TTS-2 | realtime-tts-2 | 3aab6d2e-04b0-43ee-996f-d8ef76ac3232 | Inworld | 1275 | 12 | -12/+12 |
+| 359b0666-ac70-4eb2-9804-c2bd02e06f9a | Realtime TTS-2 | realtime-tts-2 | 3aab6d2e-04b0-43ee-996f-d8ef76ac3232 | Inworld | 1277 | 12 | -12/+12 |
 | 0bacd380-cb3b-4fc9-956d-dd50711ba8bf | Gemini 3.8 Flash-Lite TTS | gemini-3-8-flash-lite-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1270 | 11 | -11/+11 |
 | 0e0fb28e-5626-439f-a816-e7f05896daf9 | Qwen-Audio-3.0-TTS-Plus | qwen-audio-3-0-tts-plus | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1266 | 11 | -11/+11 |
-| 5177af39-8605-4e2f-b13a-b97f94cb8022 | Simba 3.2 | simba-3-2 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1256 | 11 | -11/+11 |
+| 5177af39-8605-4e2f-b13a-b97f94cb8022 | Simba 3.2 | simba-3-2 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1256 | 10 | -10/+10 |
 | e0d591c1-c69a-421b-9e73-6c19c3de6c30 | Fish Audio Drama 3 Preview | drama3-preview | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1241 | 12 | -12/+12 |
 | d1fcdeff-86ab-46af-b163-bbd062cc80e7 | Breeze TTS 2 | breeze-tts-2 | 8cdb637a-ba81-4e96-98b5-6f8d743c20ee | BreezeBlue | 1232 | 11 | -11/+11 |
 | abed0fa5-3a5e-4346-8559-5c9090924546 | Gemini 3.1 Flash TTS | gemini-3-1-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1220 | 10 | -10/+10 |
-| b8ae91a5-c9c0-4972-9b31-293bce09c984 | StepAudio 2.5 TTS (Aug 2026) | st260826 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1218 | 11 | -11/+11 |
+| b8ae91a5-c9c0-4972-9b31-293bce09c984 | StepAudio 2.5 TTS (Aug 2026) | st260826 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1217 | 11 | -11/+11 |
 | 2921a8a0-35f6-483d-b183-0c8a1c8bab30 | v3 Conversational | mitty | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1217 | 11 | -11/+11 |
 | bd4e5333-0162-46b3-9e16-4f61159eec6a | Realtime TTS-2 Flash | realtime-tts-2-flash-research-preview | 3aab6d2e-04b0-43ee-996f-d8ef76ac3232 | Inworld | 1215 | 11 | -11/+11 |
 | ec6b1b97-62a5-4bf3-b838-17ab97d632c6 | Voxtral 3 TTS | voxtral-3-tts | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | 1211 | 12 | -12/+12 |
 | f4e99fbc-5d73-4e30-8062-031cb3160fcc | AssemblyAI-TTS-1 | assemblyai-tts-1 | 4fb0e648-ff21-4fe3-909b-290fba140579 | AssemblyAI | 1203 | 13 | -13/+13 |
-| bddcb936-9715-4242-a936-510d8f276e4c | Sonic 3.5 | sonic-3-5 | 1fa5b287-d75e-4268-a1c1-c04c0a9e512a | Cartesia | 1198 | 10 | -10/+10 |
-| 49285d46-f230-416c-aa92-6322c9f60629 | Eleven v3 | eleven-v3 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1197 | 10 | -10/+10 |
-| 9e67d197-552b-4186-be31-c8ce21a7179b | Soniox TTS Real-Time v2 | soniox-tts-rt-v2 | 2ec53bc5-5f0a-4614-b05b-ddefb9c5d4a5 | Soniox | 1184 | 10 | -10/+10 |
+| 49285d46-f230-416c-aa92-6322c9f60629 | Eleven v3 | eleven-v3 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1198 | 10 | -10/+10 |
+| bddcb936-9715-4242-a936-510d8f276e4c | Sonic 3.5 | sonic-3-5 | 1fa5b287-d75e-4268-a1c1-c04c0a9e512a | Cartesia | 1197 | 10 | -10/+10 |
+| 9e67d197-552b-4186-be31-c8ce21a7179b | Soniox TTS Real-Time v2 | soniox-tts-rt-v2 | 2ec53bc5-5f0a-4614-b05b-ddefb9c5d4a5 | Soniox | 1183 | 10 | -10/+10 |
 | bbc80a38-96a7-4fc2-ac14-64e6f2d7ea85 | Luna TTS | luna-tts | 1b623c0b-db8b-401a-b26c-f0a48e0c17e1 | VUI Labs | 1182 | 10 | -10/+10 |
-| 21c9750c-166b-4517-a38b-3c7622bcbd42 | Gradium TTS (Oct 2026) | gradium-tts-oct-2026 | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1178 | 12 | -12/+12 |
-| 2facb921-e71c-4e9a-b1c4-438075208650 | Fish Audio S2.1 Pro (Oct 2026) | s2-1-pro-oct-2026 | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1177 | 11 | -11/+11 |
+| 21c9750c-166b-4517-a38b-3c7622bcbd42 | Gradium TTS (Oct 2026) | gradium-tts-oct-2026 | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1179 | 12 | -12/+12 |
+| 2facb921-e71c-4e9a-b1c4-438075208650 | Fish Audio S2.1 Pro (Oct 2026) | s2-1-pro-oct-2026 | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1178 | 11 | -11/+11 |
 | ca36ae0c-ad25-43bb-b4fe-d2a6378c0e10 | Ming-3.0-tts | ming-3-0-tts | 501421c0-4870-4151-b8c0-fa31662a0b7e | Ant Group | 1174 | 12 | -12/+12 |
-| 0a3ad21b-24f0-45f6-b254-019f58fdef4c | Gradium TTS (Sep 2026) | gradium-tts-sep-2026 | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1171 | 11 | -11/+11 |
 | 1a91c803-1508-4c8e-9327-e05d09b0cfc8 | Speech 2.8 HD | speech-2-8-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1171 | 9 | -9/+9 |
+| 0a3ad21b-24f0-45f6-b254-019f58fdef4c | Gradium TTS (Sep 2026) | gradium-tts-sep-2026 | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1171 | 11 | -11/+11 |
 | 549cd293-e561-4bf3-8e9a-440b61afe4bf | SpaceXAI TTS | xai-text-to-speech | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1166 | 11 | -11/+11 |
-| 59719e55-ec01-44c4-8c40-8ec20242520d | Azure HD 2.5 | azure-hd-2-5 | ef5ce458-9986-4652-915a-e31fac5506b0 | Microsoft | 1159 | 10 | -10/+10 |
-| 58476ab8-ff13-4b24-9340-58d94ebea241 | Falcon 2 | falcon-2 | b4f8bea1-3777-4cfb-a062-0487d3ea1de6 | Murf AI | 1156 | 11 | -11/+11 |
-| 3d455593-5cc5-4b00-bd35-289fe2c785de | Gradium TTS (Aug 2026) | gradium-tts-beta | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1154 | 11 | -11/+11 |
-| 827b69bd-3c20-415c-b5cd-9228e439c326 | Speech 2.8 Turbo | speech-2-8-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1150 | 10 | -10/+10 |
+| 59719e55-ec01-44c4-8c40-8ec20242520d | Azure HD 2.5 | azure-hd-2-5 | ef5ce458-9986-4652-915a-e31fac5506b0 | Microsoft | 1158 | 10 | -10/+10 |
+| 58476ab8-ff13-4b24-9340-58d94ebea241 | Falcon 2 | falcon-2 | b4f8bea1-3777-4cfb-a062-0487d3ea1de6 | Murf AI | 1157 | 11 | -11/+11 |
+| 3d455593-5cc5-4b00-bd35-289fe2c785de | Gradium TTS (Aug 2026) | gradium-tts-beta | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1155 | 11 | -11/+11 |
+| 827b69bd-3c20-415c-b5cd-9228e439c326 | Speech 2.8 Turbo | speech-2-8-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1151 | 10 | -10/+10 |
 | 06e8b0ac-d729-4e81-a9d9-bf5730451311 | Falcon 2.1 | falcon-2.1 | b4f8bea1-3777-4cfb-a062-0487d3ea1de6 | Murf AI | 1150 | 13 | -13/+13 |
-| bfd67e0a-80d2-4fdd-ac5f-1911f2791ed0 | Async Flash v1.5 | async-flash-v1-5 | fccade0c-ac6f-4c87-9c6e-59957a1e93b9 | async | 1138 | 11 | -11/+11 |
-| 7b1ca2ff-3ba6-4071-b78f-925c913725b4 | Step TTS 2 (Mar 2026) | step-tts-2-mar-2026 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1137 | 10 | -10/+10 |
-| 4dc3310f-58c8-428e-a0b0-1bdc5aaed777 | Async Pro v1.0 | async-pro-v1-0 | fccade0c-ac6f-4c87-9c6e-59957a1e93b9 | async | 1134 | 11 | -11/+11 |
+| bfd67e0a-80d2-4fdd-ac5f-1911f2791ed0 | Async Flash v1.5 | async-flash-v1-5 | fccade0c-ac6f-4c87-9c6e-59957a1e93b9 | async | 1137 | 11 | -11/+11 |
+| 7b1ca2ff-3ba6-4071-b78f-925c913725b4 | Step TTS 2 (Mar 2026) | step-tts-2-mar-2026 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1136 | 10 | -10/+10 |
+| 4dc3310f-58c8-428e-a0b0-1bdc5aaed777 | Async Pro v1.0 | async-pro-v1-0 | fccade0c-ac6f-4c87-9c6e-59957a1e93b9 | async | 1135 | 11 | -11/+11 |
 | dcf9eb55-0ddc-43b8-a990-bf89ebd4da75 | Pearl TTS v2 Flash | pearl-tts-v2-flash | 5f005a90-5f39-4c82-8daf-4039e44384bf | NLPearl | 1130 | 15 | -15/+15 |
-| 365ea52f-0abb-4d28-a292-3d77e32fe468 | Speech 2.6 Turbo | speech-2.6-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1128 | 10 | -10/+10 |
+| 365ea52f-0abb-4d28-a292-3d77e32fe468 | Speech 2.6 Turbo | speech-2.6-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1127 | 10 | -10/+10 |
 | 0b68ecd2-8ad5-4035-bafc-e76e61bb536b | Speech 2.6 HD | speech-2.6-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1125 | 10 | -10/+10 |
 | 4d22c37d-8a05-4865-a7a4-9f3b3b6f8249 | Coda v2 | rime-coda-v2 | 2f5ee776-6f01-4c17-8ce2-335e235f45f8 | Rime | 1123 | 12 | -12/+12 |
+| 0b350710-2765-4d69-83d6-1b9b1ca2ab42 | AssemblyAI-TTS-1.1 | assemblyai-tts-1-1 | 4fb0e648-ff21-4fe3-909b-290fba140579 | AssemblyAI | 1115 | 14 | -14/+14 |
 | ae30f7ac-a820-4e67-beb1-93d50b5985bf | SILMA TTS v2 | silma-tts-v2 | de9fca17-0f5d-4dbe-9ce3-1cb835a3721d | SILMA AI | 1115 | 12 | -12/+12 |
 | 06b8f3e3-e4fe-4cf7-9774-30816972bb59 | Chatterbox HD | chatterbox-hd | cca8a754-6c73-4b9f-aaad-aa10f0adb8e4 | Resemble AI | 1109 | 11 | -11/+11 |
 | 4a2776b8-a0c6-42f2-8ebe-db364f1ddf13 | TTS-1 HD | tts-1-hd | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1109 | 10 | -10/+10 |
-| fd453d8f-75f5-45b4-84ba-47cfd5ca2a93 | Simba 3.0 | simba-3-0 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1108 | 10 | -10/+10 |
+| fd453d8f-75f5-45b4-84ba-47cfd5ca2a93 | Simba 3.0 | simba-3-0 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1109 | 10 | -10/+10 |
 | 05bb1e1a-09ec-4192-9be4-168267324f30 | Phonon 31M (English) | phonon-31m-en | a7dece53-2775-474b-8a96-8be0a1e0ea38 | Gradium | 1105 | 12 | -12/+12 |
 | 794ee34e-8276-4119-9aae-eff196fee678 | Fish Audio S2 Pro | fish-audio-s2-pro | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1100 | 11 | -11/+11 |
-| 65166a7b-b42c-4a68-b051-9662facd2f91 | Speech-02-HD | speech-02-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1100 | 10 | -10/+10 |
+| 65166a7b-b42c-4a68-b051-9662facd2f91 | Speech-02-HD | speech-02-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1099 | 10 | -10/+10 |
 | 0af2723d-0560-45b0-8cdb-81f19bcdceba | Step Audio EditX (Mar 2026) | step-audio-editx-mar-2026 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1098 | 11 | -11/+11 |
 | b424cd2e-abb9-4131-8f47-7731bdbff455 | Voxtral TTS | voxtral-tts | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | 1096 | 11 | -11/+11 |
-| 2d3f6b08-353d-40e9-a5e7-a3c1952b2dd8 | Turbo v2.5 | turbo-v2-5 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1094 | 10 | -10/+10 |
+| 2d3f6b08-353d-40e9-a5e7-a3c1952b2dd8 | Turbo v2.5 | turbo-v2-5 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1093 | 10 | -10/+10 |
 | 46730007-0d7b-4395-8077-2b5104ea79b0 | OpenAudio S1 | openaudio-s1 | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1092 | 10 | -10/+10 |
 | 9cd43eb4-f436-4ea2-b3d9-5c912bdea912 | Multilingual v2 | multilingual-v2 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1091 | 10 | -10/+10 |
 | 78588185-b188-46fb-8d06-c06f52009715 | TTS-1 | tts-1 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1089 | 10 | -10/+10 |
 | a3824338-576c-4deb-8446-264eb9895db2 | Gemini 2.5 Flash Lite TTS | gemini-2-5-flash-lite | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1088 | 11 | -11/+11 |
-| 953aeced-7f15-4a02-a2f5-3c9cfccbbb39 | Speech-02-Turbo | speech-02-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1087 | 11 | -11/+11 |
 | 6d2c7daa-7585-4b85-b1db-239c1c29b9a3 | Speech 2.6 | speech-2-6 | c00228db-bdc5-4af4-85ac-44d760b35279 | Hithink | 1086 | 11 | -11/+11 |
+| 953aeced-7f15-4a02-a2f5-3c9cfccbbb39 | Speech-02-Turbo | speech-02-turbo | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1086 | 11 | -11/+11 |
 | 7b6ea07a-99e1-4635-9ea1-beee1b6520d5 | Gemini 2.5 Flash TTS (Dec 2025) | gemini-2-5-flash-dec-2025 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1077 | 11 | -11/+11 |
-| 02265a20-67bc-4892-89d0-f54545b6b4a1 | Studio | studio | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1074 | 11 | -11/+11 |
+| 02265a20-67bc-4892-89d0-f54545b6b4a1 | Studio | studio | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1075 | 11 | -11/+11 |
 | cccb3742-da05-4447-910c-43a5d3eda5b7 | Flash v2.5 | flash-v2-5 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1074 | 10 | -10/+10 |
 | 0707d10e-e111-484c-8fd5-5dbb0a78029e | T2A-01-HD | t2a-01-hd | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1072 | 10 | -10/+10 |
-| 99365f44-415e-4ff2-94c9-59b8b2ec5847 | GPT-Realtime-2 | gpt-realtime-2 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1071 | 11 | -11/+11 |
-| 2b5bb443-e32e-4cb4-a9f2-918c00210211 | Journey | journey | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1069 | 12 | -12/+12 |
+| 99365f44-415e-4ff2-94c9-59b8b2ec5847 | GPT-Realtime-2 | gpt-realtime-2 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1070 | 11 | -11/+11 |
+| 2b5bb443-e32e-4cb4-a9f2-918c00210211 | Journey | journey | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1068 | 12 | -12/+12 |
 | 4ef13968-15ee-4311-a6d1-685f015b0717 | Polly Generative | polly-generative | bb5a4e55-7969-4ab4-8702-3b9fd6547dc2 | Amazon | 1063 | 11 | -11/+11 |
 | a71d7774-e73e-4b6c-8dfe-7963273b2975 | Sonic 3 | sonic3 | 1fa5b287-d75e-4268-a1c1-c04c0a9e512a | Cartesia | 1062 | 11 | -11/+11 |
 | f524429e-7e12-47eb-88df-6a9730f88989 | Chirp 3: HD | chirp3-hd | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1062 | 11 | -11/+11 |
@@ -85,11 +86,11 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 6de03a42-66ce-484a-9c01-95fe9b4d7422 | Kokoro 82M v1.0 | kokoro-82m-v1-0 | 7aef44e5-4337-4f96-afc5-ceb076e18afb | Kokoro | 1060 | 10 | -10/+10 |
 | 5d986332-116b-470b-84d4-4d9bf33cc7a9 | Maya 2 Flash | maya-2-flash | 2dc2b41d-fb75-4fec-8e91-c55cfd34814f | Maya Research | 1052 | 12 | -12/+12 |
 | abdcf494-6c73-4574-ade9-6672cdb21936 | MiMo-V2.5-TTS | mimo-v2-5-tts | 5147c8b4-61d5-4070-9324-8adf8aa144c2 | Xiaomi | 1051 | 11 | -11/+11 |
-| 291fe690-9bbd-452b-a352-87edab0c90b6 | Maya 2 Global | maya-2-global | 2dc2b41d-fb75-4fec-8e91-c55cfd34814f | Maya Research | 1048 | 12 | -12/+12 |
+| 291fe690-9bbd-452b-a352-87edab0c90b6 | Maya 2 Global | maya-2-global | 2dc2b41d-fb75-4fec-8e91-c55cfd34814f | Maya Research | 1049 | 12 | -12/+12 |
 | cddf7ab5-43d6-488f-be03-1dcfbb8955d3 | Coda | rime-coda | 2f5ee776-6f01-4c17-8ce2-335e235f45f8 | Rime | 1048 | 11 | -11/+11 |
 | 081709c5-d010-462f-b6ad-ef128df78cbd | Maya1 | maya-1 | 2dc2b41d-fb75-4fec-8e91-c55cfd34814f | Maya Research | 1047 | 11 | -11/+11 |
 | 77d660c1-f881-41ab-9982-167e09938218 | Flux TTS | flux-tts | e89cf922-cec7-4064-a472-c439f5a04da9 | Deepgram | 1046 | 12 | -12/+12 |
-| 226b8eae-c73f-4f81-a454-243d7e048043 | OpenAudio S1 Mini | openaudio-s1-mini | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1043 | 21 | -21/+21 |
+| 226b8eae-c73f-4f81-a454-243d7e048043 | OpenAudio S1 Mini | openaudio-s1-mini | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1043 | 20 | -20/+20 |
 | 765fd2b5-acb4-490f-a402-eaad710f23e1 | Async Flash v1.0 | asyncflow-v2 | fccade0c-ac6f-4c87-9c6e-59957a1e93b9 | async | 1041 | 11 | -11/+11 |
 | 009f6201-1862-454e-87b5-e2a367bc027f | Octave TTS | octave-tts | a6194e19-3b44-47d8-97b8-7eb2564c5b91 | Hume AI | 1039 | 11 | -11/+11 |
 | 2e9ecf4e-7aca-41ac-9436-a5c0c5664fe0 | Gemini 2.5 Pro (Dec 2025) | gemini-2-5-pro-dec-2025 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1038 | 12 | -12/+12 |
