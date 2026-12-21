@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-image/models/free](https://artificialanalysis.ai/api/v2/media/text-to-image/models/free)
-- Fetched at: 2026-12-20T10:49:09.480144+00:00
-- Model count: 86
+- Fetched at: 2026-12-21T12:57:34.588245+00:00
+- Model count: 87
 
 > Generated from `internal/text-to-image.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -18,6 +18,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 19495b13-2819-4280-a705-97b7700687d5 | MAI-Image-2.7 | mai-image-2-7 | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1206 | 12 | -12/+12 |
 | 9570e1d0-a390-48c1-a270-1317570fe3d5 | GPT Image 2 (high) | gpt-image-2 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1198 | 11 | -11/+11 |
 | 9d1bf57a-e701-4583-963a-81d0146e0a99 | FLUX 3.1 Image (Fast) | flux-3-1-image-fast | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1185 | 12 | -12/+12 |
+| b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | 1185 | 15 | -15/+15 |
 | b0751958-4d0b-4fda-a056-efeb47fa076d | FLUX 3.1 Image (Quality) | flux-3-1-image-quality | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1182 | 12 | -12/+12 |
 | c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 62cc833b-f55a-4489-bcae-54806d4b04ff | KlingAI | 1177 | 12 | -12/+12 |
 | b6f834da-1ca2-4f4c-a215-158970a058fa | Nano Banana 2.1 | nano-banana-2-1 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1171 | 11 | -11/+11 |

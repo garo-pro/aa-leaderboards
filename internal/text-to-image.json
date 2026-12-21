@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-image/models/free",
     "source_description": "Text-to-image arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 86,
-    "fetched_at": "2026-12-20T10:49:09.480144+00:00"
+    "model_count": 87,
+    "fetched_at": "2026-12-21T12:57:34.588245+00:00"
   },
   "models": [
     {
@@ -104,6 +104,18 @@
       "elo": 1185,
       "ci_95": 12,
       "ci95_range": "-12/+12"
+    },
+    {
+      "id": "b1eb02af-fec7-482b-b73c-bd17387b5a0f",
+      "name": "Muse Image 2",
+      "slug": "muse-image-2.0",
+      "creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta"
+      },
+      "elo": 1185,
+      "ci_95": 15,
+      "ci95_range": "-15/+15"
     },
     {
       "id": "b0751958-4d0b-4fda-a056-efeb47fa076d",

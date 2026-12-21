@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-20T10:49:09.480144+00:00
+- Fetched at: 2026-12-21T12:57:34.588245+00:00
 - Model count: 812
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -270,7 +270,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 5016ea75-7b0e-4737-a7e6-1062c6d90fd4 | Gemini 3.5 Flash (Medium) | gemini-3-5-flash-medium | 2026-05-19 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  | 1.5 | 9 | 0.15 |  |  |  |  |  |  |  |
 | 504412c2-2ada-499b-aebf-7e0a35c9d286 | Claude 4 Opus (Non-reasoning) | claude-4-opus | 2025-05-22 | f0aa413f-e8ae-4fcd-9c48-0e049f4f3128 | Anthropic | #cc785c |  |  |  |  |  |  |  |  |  |  | 15 | 75 | 1.5 | 18.75 |  |  |  |  |  |  |
 | 508943e4-e9e1-4d10-9c0e-a7650e9d7315 | EXAONE 4.5 33B (Reasoning) | exaone-4-5-33b | 2026-04-09 | 45157c16-fcbb-4110-b20f-7bca754b6554 | LG AI Research | #df3b8a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 50945556-858a-4154-83e5-8a9d0a211eae | Mistral 5 Nano (Max) | mistral-5-0-nano | 2026-12-17 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 | 33 |  |  | 49 | 53 | 41 |  | 38 | 46 |  | 0.1 | 0.3 | 0.0125 |  |  |  |  |  | 346.93 | 0.56 |
+| 50945556-858a-4154-83e5-8a9d0a211eae | Mistral 5 Nano (Max) | mistral-5-0-nano | 2026-12-17 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 | 33 |  |  | 49 | 53 | 41 |  | 38 | 46 |  | 0.1 | 0.3 | 0.0125 |  |  |  |  |  | 354.84 | 0.58 |
 | 509e94e3-f1cb-43fb-98ff-e0e9872cfd1f | Qwen3.5 27B (Non-reasoning) | qwen3-5-27b-non-reasoning | 2026-02-24 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.3 | 2.4 |  |  |  |  |  |  |  |  |
 | 50f92d5f-f413-4c97-8dab-331101622a28 | Mistral Large 2 (Nov '24) | mistral-large-2 | 2024-11-18 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 512d17ef-13d2-4f65-bf9b-154b0dec7e8d | Kimi K3 (Low) | kimi-k3-low | 2026-07-16 | 0a177021-87dd-4250-9a37-f01df196bfe0 | Kimi | #047AFE |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 |  |  |  |  |  |  |  |

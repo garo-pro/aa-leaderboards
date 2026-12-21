@@ -6,7 +6,7 @@
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 812,
-    "fetched_at": "2026-12-20T10:49:09.480144+00:00"
+    "fetched_at": "2026-12-21T12:57:34.588245+00:00"
   },
   "models": [
     {
@@ -9291,9 +9291,9 @@
         "artificial_analysis_economics_index": 46
       },
       "intelligence_index_cost": {
-        "total_cost": 346.93,
+        "total_cost": 354.84,
         "cost_per_task": {
-          "total_cost": 0.56
+          "total_cost": 0.58
         }
       },
       "pricing": {
