@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free](https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free)
-- Fetched at: 2026-12-21T12:57:34.588245+00:00
-- Model count: 112
+- Fetched at: 2026-12-22T12:40:48.827412+00:00
+- Model count: 113
 
 > Generated from `internal/text-to-speech.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -12,6 +12,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7c372343-eb8f-48dd-b6a7-006cb3e7aa5d | Qwen-Audio-3.1-TTS-Plus | qwen-audio-3-1-tts-plus-provider-voice | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1359 | 17 | -17/+17 |
 | 1743efcc-71b5-415c-9a64-f03c739127ef | Eleven v4 Turbo | eleven-v4-turbo | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1346 | 13 | -13/+13 |
+| d5b70ea1-06c1-4bcf-a77a-dc47f0e81e91 | Mistral Voxtral 3.1 TTS | voxtral-mini-tts-3-1 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | 1344 | 17 | -17/+17 |
 | 5731ba67-aafe-4ebd-be07-5b7f86454d01 | Eleven v4 | eleven-v4 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1341 | 13 | -13/+13 |
 | be67286c-ce75-41aa-948b-1a39235f4132 | Fish Audio S3 Pro | s3-pro | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1340 | 18 | -18/+18 |
 | 2b4a0975-2444-413e-a68d-8085651556b5 | MOSS-TTS-2.0-Pro-Preview | moss-tts-2-0-pro-preview | e29a151f-9037-4b84-88c9-cd551a0cc92f | MOSS AI | 1310 | 16 | -16/+16 |
@@ -31,7 +32,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | b8ae91a5-c9c0-4972-9b31-293bce09c984 | StepAudio 2.5 TTS (Aug 2026) | st260826 | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1217 | 11 | -11/+11 |
 | 2921a8a0-35f6-483d-b183-0c8a1c8bab30 | v3 Conversational | mitty | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1217 | 11 | -11/+11 |
 | bd4e5333-0162-46b3-9e16-4f61159eec6a | Realtime TTS-2 Flash | realtime-tts-2-flash-research-preview | 3aab6d2e-04b0-43ee-996f-d8ef76ac3232 | Inworld | 1216 | 11 | -11/+11 |
-| ec6b1b97-62a5-4bf3-b838-17ab97d632c6 | Voxtral 3 TTS | voxtral-3-tts | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | 1212 | 12 | -12/+12 |
+| ec6b1b97-62a5-4bf3-b838-17ab97d632c6 | Mistral Voxtral 3 TTS | voxtral-3-tts | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | 1212 | 12 | -12/+12 |
 | f4e99fbc-5d73-4e30-8062-031cb3160fcc | AssemblyAI-TTS-1 | assemblyai-tts-1 | 4fb0e648-ff21-4fe3-909b-290fba140579 | AssemblyAI | 1202 | 13 | -13/+13 |
 | 49285d46-f230-416c-aa92-6322c9f60629 | Eleven v3 | eleven-v3 | 8d057760-0a8b-460a-9625-6dd261bb325c | ElevenLabs | 1198 | 10 | -10/+10 |
 | bddcb936-9715-4242-a936-510d8f276e4c | Sonic 3.5 | sonic-3-5 | 1fa5b287-d75e-4268-a1c1-c04c0a9e512a | Cartesia | 1198 | 10 | -10/+10 |

@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free",
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 112,
-    "fetched_at": "2026-12-21T12:57:34.588245+00:00"
+    "model_count": 113,
+    "fetched_at": "2026-12-22T12:40:48.827412+00:00"
   },
   "models": [
     {
@@ -32,6 +32,18 @@
       "elo": 1346,
       "ci_95": 13,
       "ci95_range": "-13/+13"
+    },
+    {
+      "id": "d5b70ea1-06c1-4bcf-a77a-dc47f0e81e91",
+      "name": "Mistral Voxtral 3.1 TTS",
+      "slug": "voxtral-mini-tts-3-1",
+      "creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral"
+      },
+      "elo": 1344,
+      "ci_95": 17,
+      "ci95_range": "-17/+17"
     },
     {
       "id": "5731ba67-aafe-4ebd-be07-5b7f86454d01",
@@ -263,7 +275,7 @@
     },
     {
       "id": "ec6b1b97-62a5-4bf3-b838-17ab97d632c6",
-      "name": "Voxtral 3 TTS",
+      "name": "Mistral Voxtral 3 TTS",
       "slug": "voxtral-3-tts",
       "creator": {
         "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",

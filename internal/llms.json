@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/language/models/free",
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 812,
-    "fetched_at": "2026-12-21T12:57:34.588245+00:00"
+    "model_count": 827,
+    "fetched_at": "2026-12-22T12:40:48.827412+00:00"
   },
   "models": [
     {
@@ -176,6 +176,46 @@
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "name": "Muse Ember 1.1 (High)",
+      "slug": "muse-ember-1-1-high",
+      "release_date": "2026-12-08",
+      "creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta",
+        "color": "#0089f4"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 34,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 39,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_economics_index": 44
+      },
+      "intelligence_index_cost": {
+        "total_cost": 48.87,
+        "cost_per_task": {
+          "total_cost": 0.063
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.07,
+        "price_1m_output_tokens": 0.35,
+        "price_1m_cache_hit_tokens": 0.002,
+        "price_1m_cache_write_tokens": null
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -2710,6 +2750,46 @@
       }
     },
     {
+      "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "slug": "claude-sonnet-5-6-low",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 46,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 58,
+        "artificial_analysis_strategy_and_ops_index": 60,
+        "artificial_analysis_legal_index": 56,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 51,
+        "artificial_analysis_economics_index": 55
+      },
+      "intelligence_index_cost": {
+        "total_cost": 390.64,
+        "cost_per_task": {
+          "total_cost": 0.56
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
       "name": "o3",
       "slug": "o3",
@@ -3461,6 +3541,46 @@
         "price_1m_output_tokens": 0,
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "slug": "claude-opus-5-6-medium",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 59,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 66,
+        "artificial_analysis_strategy_and_ops_index": 68,
+        "artificial_analysis_legal_index": 66,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 64,
+        "artificial_analysis_economics_index": 65
+      },
+      "intelligence_index_cost": {
+        "total_cost": 1173.36,
+        "cost_per_task": {
+          "total_cost": 1.62
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -4929,7 +5049,7 @@
       "pricing": {
         "price_1m_input_tokens": 0.06,
         "price_1m_output_tokens": 0.2,
-        "price_1m_cache_hit_tokens": 0.035,
+        "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -6181,6 +6301,46 @@
         "price_1m_output_tokens": null,
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "slug": "claude-sonnet-5-6",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 59,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 67,
+        "artificial_analysis_strategy_and_ops_index": 68,
+        "artificial_analysis_legal_index": 64,
+        "artificial_analysis_healthcare_and_medical_index": 63,
+        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_economics_index": 64
+      },
+      "intelligence_index_cost": {
+        "total_cost": 4953.58,
+        "cost_per_task": {
+          "total_cost": 7.89
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -8635,6 +8795,46 @@
       }
     },
     {
+      "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "slug": "claude-sonnet-5-6-xhigh",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 57,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 65,
+        "artificial_analysis_strategy_and_ops_index": 66,
+        "artificial_analysis_legal_index": 62,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 61,
+        "artificial_analysis_economics_index": 63
+      },
+      "intelligence_index_cost": {
+        "total_cost": 1862.13,
+        "cost_per_task": {
+          "total_cost": 2.83
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "48e50f00-1fd1-4acc-b337-61078aa341e6",
       "name": "GPT-5 (High)",
       "slug": "gpt-5",
@@ -9156,6 +9356,46 @@
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "slug": "claude-sonnet-5-6-high",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 54,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 65,
+        "artificial_analysis_legal_index": 60,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_economics_index": 60
+      },
+      "intelligence_index_cost": {
+        "total_cost": 964.63,
+        "cost_per_task": {
+          "total_cost": 1.42
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -9870,6 +10110,46 @@
       }
     },
     {
+      "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "slug": "claude-opus-5-6-xhigh",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 62,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 69,
+        "artificial_analysis_strategy_and_ops_index": 70,
+        "artificial_analysis_legal_index": 68,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 67,
+        "artificial_analysis_economics_index": 67
+      },
+      "intelligence_index_cost": {
+        "total_cost": 2410.05,
+        "cost_per_task": {
+          "total_cost": 3.48
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "54c7f3fc-7078-442a-b472-e8691257a88c",
       "name": "Granite 4.0 350M",
       "slug": "granite-4-0-350m",
@@ -10045,6 +10325,41 @@
       }
     },
     {
+      "id": "57897275-148e-49b5-8004-e2559f729d7f",
+      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "slug": "gpt-6-3-astra-default-system-prompt",
+      "release_date": "2026-12-11",
+      "creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI",
+        "color": "#1f1f1f"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_strategy_and_ops_index": null,
+        "artificial_analysis_legal_index": null,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_economics_index": null
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "583498f2-dcb7-42ff-b705-40ce8ef87a88",
       "name": "Astra for Law 6.2 (Max)",
       "slug": "astra-for-law-6-2",
@@ -10101,14 +10416,14 @@
         "artificial_analysis_economics_index": 14
       },
       "intelligence_index_cost": {
-        "total_cost": 140.68,
+        "total_cost": 140.24,
         "cost_per_task": {
           "total_cost": 0.17
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.3,
-        "price_1m_output_tokens": 1.2,
+        "price_1m_input_tokens": 0.32,
+        "price_1m_output_tokens": 1.35,
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
@@ -12061,7 +12376,7 @@
     },
     {
       "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "slug": "kimi-k3-1-pro",
       "release_date": "2026-10-23",
       "creator": {
@@ -12296,14 +12611,14 @@
         "artificial_analysis_economics_index": 29
       },
       "intelligence_index_cost": {
-        "total_cost": 271.76,
+        "total_cost": 325.77,
         "cost_per_task": {
-          "total_cost": 0.41
+          "total_cost": 0.5
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.4,
-        "price_1m_output_tokens": 1.2,
+        "price_1m_input_tokens": 0.35,
+        "price_1m_output_tokens": 1.1,
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
@@ -13545,6 +13860,46 @@
       }
     },
     {
+      "id": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "name": "SubQ Savant 1.5",
+      "slug": "subq-savant-1-5",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "7c56e379-c9f9-4fd7-b075-68f09b95b6c2",
+        "name": "Subquadratic",
+        "color": "#000000"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 37,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 41,
+        "artificial_analysis_healthcare_and_medical_index": 41,
+        "artificial_analysis_engineering_index": 40,
+        "artificial_analysis_economics_index": 44
+      },
+      "intelligence_index_cost": {
+        "total_cost": 546.95,
+        "cost_per_task": {
+          "total_cost": 0.91
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.1,
+        "price_1m_output_tokens": 0.5,
+        "price_1m_cache_hit_tokens": 0.01,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "744fa3c1-42a7-4995-b138-fb6be11f463c",
       "name": "Gemini 3.8 Flash (Medium)",
       "slug": "gemini-3-8-flash-medium",
@@ -13851,15 +14206,15 @@
         "artificial_analysis_economics_index": 41
       },
       "intelligence_index_cost": {
-        "total_cost": 620.29,
+        "total_cost": 2485.22,
         "cost_per_task": {
-          "total_cost": 1.05
+          "total_cost": 4.2
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.075,
-        "price_1m_output_tokens": 0.22,
-        "price_1m_cache_hit_tokens": 0.015,
+        "price_1m_input_tokens": 0.3,
+        "price_1m_output_tokens": 0.9,
+        "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -16645,6 +17000,46 @@
       }
     },
     {
+      "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "slug": "claude-opus-5-6-high",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 61,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 68,
+        "artificial_analysis_strategy_and_ops_index": 69,
+        "artificial_analysis_legal_index": 67,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 66,
+        "artificial_analysis_economics_index": 66
+      },
+      "intelligence_index_cost": {
+        "total_cost": 1561.21,
+        "cost_per_task": {
+          "total_cost": 2.2
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "8ddacd41-bf43-411b-aa30-43ebf0567dd8",
       "name": "Gemini 1.0 Pro",
       "slug": "gemini-1-0-pro",
@@ -17925,6 +18320,41 @@
       }
     },
     {
+      "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "name": "Kimi K3.2 Flash",
+      "slug": "kimi-k3-2-flash",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "0a177021-87dd-4250-9a37-f01df196bfe0",
+        "name": "Kimi",
+        "color": "#047AFE"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 43,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 59,
+        "artificial_analysis_legal_index": 48,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 47,
+        "artificial_analysis_economics_index": 53
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
       "name": "MiniMax M1 80k",
       "slug": "minimax-m1-80k",
@@ -18490,6 +18920,46 @@
       }
     },
     {
+      "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "slug": "claude-opus-5-6",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 65,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 70,
+        "artificial_analysis_strategy_and_ops_index": 74,
+        "artificial_analysis_legal_index": 69,
+        "artificial_analysis_healthcare_and_medical_index": 70,
+        "artificial_analysis_engineering_index": 69,
+        "artificial_analysis_economics_index": 69
+      },
+      "intelligence_index_cost": {
+        "total_cost": 7844.13,
+        "cost_per_task": {
+          "total_cost": 11.56
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
       "id": "a29e66d6-1c3c-456a-8770-59ee3845b35d",
       "name": "Ring-1T",
       "slug": "ring-1t",
@@ -18691,6 +19161,46 @@
         "price_1m_output_tokens": 50,
         "price_1m_cache_hit_tokens": 1,
         "price_1m_cache_write_tokens": 12.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "slug": "claude-opus-5-6-low",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 59,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 64,
+        "artificial_analysis_strategy_and_ops_index": 66,
+        "artificial_analysis_legal_index": 65,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 64,
+        "artificial_analysis_economics_index": 63
+      },
+      "intelligence_index_cost": {
+        "total_cost": 1029.64,
+        "cost_per_task": {
+          "total_cost": 1.44
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -21316,6 +21826,46 @@
         "price_1m_output_tokens": 3,
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "slug": "claude-sonnet-5-6-medium",
+      "release_date": "2026-12-21",
+      "creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "color": "#cc785c"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 49,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 59,
+        "artificial_analysis_strategy_and_ops_index": 61,
+        "artificial_analysis_legal_index": 57,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 54,
+        "artificial_analysis_economics_index": 57
+      },
+      "intelligence_index_cost": {
+        "total_cost": 509.91,
+        "cost_per_task": {
+          "total_cost": 0.74
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -26581,7 +27131,7 @@
         "artificial_analysis_finance_and_accounting_index": 64,
         "artificial_analysis_strategy_and_ops_index": 66,
         "artificial_analysis_legal_index": 63,
-        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_healthcare_and_medical_index": 59,
         "artificial_analysis_engineering_index": 59,
         "artificial_analysis_economics_index": 62
       },
@@ -27135,6 +27685,46 @@
         "price_1m_input_tokens": 0.25,
         "price_1m_output_tokens": 2,
         "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "name": "Muse Ember 1.1 (Xhigh)",
+      "slug": "muse-ember-1-1-xhigh",
+      "release_date": "2026-12-08",
+      "creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta",
+        "color": "#0089f4"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 35,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 41,
+        "artificial_analysis_economics_index": 45
+      },
+      "intelligence_index_cost": {
+        "total_cost": 61.38,
+        "cost_per_task": {
+          "total_cost": 0.0733
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.07,
+        "price_1m_output_tokens": 0.35,
+        "price_1m_cache_hit_tokens": 0.002,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
