@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-- Fetched at: 2026-12-22T12:40:48.827412+00:00
+- Fetched at: 2026-12-23T12:17:37.934377+00:00
 - Model count: 47
 
 Models with an Intelligence Index, sorted by it. Variants of the same model (effort levels) are collapsed to the highest-scoring one.
@@ -26,7 +26,7 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 13 | Muse Wonder Full (Max) | Meta | 46 |  |  |  |  |  | 2026-10-12 |
 | 14 | MiniMax-M4 (Max) | MiniMax | 43 |  |  | 0.8 | 3.1 |  | 2026-12-03 |
 | 15 | Kimi K3.1 Pro (Max) | Kimi | 43 |  |  | 2 | 10 |  | 2026-10-23 |
-| 16 | Kimi K3.2 Flash | Kimi | 43 |  |  |  |  |  | 2026-12-21 |
+| 16 | Kimi K3.2 Flash (Max) | Kimi | 43 |  |  | 0.3 | 1.2 |  | 2026-12-21 |
 | 17 | Muse Wonder (Max) | Meta | 40 |  |  | 4 | 20 |  | 2026-10-12 |
 | 18 | Qwen4 Max | Alibaba | 39 |  |  | 1.5 | 4.5 |  | 2026-11-16 |
 | 19 | DeepSeek V4.1 Flash 1214 (Max) | DeepSeek | 38 |  |  | 0.3 | 1.2 |  | 2026-12-14 |
@@ -40,7 +40,7 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 27 | Grok 4.7 (Xhigh) | SpaceXAI | 34 |  |  | 2 | 6 |  | 2026-09-21 |
 | 28 | Mistral 5 Nano (Max) | Mistral | 33 |  |  | 0.1 | 0.3 |  | 2026-12-17 |
 | 29 | Tencent Hy4 | Tencent | 32 |  |  | 0.83 | 2.5 |  | 2026-11-03 |
-| 30 | Muse Glimmer 1.5 (Xhigh) | Meta | 31 |  |  |  |  |  | 2026-12-18 |
+| 30 | Muse Glimmer 1.5 (Xhigh) | Meta | 31 |  |  | 0.3 | 1.2 |  | 2026-12-18 |
 | 31 | DeepSeek V4.1 Flash 1017 (Max) | DeepSeek | 31 |  |  | 0.3 | 1.2 |  | 2026-10-17 |
 | 32 | ERNIE 5.5 Flash Preview | Baidu | 29 |  |  | 0.28 | 1.13 |  | 2026-11-23 |
 | 33 | Ling 3.2 Flash | InclusionAI | 29 |  |  | 0.3 | 0.9 |  | 2026-12-05 |

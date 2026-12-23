@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/language/models/free",
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 827,
-    "fetched_at": "2026-12-22T12:40:48.827412+00:00"
+    "model_count": 826,
+    "fetched_at": "2026-12-23T12:17:37.934377+00:00"
   },
   "models": [
     {
@@ -10325,41 +10325,6 @@
       }
     },
     {
-      "id": "57897275-148e-49b5-8004-e2559f729d7f",
-      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
-      "slug": "gpt-6-3-astra-default-system-prompt",
-      "release_date": "2026-12-11",
-      "creator": {
-        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
-        "name": "OpenAI",
-        "color": "#1f1f1f"
-      },
-      "evaluations": {
-        "artificial_analysis_intelligence_index": null,
-        "artificial_analysis_coding_index": null,
-        "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": null,
-        "artificial_analysis_strategy_and_ops_index": null,
-        "artificial_analysis_legal_index": null,
-        "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": null
-      },
-      "intelligence_index_cost": null,
-      "pricing": {
-        "price_1m_input_tokens": null,
-        "price_1m_output_tokens": null,
-        "price_1m_cache_hit_tokens": null,
-        "price_1m_cache_write_tokens": null
-      },
-      "performance": {
-        "median_output_tokens_per_second": null,
-        "median_time_to_first_token_seconds": null,
-        "median_time_to_first_answer_token_seconds": null,
-        "median_end_to_end_response_time_seconds": null
-      }
-    },
-    {
       "id": "583498f2-dcb7-42ff-b705-40ce8ef87a88",
       "name": "Astra for Law 6.2 (Max)",
       "slug": "astra-for-law-6-2",
@@ -13881,9 +13846,9 @@
         "artificial_analysis_economics_index": 44
       },
       "intelligence_index_cost": {
-        "total_cost": 546.95,
+        "total_cost": 538.95,
         "cost_per_task": {
-          "total_cost": 0.91
+          "total_cost": 0.89
         }
       },
       "pricing": {
@@ -14780,11 +14745,16 @@
         "artificial_analysis_engineering_index": 36,
         "artificial_analysis_economics_index": 44
       },
-      "intelligence_index_cost": null,
+      "intelligence_index_cost": {
+        "total_cost": 1631.38,
+        "cost_per_task": {
+          "total_cost": 2.77
+        }
+      },
       "pricing": {
-        "price_1m_input_tokens": null,
-        "price_1m_output_tokens": null,
-        "price_1m_cache_hit_tokens": null,
+        "price_1m_input_tokens": 0.3,
+        "price_1m_output_tokens": 1.2,
+        "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -18321,7 +18291,7 @@
     },
     {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
-      "name": "Kimi K3.2 Flash",
+      "name": "Kimi K3.2 Flash (Max)",
       "slug": "kimi-k3-2-flash",
       "release_date": "2026-12-21",
       "creator": {
@@ -18336,16 +18306,21 @@
         "artificial_analysis_finance_and_accounting_index": 53,
         "artificial_analysis_strategy_and_ops_index": 59,
         "artificial_analysis_legal_index": 48,
-        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_healthcare_and_medical_index": 48,
         "artificial_analysis_engineering_index": 47,
         "artificial_analysis_economics_index": 53
       },
-      "intelligence_index_cost": null,
+      "intelligence_index_cost": {
+        "total_cost": 949.43,
+        "cost_per_task": {
+          "total_cost": 1.54
+        }
+      },
       "pricing": {
-        "price_1m_input_tokens": null,
-        "price_1m_output_tokens": null,
-        "price_1m_cache_hit_tokens": null,
-        "price_1m_cache_write_tokens": null
+        "price_1m_input_tokens": 0.3,
+        "price_1m_output_tokens": 1.2,
+        "price_1m_cache_hit_tokens": 0.006,
+        "price_1m_cache_write_tokens": 0.6
       },
       "performance": {
         "median_output_tokens_per_second": null,
@@ -24137,7 +24112,7 @@
       },
       "intelligence_index_cost": null,
       "pricing": {
-        "price_1m_input_tokens": 0.15,
+        "price_1m_input_tokens": 0.17,
         "price_1m_output_tokens": 0.4,
         "price_1m_cache_hit_tokens": 0.14,
         "price_1m_cache_write_tokens": null
@@ -28867,9 +28842,9 @@
       },
       "intelligence_index_cost": null,
       "pricing": {
-        "price_1m_input_tokens": 0.53,
-        "price_1m_output_tokens": 1.59,
-        "price_1m_cache_hit_tokens": 0.38,
+        "price_1m_input_tokens": 0.56,
+        "price_1m_output_tokens": 1.68,
+        "price_1m_cache_hit_tokens": 0.56,
         "price_1m_cache_write_tokens": null
       },
       "performance": {

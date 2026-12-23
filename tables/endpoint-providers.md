@@ -2,9 +2,9 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-Snapshot fetched at: 2026-12-22T12:40:48.827412+00:00
+Snapshot fetched at: 2026-12-23T12:17:37.934377+00:00
 - Provider count: 123
-- Model count: 1183
+- Model count: 1184
 
 > Generated from `internal/*.json` by `scripts/render_by_provider.py`. Do not edit by hand.
 
@@ -162,15 +162,15 @@ Model count: 126
 | Image Editing Arena | c8a7698c-a595-476d-a56b-8b3ef4f239b7 | Wan 2.6 Image | wan_wan-2-6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1041 | 11 | -11/+11 |
 | Image Editing Arena | 7795ac1e-7098-4dc0-9507-cfa8478cda6d | Wan 2.7 | wan-2-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1041 | 11 | -11/+11 |
 | Image Editing Arena | 59b0cb98-b550-40f1-b863-a2daca08ab81 | Qwen Image 2.0 (2026-03-03) | qwen-image-2-0-alibaba-cloud-may-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 969 | 14 | -14/+14 |
-| Text-to-Speech Arena | 7c372343-eb8f-48dd-b6a7-006cb3e7aa5d | Qwen-Audio-3.1-TTS-Plus | qwen-audio-3-1-tts-plus-provider-voice |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1359 | 17 | -17/+17 |
-| Text-to-Speech Arena | 0e0fb28e-5626-439f-a816-e7f05896daf9 | Qwen-Audio-3.0-TTS-Plus | qwen-audio-3-0-tts-plus |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1266 | 11 | -11/+11 |
+| Text-to-Speech Arena | 7c372343-eb8f-48dd-b6a7-006cb3e7aa5d | Qwen-Audio-3.1-TTS-Plus | qwen-audio-3-1-tts-plus-provider-voice |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1365 | 17 | -17/+17 |
+| Text-to-Speech Arena | 0e0fb28e-5626-439f-a816-e7f05896daf9 | Qwen-Audio-3.0-TTS-Plus | qwen-audio-3-0-tts-plus |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1267 | 11 | -11/+11 |
 | Text-to-Speech Arena | f05bc243-0723-4f05-aa19-31341d8f2677 | Qwen3 TTS Flash | qwen3-tts-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 942 | 14 | -14/+14 |
-| Text-to-Speech Arena | 8eb42b0b-213a-4911-b096-a7455e944090 | Qwen3 TTS | qwen3-tts-vc-realtime |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 928 | 13 | -13/+13 |
-| Text-to-Video Arena | 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1196 | 16 | -16/+16 |
+| Text-to-Speech Arena | 8eb42b0b-213a-4911-b096-a7455e944090 | Qwen3 TTS | qwen3-tts-vc-realtime |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 929 | 13 | -13/+13 |
+| Text-to-Video Arena | 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1195 | 16 | -16/+16 |
 | Text-to-Video Arena | ceee978e-c560-4ba9-9405-f7d390a47709 | Wan 3.0 | wan-3-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1138 | 13 | -13/+13 |
-| Text-to-Video Arena | 03ff7ea5-2ee9-4f2d-9c41-01f4279362cb | Wan2.7-260612 | wan2-7-260612 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1027 | 13 | -13/+13 |
-| Image-to-Video Arena | 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1182 | 16 | -16/+16 |
-| Image-to-Video Arena | ceee978e-c560-4ba9-9405-f7d390a47709 | Wan 3.0 | wan-3-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1087 | 13 | -13/+13 |
+| Text-to-Video Arena | 03ff7ea5-2ee9-4f2d-9c41-01f4279362cb | Wan2.7-260612 | wan2-7-260612 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1026 | 13 | -13/+13 |
+| Image-to-Video Arena | 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1185 | 16 | -16/+16 |
+| Image-to-Video Arena | ceee978e-c560-4ba9-9405-f7d390a47709 | Wan 3.0 | wan-3-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1088 | 13 | -13/+13 |
 
 ## Alibaba-ATH
 
@@ -181,7 +181,7 @@ Model count: 4
 | Text-to-Video Arena | e0e60f8f-ad67-4b84-aec9-4da2b9a962d5 | HappyHorse-1.1 | happyhorse-1-1 | 1033 | 13 | -13/+13 |
 | Text-to-Video Arena | a4dc21f8-7a35-497e-90a4-4c9a1593c8ca | HappyHorse-1.0 | happyhorse-1-0 | 1030 | 13 | -13/+13 |
 | Image-to-Video Arena | e0e60f8f-ad67-4b84-aec9-4da2b9a962d5 | HappyHorse-1.1 | happyhorse-1-1 | 1018 | 13 | -13/+13 |
-| Image-to-Video Arena | a4dc21f8-7a35-497e-90a4-4c9a1593c8ca | HappyHorse-1.0 | happyhorse-1-0 | 1013 | 13 | -13/+13 |
+| Image-to-Video Arena | a4dc21f8-7a35-497e-90a4-4c9a1593c8ca | HappyHorse-1.0 | happyhorse-1-0 | 1012 | 13 | -13/+13 |
 
 ## Allen Institute for AI
 
@@ -221,10 +221,10 @@ Model count: 19
 | LLM Leaderboard | e58bbffd-fdc2-412a-b6d7-ca0e3f5d611a | Nova Premier | nova-premier | 2025-04-30 | #FF9900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f4274721-ef28-4121-aa88-8e97267a5a82 | Nova 2.0 Pro Preview (Low) | nova-2-0-pro-reasoning-low | 2025-11-27 | #FF9900 |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fbdf8da1-b341-448c-b3cb-8aff1d8f70b9 | Nova 2.0 Lite (Medium) | nova-2-0-lite-reasoning-medium | 2025-10-29 | #FF9900 |  |  |  |  |  |  |  |  |  |  | 0.3 | 2.5 |  |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Speech Arena | 4ef13968-15ee-4311-a6d1-685f015b0717 | Polly Generative | polly-generative |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1063 | 11 | -11/+11 |
+| Text-to-Speech Arena | 4ef13968-15ee-4311-a6d1-685f015b0717 | Polly Generative | polly-generative |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1064 | 11 | -11/+11 |
 | Text-to-Speech Arena | 8b4be309-2f31-4ff2-be79-a6652c29ab12 | Polly Long-Form | polly-long-form |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1034 | 13 | -13/+13 |
 | Text-to-Speech Arena | eb3b0d75-134b-4e6a-82c5-4db2398d5c07 | Polly Neural | polly-neural |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 898 | 14 | -14/+14 |
-| Text-to-Speech Arena | d3f9b298-8e1a-4328-a2bd-ce3ceea6db1f | Polly Standard | polly-standard |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 826 | 16 | -16/+16 |
+| Text-to-Speech Arena | d3f9b298-8e1a-4328-a2bd-ce3ceea6db1f | Polly Standard | polly-standard |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 827 | 16 | -16/+16 |
 
 ## Ant Group
 
@@ -232,7 +232,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | ca36ae0c-ad25-43bb-b4fe-d2a6378c0e10 | Ming-3.0-tts | ming-3-0-tts | 1174 | 12 | -12/+12 |
+| Text-to-Speech Arena | ca36ae0c-ad25-43bb-b4fe-d2a6378c0e10 | Ming-3.0-tts | ming-3-0-tts | 1175 | 12 | -12/+12 |
 
 ## Anthropic
 
@@ -350,8 +350,8 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | f4e99fbc-5d73-4e30-8062-031cb3160fcc | AssemblyAI-TTS-1 | assemblyai-tts-1 | 1202 | 13 | -13/+13 |
-| Text-to-Speech Arena | 0b350710-2765-4d69-83d6-1b9b1ca2ab42 | AssemblyAI-TTS-1.1 | assemblyai-tts-1-1 | 1115 | 14 | -14/+14 |
+| Text-to-Speech Arena | f4e99fbc-5d73-4e30-8062-031cb3160fcc | AssemblyAI-TTS-1 | assemblyai-tts-1 | 1204 | 13 | -13/+13 |
+| Text-to-Speech Arena | 0b350710-2765-4d69-83d6-1b9b1ca2ab42 | AssemblyAI-TTS-1.1 | assemblyai-tts-1-1 | 1114 | 14 | -14/+14 |
 
 ## async
 
@@ -401,9 +401,9 @@ Model count: 26
 | Image Editing Arena | df44f7b5-8035-4a99-a0bb-ff22149d0464 | FLUX.2 [dev] | flux_flux-2--dev | 1000 | 0 | -0/+0 |
 | Image Editing Arena | e2201d15-3e29-48c6-89ba-e63ccf3dde15 | FLUX.2 [flex] | flux_flux-2--flex | 996 | 14 | -14/+14 |
 | Image Editing Arena | 6443510e-aedc-423b-9a16-478534b16269 | FLUX.2 [klein] 4B | flux_flux-2-klein-4b | 935 | 14 | -14/+14 |
-| Text-to-Video Arena | b0e23926-7240-4277-8480-b3f12c12251b | FLUX 3 | flux-3 | 1096 | 13 | -13/+13 |
+| Text-to-Video Arena | b0e23926-7240-4277-8480-b3f12c12251b | FLUX 3 | flux-3 | 1095 | 13 | -13/+13 |
 | Text-to-Video Arena | 9e606178-a9cc-4bc1-bd91-6ff497d8f4de | FLUX 3.1 (Quality) | flux-3-1-quality | 1093 | 16 | -16/+16 |
-| Image-to-Video Arena | 9e606178-a9cc-4bc1-bd91-6ff497d8f4de | FLUX 3.1 (Quality) | flux-3-1-quality | 1064 | 16 | -16/+16 |
+| Image-to-Video Arena | 9e606178-a9cc-4bc1-bd91-6ff497d8f4de | FLUX 3.1 (Quality) | flux-3-1-quality | 1062 | 15 | -15/+15 |
 | Image-to-Video Arena | b0e23926-7240-4277-8480-b3f12c12251b | FLUX 3 | flux-3 | 1038 | 13 | -13/+13 |
 
 ## Bland AI
@@ -412,7 +412,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 58e4baac-f1c7-4a67-b812-bb7feda26a3b | Bland Speech v3 | bland-0830 | 1029 | 11 | -11/+11 |
+| Text-to-Speech Arena | 58e4baac-f1c7-4a67-b812-bb7feda26a3b | Bland Speech v3 | bland-0830 | 1030 | 11 | -11/+11 |
 
 ## Boson AI
 
@@ -420,7 +420,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 49dc49c3-828e-4af5-8527-49606b4f6e14 | Higgs Audio V3 TTS | higgs-audio-v3-tts | 1032 | 12 | -12/+12 |
+| Text-to-Speech Arena | 49dc49c3-828e-4af5-8527-49606b4f6e14 | Higgs Audio V3 TTS | higgs-audio-v3-tts | 1031 | 12 | -12/+12 |
 
 ## BreezeBlue
 
@@ -428,7 +428,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | d1fcdeff-86ab-46af-b163-bbd062cc80e7 | Breeze TTS 2 | breeze-tts-2 | 1232 | 11 | -11/+11 |
+| Text-to-Speech Arena | d1fcdeff-86ab-46af-b163-bbd062cc80e7 | Breeze TTS 2 | breeze-tts-2 | 1234 | 11 | -11/+11 |
 
 ## Bria
 
@@ -455,11 +455,11 @@ Model count: 16
 | Image Editing Arena | c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3 | Seedream 5.0 Pro | seedream-5-0-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1139 | 11 | -11/+11 |
 | Image Editing Arena | d82c66de-d55a-4b6a-af16-f5bf808431cc | Seedream 5.0 Lite | seedream-5-0-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1059 | 11 | -11/+11 |
 | Image Editing Arena | 08f19008-675e-4d70-98b2-49ad3178c1f0 | Seedream 4.5 | seedream-4-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1038 | 12 | -12/+12 |
-| Text-to-Video Arena | 57913d03-a959-4752-8027-8991612448ed | Dreamina Seedance 2.5 | seedance-2-5-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1109 | 13 | -13/+13 |
+| Text-to-Video Arena | 57913d03-a959-4752-8027-8991612448ed | Dreamina Seedance 2.5 | seedance-2-5-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1108 | 13 | -13/+13 |
 | Text-to-Video Arena | b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0 | Dreamina Seedance 2.0 | seedance-2-0-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1088 | 13 | -13/+13 |
-| Text-to-Video Arena | d1af56ed-8b8d-4bb1-8877-f6b0f14323ce | Dreamina Seedance 2.5 Flash (720p) | seedance-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1080 | 14 | -14/+14 |
+| Text-to-Video Arena | d1af56ed-8b8d-4bb1-8877-f6b0f14323ce | Dreamina Seedance 2.5 Flash (720p) | seedance-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1078 | 14 | -14/+14 |
 | Image-to-Video Arena | 57913d03-a959-4752-8027-8991612448ed | Dreamina Seedance 2.5 | seedance-2-5-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1125 | 13 | -13/+13 |
-| Image-to-Video Arena | d1af56ed-8b8d-4bb1-8877-f6b0f14323ce | Dreamina Seedance 2.5 Flash (720p) | seedance-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1106 | 14 | -14/+14 |
+| Image-to-Video Arena | d1af56ed-8b8d-4bb1-8877-f6b0f14323ce | Dreamina Seedance 2.5 Flash (720p) | seedance-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1105 | 14 | -14/+14 |
 | Image-to-Video Arena | b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0 | Dreamina Seedance 2.0 | seedance-2-0-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1089 | 13 | -13/+13 |
 
 ## Canva
@@ -476,9 +476,9 @@ Model count: 3
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be | Sonic 3.6 | sonic-3-6 | 1296 | 12 | -12/+12 |
-| Text-to-Speech Arena | bddcb936-9715-4242-a936-510d8f276e4c | Sonic 3.5 | sonic-3-5 | 1198 | 10 | -10/+10 |
-| Text-to-Speech Arena | a71d7774-e73e-4b6c-8dfe-7963273b2975 | Sonic 3 | sonic3 | 1062 | 11 | -11/+11 |
+| Text-to-Speech Arena | d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be | Sonic 3.6 | sonic-3-6 | 1298 | 12 | -12/+12 |
+| Text-to-Speech Arena | bddcb936-9715-4242-a936-510d8f276e4c | Sonic 3.5 | sonic-3-5 | 1197 | 10 | -10/+10 |
+| Text-to-Speech Arena | a71d7774-e73e-4b6c-8dfe-7963273b2975 | Sonic 3 | sonic3 | 1063 | 11 | -11/+11 |
 
 ## Celeris
 
@@ -519,7 +519,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | f2f2989e-69d1-4b1c-a419-ee316e6c1c3d | XTTS v2 | xtts-v2 | 914 | 15 | -15/+15 |
+| Text-to-Speech Arena | f2f2989e-69d1-4b1c-a419-ee316e6c1c3d | XTTS v2 | xtts-v2 | 915 | 15 | -15/+15 |
 
 ## Creatify
 
@@ -527,8 +527,8 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | 5d1c9eec-f7e5-46cd-b538-653c3f389803 | Boreal | boreal | 829 | 15 | -15/+15 |
-| Image-to-Video Arena | e57f1c3d-a585-497f-84c6-818adea1abe9 | Boreal-H3 | boreal-h3 | 1120 | 14 | -14/+14 |
+| Text-to-Video Arena | 5d1c9eec-f7e5-46cd-b538-653c3f389803 | Boreal | boreal | 827 | 15 | -15/+15 |
+| Image-to-Video Arena | e57f1c3d-a585-497f-84c6-818adea1abe9 | Boreal-H3 | boreal-h3 | 1121 | 14 | -14/+14 |
 
 ## Databricks
 
@@ -601,7 +601,7 @@ Model count: 43
 | LLM Leaderboard | e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0 | DeepSeek V4.1 Flash 1214 (High) | deepseek-v4-1-flash-1214-high | 2026-12-14 | #2243e6 | 36 |  |  | 46 | 54 | 40 |  | 39 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 580.85 | 0.96 |
 | LLM Leaderboard | e94c7595-a320-4c88-8f07-d9fd50fc4595 | DeepSeek V4 Pro 0813 (High) | deepseek-v4-pro-high | 2026-08-13 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 1.32 | 3.96 | 0.044 |  |  |  |  |  |  |  |
 | LLM Leaderboard | f151fd0b-2139-40cf-a3ec-995e8cedc592 | DeepSeek V4.1 Flash 1017 (Max) | deepseek-v4-1-flash-1017 | 2026-10-17 | #2243e6 | 31 |  |  | 44 | 52 | 39 | 39 | 35 | 41 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 478.37 | 0.69 |
-| LLM Leaderboard | fb65266f-5a7d-403c-85d5-ccdf0d1ca838 | DeepSeek V3.1 (Non-reasoning) | deepseek-v3-1 | 2025-08-21 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.53 | 1.59 | 0.38 |  |  |  |  |  |  |  |
+| LLM Leaderboard | fb65266f-5a7d-403c-85d5-ccdf0d1ca838 | DeepSeek V3.1 (Non-reasoning) | deepseek-v3-1 | 2025-08-21 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.56 | 1.68 | 0.56 |  |  |  |  |  |  |  |
 | LLM Leaderboard | fe4c0848-e284-4e52-a79d-cdc28392f1a9 | DeepSeek V4 Flash 0731 (Max) | deepseek-v4-flash | 2026-07-31 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.28 | 0.028 |  |  |  |  |  |  |  |
 
 ## ElevenLabs
@@ -610,13 +610,13 @@ Model count: 7
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 1743efcc-71b5-415c-9a64-f03c739127ef | Eleven v4 Turbo | eleven-v4-turbo | 1346 | 13 | -13/+13 |
-| Text-to-Speech Arena | 5731ba67-aafe-4ebd-be07-5b7f86454d01 | Eleven v4 | eleven-v4 | 1341 | 13 | -13/+13 |
+| Text-to-Speech Arena | 1743efcc-71b5-415c-9a64-f03c739127ef | Eleven v4 Turbo | eleven-v4-turbo | 1347 | 13 | -13/+13 |
+| Text-to-Speech Arena | 5731ba67-aafe-4ebd-be07-5b7f86454d01 | Eleven v4 | eleven-v4 | 1345 | 13 | -13/+13 |
 | Text-to-Speech Arena | 2921a8a0-35f6-483d-b183-0c8a1c8bab30 | v3 Conversational | mitty | 1217 | 11 | -11/+11 |
 | Text-to-Speech Arena | 49285d46-f230-416c-aa92-6322c9f60629 | Eleven v3 | eleven-v3 | 1198 | 10 | -10/+10 |
 | Text-to-Speech Arena | 2d3f6b08-353d-40e9-a5e7-a3c1952b2dd8 | Turbo v2.5 | turbo-v2-5 | 1093 | 10 | -10/+10 |
 | Text-to-Speech Arena | 9cd43eb4-f436-4ea2-b3d9-5c912bdea912 | Multilingual v2 | multilingual-v2 | 1091 | 10 | -10/+10 |
-| Text-to-Speech Arena | cccb3742-da05-4447-910c-43a5d3eda5b7 | Flash v2.5 | flash-v2-5 | 1074 | 10 | -10/+10 |
+| Text-to-Speech Arena | cccb3742-da05-4447-910c-43a5d3eda5b7 | Flash v2.5 | flash-v2-5 | 1075 | 10 | -10/+10 |
 
 ## Fal
 
@@ -631,9 +631,9 @@ Model count: 11
 | Text-to-Image Arena | a7537dba-f8c0-4e26-9693-c593a69a3db8 | Ideogram 4.0 Fast | ideogram-v4-fast | 964 | 11 | -11/+11 |
 | Image Editing Arena | db7a9087-0b50-41f8-ac41-fb48db3aa459 | FLUX.2 [dev] Turbo | fal_flux-2-dev-turbo | 1011 | 14 | -14/+14 |
 | Image Editing Arena | 0413f436-9aa3-4f92-aa34-9432841c1830 | FLUX.2 [dev] Flash | fal_flux-2-dev-flash | 1004 | 14 | -14/+14 |
-| Text-to-Video Arena | a7f0b4bb-703a-4563-a318-c6644415cae9 | FLUX 3 Max | flux-3-max | 1136 | 14 | -14/+14 |
-| Text-to-Video Arena | f1da1147-517d-431a-8d98-886d71546d66 | MiniMax H3 Max | minimax-h3-max-oct | 1135 | 14 | -14/+14 |
-| Image-to-Video Arena | f1da1147-517d-431a-8d98-886d71546d66 | MiniMax H3 Max | minimax-h3-max-oct | 1121 | 13 | -13/+13 |
+| Text-to-Video Arena | f1da1147-517d-431a-8d98-886d71546d66 | MiniMax H3 Max | minimax-h3-max-oct | 1134 | 13 | -13/+13 |
+| Text-to-Video Arena | a7f0b4bb-703a-4563-a318-c6644415cae9 | FLUX 3 Max | flux-3-max | 1134 | 13 | -13/+13 |
+| Image-to-Video Arena | f1da1147-517d-431a-8d98-886d71546d66 | MiniMax H3 Max | minimax-h3-max-oct | 1122 | 13 | -13/+13 |
 | Image-to-Video Arena | a7f0b4bb-703a-4563-a318-c6644415cae9 | FLUX 3 Max | flux-3-max | 1043 | 13 | -13/+13 |
 
 ## Fish Audio
@@ -643,8 +643,8 @@ Model count: 7
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Speech Arena | be67286c-ce75-41aa-948b-1a39235f4132 | Fish Audio S3 Pro | s3-pro | 1340 | 18 | -18/+18 |
-| Text-to-Speech Arena | 93cb64af-01fd-4f98-bec7-4f70c6c07abb | Fish Audio Drama 3 | drama3 | 1279 | 14 | -14/+14 |
-| Text-to-Speech Arena | e0d591c1-c69a-421b-9e73-6c19c3de6c30 | Fish Audio Drama 3 Preview | drama3-preview | 1241 | 12 | -12/+12 |
+| Text-to-Speech Arena | 93cb64af-01fd-4f98-bec7-4f70c6c07abb | Fish Audio Drama 3 | drama3 | 1281 | 14 | -14/+14 |
+| Text-to-Speech Arena | e0d591c1-c69a-421b-9e73-6c19c3de6c30 | Fish Audio Drama 3 Preview | drama3-preview | 1240 | 12 | -12/+12 |
 | Text-to-Speech Arena | 2facb921-e71c-4e9a-b1c4-438075208650 | Fish Audio S2.1 Pro (Oct 2026) | s2-1-pro-oct-2026 | 1178 | 11 | -11/+11 |
 | Text-to-Speech Arena | 794ee34e-8276-4119-9aae-eff196fee678 | Fish Audio S2 Pro | fish-audio-s2-pro | 1101 | 11 | -11/+11 |
 | Text-to-Speech Arena | 46730007-0d7b-4395-8077-2b5104ea79b0 | OpenAudio S1 | openaudio-s1 | 1092 | 10 | -10/+10 |
@@ -723,7 +723,7 @@ Model count: 117
 | LLM Leaderboard | c6a47d8a-7517-46e2-8383-329fe7241725 | Gemini 2.0 Pro Experimental (Feb '25) | gemini-2-0-pro-experimental-02-05 | 2025-02-05 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | c7667559-d9b6-43f1-8cd8-8bdbc78d190b | Gemini 2.5 Flash Preview (Sep '25) (Reasoning) | gemini-2-5-flash-preview-09-2025-reasoning | 2025-09-25 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | cd26a386-4873-46ff-b853-d239050025a2 | Gemma 4 31B (Reasoning) | gemma-4-31b | 2026-04-02 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | d0aa27aa-4705-4184-9a1d-483b78c9331c | Gemma 4 31B (Non-reasoning) | gemma-4-31b-non-reasoning | 2026-04-02 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.15 | 0.4 | 0.14 |  |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | d0aa27aa-4705-4184-9a1d-483b78c9331c | Gemma 4 31B (Non-reasoning) | gemma-4-31b-non-reasoning | 2026-04-02 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.17 | 0.4 | 0.14 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d1122eff-ee85-4fdc-8a9f-23bee6590667 | Gemini 3 Pro Preview (High) | gemini-3-pro | 2025-11-18 | #34A853 |  |  |  |  |  |  |  |  |  |  | 2 | 12 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d1720545-d0a8-4c15-a53e-ef5ca99ac7ea | Gemma 3 1B Instruct | gemma-3-1b | 2025-03-13 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d366dfa1-d940-4788-aa73-d298c45699b3 | Gemini 4 Argon (High) | gemini-4-argon | 2026-09-30 | #34A853 |  |  |  |  |  |  | 50 |  |  |  | 4 | 20 | 0.2 |  |  |  |  |  |  |  |  |  |  |
@@ -751,28 +751,28 @@ Model count: 117
 | Image Editing Arena | 6a5056eb-6854-43c4-bf18-01d185ce9e2f | Nano Banana Pro (Gemini 3 Pro Image) | gemini_nano-banana-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1114 | 11 | -11/+11 |
 | Image Editing Arena | 7f1079f3-b886-4ac1-bd3e-7059da87ff28 | Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) | nano-banana-2-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1054 | 11 | -11/+11 |
 | Image Editing Arena | ead01c00-8518-4f8d-8033-76fcaef910fd | Nano Banana (Gemini 2.5 Flash Image) | google_gemini-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 983 | 12 | -12/+12 |
-| Text-to-Speech Arena | e4a3c98a-0ac3-4039-a189-a820368ec76c | Gemini 3.8 Flash TTS | gemini-3-8-flash-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1287 | 11 | -11/+11 |
-| Text-to-Speech Arena | 0bacd380-cb3b-4fc9-956d-dd50711ba8bf | Gemini 3.8 Flash-Lite TTS | gemini-3-8-flash-lite-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1270 | 11 | -11/+11 |
+| Text-to-Speech Arena | e4a3c98a-0ac3-4039-a189-a820368ec76c | Gemini 3.8 Flash TTS | gemini-3-8-flash-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1289 | 11 | -11/+11 |
+| Text-to-Speech Arena | 0bacd380-cb3b-4fc9-956d-dd50711ba8bf | Gemini 3.8 Flash-Lite TTS | gemini-3-8-flash-lite-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1269 | 11 | -11/+11 |
 | Text-to-Speech Arena | abed0fa5-3a5e-4346-8559-5c9090924546 | Gemini 3.1 Flash TTS | gemini-3-1-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1221 | 10 | -10/+10 |
 | Text-to-Speech Arena | a3824338-576c-4deb-8446-264eb9895db2 | Gemini 2.5 Flash Lite TTS | gemini-2-5-flash-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1088 | 11 | -11/+11 |
 | Text-to-Speech Arena | 7b6ea07a-99e1-4635-9ea1-beee1b6520d5 | Gemini 2.5 Flash TTS (Dec 2025) | gemini-2-5-flash-dec-2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1077 | 11 | -11/+11 |
 | Text-to-Speech Arena | 02265a20-67bc-4892-89d0-f54545b6b4a1 | Studio | studio |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1075 | 11 | -11/+11 |
-| Text-to-Speech Arena | 2b5bb443-e32e-4cb4-a9f2-918c00210211 | Journey | journey |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1068 | 12 | -12/+12 |
+| Text-to-Speech Arena | 2b5bb443-e32e-4cb4-a9f2-918c00210211 | Journey | journey |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1069 | 12 | -12/+12 |
 | Text-to-Speech Arena | f524429e-7e12-47eb-88df-6a9730f88989 | Chirp 3: HD | chirp3-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1062 | 11 | -11/+11 |
 | Text-to-Speech Arena | 2e9ecf4e-7aca-41ac-9436-a5c0c5664fe0 | Gemini 2.5 Pro (Dec 2025) | gemini-2-5-pro-dec-2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1038 | 12 | -12/+12 |
 | Text-to-Speech Arena | 16ad3e89-cc78-4478-a5a0-a048b5c72cfb | WaveNet | wavenet |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 916 | 12 | -12/+12 |
 | Text-to-Speech Arena | 666ff702-a2c8-413a-a8df-61902a6e7cb9 | Neural2 | neural2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 891 | 12 | -12/+12 |
-| Text-to-Speech Arena | 7efc9790-17f6-44a5-8b4f-897deaeb0088 | Standard | standard |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 885 | 12 | -12/+12 |
-| Text-to-Video Arena | 939dcfbc-2322-4224-bfdb-5395c4046b6c | Gemini Omni Flash 1.2 | gemini-omni-flash-1-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1110 | 14 | -14/+14 |
-| Text-to-Video Arena | 91ad83d7-be21-4595-952a-2eefee3360e5 | Gemini Omni Flash 1.1 | gemini-omni-flash-1-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1076 | 13 | -13/+13 |
-| Text-to-Video Arena | b8dc1338-a685-4c03-ad98-cf61226547b0 | Veo 3.1 | veo-3-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 957 | 13 | -13/+13 |
-| Text-to-Video Arena | f3c7e331-2b60-4f87-bc9c-363264f211a8 | Veo 3.1 Fast | veo-3-1-fast |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 951 | 13 | -13/+13 |
-| Text-to-Video Arena | a8f7ab65-828a-4166-8fbf-616cbb01d773 | Veo 3.1 Lite | veo-3-1-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 939 | 13 | -13/+13 |
-| Image-to-Video Arena | 939dcfbc-2322-4224-bfdb-5395c4046b6c | Gemini Omni Flash 1.2 | gemini-omni-flash-1-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1053 | 14 | -14/+14 |
-| Image-to-Video Arena | 91ad83d7-be21-4595-952a-2eefee3360e5 | Gemini Omni Flash 1.1 | gemini-omni-flash-1-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1016 | 13 | -13/+13 |
+| Text-to-Speech Arena | 7efc9790-17f6-44a5-8b4f-897deaeb0088 | Standard | standard |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 885 | 13 | -13/+13 |
+| Text-to-Video Arena | 939dcfbc-2322-4224-bfdb-5395c4046b6c | Gemini Omni Flash 1.2 | gemini-omni-flash-1-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1109 | 14 | -14/+14 |
+| Text-to-Video Arena | 91ad83d7-be21-4595-952a-2eefee3360e5 | Gemini Omni Flash 1.1 | gemini-omni-flash-1-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1075 | 13 | -13/+13 |
+| Text-to-Video Arena | b8dc1338-a685-4c03-ad98-cf61226547b0 | Veo 3.1 | veo-3-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 955 | 13 | -13/+13 |
+| Text-to-Video Arena | f3c7e331-2b60-4f87-bc9c-363264f211a8 | Veo 3.1 Fast | veo-3-1-fast |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 950 | 13 | -13/+13 |
+| Text-to-Video Arena | a8f7ab65-828a-4166-8fbf-616cbb01d773 | Veo 3.1 Lite | veo-3-1-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 938 | 13 | -13/+13 |
+| Image-to-Video Arena | 939dcfbc-2322-4224-bfdb-5395c4046b6c | Gemini Omni Flash 1.2 | gemini-omni-flash-1-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1052 | 14 | -14/+14 |
+| Image-to-Video Arena | 91ad83d7-be21-4595-952a-2eefee3360e5 | Gemini Omni Flash 1.1 | gemini-omni-flash-1-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1015 | 13 | -13/+13 |
 | Image-to-Video Arena | b8dc1338-a685-4c03-ad98-cf61226547b0 | Veo 3.1 | veo-3-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 944 | 13 | -13/+13 |
 | Image-to-Video Arena | f3c7e331-2b60-4f87-bc9c-363264f211a8 | Veo 3.1 Fast | veo-3-1-fast |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 925 | 14 | -14/+14 |
-| Image-to-Video Arena | a8f7ab65-828a-4166-8fbf-616cbb01d773 | Veo 3.1 Lite | veo-3-1-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 918 | 14 | -14/+14 |
+| Image-to-Video Arena | a8f7ab65-828a-4166-8fbf-616cbb01d773 | Veo 3.1 Lite | veo-3-1-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 919 | 14 | -14/+14 |
 
 ## Gradium
 
@@ -780,8 +780,8 @@ Model count: 4
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 21c9750c-166b-4517-a38b-3c7622bcbd42 | Gradium TTS (Oct 2026) | gradium-tts-oct-2026 | 1178 | 12 | -12/+12 |
-| Text-to-Speech Arena | 0a3ad21b-24f0-45f6-b254-019f58fdef4c | Gradium TTS (Sep 2026) | gradium-tts-sep-2026 | 1171 | 11 | -11/+11 |
+| Text-to-Speech Arena | 21c9750c-166b-4517-a38b-3c7622bcbd42 | Gradium TTS (Oct 2026) | gradium-tts-oct-2026 | 1180 | 12 | -12/+12 |
+| Text-to-Speech Arena | 0a3ad21b-24f0-45f6-b254-019f58fdef4c | Gradium TTS (Sep 2026) | gradium-tts-sep-2026 | 1172 | 11 | -11/+11 |
 | Text-to-Speech Arena | 3d455593-5cc5-4b00-bd35-289fe2c785de | Gradium TTS (Aug 2026) | gradium-tts-beta | 1155 | 11 | -11/+11 |
 | Text-to-Speech Arena | 05bb1e1a-09ec-4192-9be4-168267324f30 | Phonon 31M (English) | phonon-31m-en | 1105 | 12 | -12/+12 |
 
@@ -791,8 +791,8 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | af7808f7-e0bf-4832-9e2e-65c036899b95 | HeyGen Video 1 | heygen-video-1 | 1142 | 12 | -12/+12 |
-| Image-to-Video Arena | af7808f7-e0bf-4832-9e2e-65c036899b95 | HeyGen Video 1 | heygen-video-1 | 1110 | 13 | -13/+13 |
+| Text-to-Video Arena | af7808f7-e0bf-4832-9e2e-65c036899b95 | HeyGen Video 1 | heygen-video-1 | 1141 | 12 | -12/+12 |
+| Image-to-Video Arena | af7808f7-e0bf-4832-9e2e-65c036899b95 | HeyGen Video 1 | heygen-video-1 | 1109 | 12 | -12/+12 |
 
 ## HiDream
 
@@ -803,7 +803,7 @@ Model count: 4
 | Text-to-Image Arena | 1308be83-54a3-4284-880e-bd31996a9225 | HiDream-O1-Image-1.5 | hidream-o1-image-1-5 | 1021 | 10 | -10/+10 |
 | Text-to-Image Arena | 5eb8a48a-334c-4770-b722-3bf5a1842c12 | HiDream-O1-Image | hidream-o1-image | 979 | 9 | -9/+9 |
 | Image Editing Arena | 7c9dfc60-7a3f-4ff9-98f8-05633c3d22cf | HiDream-O1-Edit-2.0 | hidream-o1-edit-2-0 | 1106 | 12 | -12/+12 |
-| Image-to-Video Arena | 62bcfc85-c517-4e66-be96-9a130187273b | HiDream-O1-Video-1.1 | hidream-o1-video-1-1 | 1129 | 13 | -13/+13 |
+| Image-to-Video Arena | 62bcfc85-c517-4e66-be96-9a130187273b | HiDream-O1-Video-1.1 | hidream-o1-video-1-1 | 1127 | 13 | -13/+13 |
 
 ## Hithink
 
@@ -913,7 +913,7 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 359b0666-ac70-4eb2-9804-c2bd02e06f9a | Realtime TTS-2 | realtime-tts-2 | 1276 | 12 | -12/+12 |
+| Text-to-Speech Arena | 359b0666-ac70-4eb2-9804-c2bd02e06f9a | Realtime TTS-2 | realtime-tts-2 | 1277 | 12 | -12/+12 |
 | Text-to-Speech Arena | bd4e5333-0162-46b3-9e16-4f61159eec6a | Realtime TTS-2 Flash | realtime-tts-2-flash-research-preview | 1216 | 11 | -11/+11 |
 
 ## Joy Future Academy
@@ -939,7 +939,7 @@ Model count: 14
 | LLM Leaderboard | 66445f84-b2e3-4202-afdc-92ba0f0e5f36 | Kimi K2 0905 | kimi-k2-0905 | 2025-09-05 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.6 | 2.5 |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 665c67ca-09eb-48f0-a7a3-0096e1d5de51 | Kimi K3.1 Pro (Max) | kimi-k3-1-pro | 2026-10-23 | #047AFE | 43 |  |  | 54 | 58 | 50 | 49 | 47 | 53 |  | 2 | 10 | 0.2 |  |  |  |  |  | 3188.72 | 4.59 |
 | LLM Leaderboard | 8d0cb231-7303-452c-9923-a9620b948475 | Kimi K2.7 Code | kimi-k2-7-code | 2026-06-12 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.95 | 4 | 0.19 |  |  |  |  |  |  |  |
-| LLM Leaderboard | 9c369cb1-c6e7-4d29-a3a4-bd937efa02ce | Kimi K3.2 Flash | kimi-k3-2-flash | 2026-12-21 | #047AFE | 43 |  |  | 53 | 59 | 48 |  | 47 | 53 |  |  |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 9c369cb1-c6e7-4d29-a3a4-bd937efa02ce | Kimi K3.2 Flash (Max) | kimi-k3-2-flash | 2026-12-21 | #047AFE | 43 |  |  | 53 | 59 | 48 | 48 | 47 | 53 |  | 0.3 | 1.2 | 0.006 | 0.6 |  |  |  |  | 949.43 | 1.54 |
 | LLM Leaderboard | a550ffca-f89e-4381-ade6-a85dc6a1fb4c | Kimi K2.5 (Reasoning) | kimi-k2-5 | 2026-01-27 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.55 | 2.75 | 0.33 |  |  |  |  |  |  |  |
 | LLM Leaderboard | ba04694d-326a-4a6a-8f1b-46316f872a7f | Kimi K2.5 (Non-reasoning) | kimi-k2-5-non-reasoning | 2026-01-27 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.6 | 3 |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | bddebfd3-0a8d-47f5-b722-bc4c2ca5a5dc | Kimi K2 Thinking | kimi-k2-thinking | 2025-11-06 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.6 | 2.5 |  |  |  |  |  |  |  |  |
@@ -947,20 +947,22 @@ Model count: 14
 
 ## KlingAI
 
-Model count: 10
+Model count: 12
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Image Arena | c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 1177 | 12 | -12/+12 |
 | Image Editing Arena | c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 1182 | 12 | -12/+12 |
+| Text-to-Video Arena | 24560c8e-f93a-4e8b-b58c-fe9f3590294d | Kling 4.5 Preview | kling-4-5-preview | 1239 | 15 | -15/+15 |
 | Text-to-Video Arena | 19004fef-bfc0-43c4-b9bb-a7a101e322a7 | Kling 4.0 | kling-4-0 | 1115 | 14 | -14/+14 |
 | Text-to-Video Arena | d149ad95-b3b2-4d23-8611-07a84c1a0e7f | Kling 3.0 1080p (Pro) | kling-3-0-pro | 1000 | 0 | -0/+0 |
-| Text-to-Video Arena | 553f28a1-95de-4991-9084-d9275d862f68 | Kling 3.0 Omni 1080p (Pro) | kling-o3-pro | 989 | 13 | -13/+13 |
-| Text-to-Video Arena | 46b5ed93-3586-4fc3-875b-4231492aea82 | Kling O1 Pro (January) | kling-o1-pro-january | 889 | 14 | -14/+14 |
-| Image-to-Video Arena | 19004fef-bfc0-43c4-b9bb-a7a101e322a7 | Kling 4.0 | kling-4-0 | 1129 | 14 | -14/+14 |
-| Image-to-Video Arena | 553f28a1-95de-4991-9084-d9275d862f68 | Kling 3.0 Omni 1080p (Pro) | kling-o3-pro | 1011 | 13 | -13/+13 |
+| Text-to-Video Arena | 553f28a1-95de-4991-9084-d9275d862f68 | Kling 3.0 Omni 1080p (Pro) | kling-o3-pro | 987 | 13 | -13/+13 |
+| Text-to-Video Arena | 46b5ed93-3586-4fc3-875b-4231492aea82 | Kling O1 Pro (January) | kling-o1-pro-january | 888 | 14 | -14/+14 |
+| Image-to-Video Arena | 24560c8e-f93a-4e8b-b58c-fe9f3590294d | Kling 4.5 Preview | kling-4-5-preview | 1194 | 15 | -15/+15 |
+| Image-to-Video Arena | 19004fef-bfc0-43c4-b9bb-a7a101e322a7 | Kling 4.0 | kling-4-0 | 1128 | 14 | -14/+14 |
+| Image-to-Video Arena | 553f28a1-95de-4991-9084-d9275d862f68 | Kling 3.0 Omni 1080p (Pro) | kling-o3-pro | 1010 | 13 | -13/+13 |
 | Image-to-Video Arena | d149ad95-b3b2-4d23-8611-07a84c1a0e7f | Kling 3.0 1080p (Pro) | kling-3-0-pro | 1000 | 0 | -0/+0 |
-| Image-to-Video Arena | 46b5ed93-3586-4fc3-875b-4231492aea82 | Kling O1 Pro (January) | kling-o1-pro-january | 871 | 14 | -14/+14 |
+| Image-to-Video Arena | 46b5ed93-3586-4fc3-875b-4231492aea82 | Kling O1 Pro (January) | kling-o1-pro-january | 870 | 14 | -14/+14 |
 
 ## Kokoro
 
@@ -1006,7 +1008,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | e57717ab-0e5f-40eb-a585-02ac00fc796b | Kugel 3 | kugel-3 | 931 | 12 | -12/+12 |
+| Text-to-Speech Arena | e57717ab-0e5f-40eb-a585-02ac00fc796b | Kugel 3 | kugel-3 | 932 | 12 | -12/+12 |
 
 ## KwaiKAT
 
@@ -1039,13 +1041,13 @@ Model count: 8
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | 791ff10c-594f-418b-9c1a-39313784d759 | LTX-2.5 Pro | ltx-2-5-pro | 924 | 14 | -14/+14 |
-| Text-to-Video Arena | b5343afd-4bff-4e97-99fc-1e2edf2e8eb1 | LTX-2.5 Fast | ltx-2-5-fast | 924 | 14 | -14/+14 |
-| Text-to-Video Arena | 40f64093-99b7-4e9b-9705-651fc5b436c4 | LTX-2.3 Fast | ltx-2-3-fast | 845 | 14 | -14/+14 |
-| Text-to-Video Arena | c783d9aa-c387-4f44-b371-563fd9bab06d | LTX-2.3 Pro | ltx-2-3-pro | 832 | 15 | -15/+15 |
-| Image-to-Video Arena | b5343afd-4bff-4e97-99fc-1e2edf2e8eb1 | LTX-2.5 Fast | ltx-2-5-fast | 910 | 14 | -14/+14 |
-| Image-to-Video Arena | 791ff10c-594f-418b-9c1a-39313784d759 | LTX-2.5 Pro | ltx-2-5-pro | 896 | 14 | -14/+14 |
-| Image-to-Video Arena | 40f64093-99b7-4e9b-9705-651fc5b436c4 | LTX-2.3 Fast | ltx-2-3-fast | 820 | 15 | -15/+15 |
+| Text-to-Video Arena | 791ff10c-594f-418b-9c1a-39313784d759 | LTX-2.5 Pro | ltx-2-5-pro | 923 | 14 | -14/+14 |
+| Text-to-Video Arena | b5343afd-4bff-4e97-99fc-1e2edf2e8eb1 | LTX-2.5 Fast | ltx-2-5-fast | 922 | 14 | -14/+14 |
+| Text-to-Video Arena | 40f64093-99b7-4e9b-9705-651fc5b436c4 | LTX-2.3 Fast | ltx-2-3-fast | 844 | 14 | -14/+14 |
+| Text-to-Video Arena | c783d9aa-c387-4f44-b371-563fd9bab06d | LTX-2.3 Pro | ltx-2-3-pro | 831 | 14 | -14/+14 |
+| Image-to-Video Arena | b5343afd-4bff-4e97-99fc-1e2edf2e8eb1 | LTX-2.5 Fast | ltx-2-5-fast | 909 | 14 | -14/+14 |
+| Image-to-Video Arena | 791ff10c-594f-418b-9c1a-39313784d759 | LTX-2.5 Pro | ltx-2-5-pro | 895 | 14 | -14/+14 |
+| Image-to-Video Arena | 40f64093-99b7-4e9b-9705-651fc5b436c4 | LTX-2.3 Fast | ltx-2-3-fast | 821 | 15 | -15/+15 |
 | Image-to-Video Arena | c783d9aa-c387-4f44-b371-563fd9bab06d | LTX-2.3 Pro | ltx-2-3-pro | 814 | 15 | -15/+15 |
 
 ## Liquid AI
@@ -1086,7 +1088,7 @@ Model count: 5
 | Text-to-Image Arena | 6cd594e7-1871-45e2-a33d-dc73fd4aac11 | Luma UNI 1 | luma-uni-1 | 997 | 11 | -11/+11 |
 | Image Editing Arena | a71a9c1d-a20f-4237-8e36-8a58558e2edc | Luma UNI 1 Max | luma-uni-1-max | 1076 | 11 | -11/+11 |
 | Image Editing Arena | 6cd594e7-1871-45e2-a33d-dc73fd4aac11 | Luma UNI 1 | luma-uni-1 | 1044 | 11 | -11/+11 |
-| Image-to-Video Arena | 436ab581-ac8e-4c14-9d9d-67507a1eddab | Ray 3.2 | ray-3-2 | 814 | 16 | -16/+16 |
+| Image-to-Video Arena | 436ab581-ac8e-4c14-9d9d-67507a1eddab | Ray 3.2 | ray-3-2 | 815 | 16 | -16/+16 |
 
 ## Maya Research
 
@@ -1095,8 +1097,8 @@ Model count: 3
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Speech Arena | 5d986332-116b-470b-84d4-4d9bf33cc7a9 | Maya 2 Flash | maya-2-flash | 1052 | 12 | -12/+12 |
-| Text-to-Speech Arena | 291fe690-9bbd-452b-a352-87edab0c90b6 | Maya 2 Global | maya-2-global | 1049 | 12 | -12/+12 |
-| Text-to-Speech Arena | 081709c5-d010-462f-b6ad-ef128df78cbd | Maya1 | maya-1 | 1047 | 11 | -11/+11 |
+| Text-to-Speech Arena | 291fe690-9bbd-452b-a352-87edab0c90b6 | Maya 2 Global | maya-2-global | 1050 | 12 | -12/+12 |
+| Text-to-Speech Arena | 081709c5-d010-462f-b6ad-ef128df78cbd | Maya1 | maya-1 | 1048 | 11 | -11/+11 |
 
 ## Meta
 
@@ -1117,7 +1119,7 @@ Model count: 38
 | LLM Leaderboard | 71e8d48c-1920-4f27-8ea9-1f10becc615a | Llama 3.2 Instruct 3B | llama-3-2-instruct-3b | 2024-09-25 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 739684ba-0f63-4e2a-b4ee-30741c9e9320 | Llama 3.1 Instruct 8B | llama-3-1-instruct-8b | 2024-07-23 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.15 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 77d3633a-0341-4326-965b-6dd3fc23cb55 | Muse Ember 1.1 (Max) | muse-ember-1-1 | 2026-12-08 | #0089f4 | 37 |  |  | 47 | 49 | 40 | 41 | 42 | 46 | 73.64 | 0.0882 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 79f4d93a-79c0-45cb-a5b0-7435a23ed35a | Muse Glimmer 1.5 (Xhigh) | muse-glimmer-1-5 | 2026-12-18 | #0089f4 | 31 |  |  | 43 | 46 | 38 | 37 | 36 | 44 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 79f4d93a-79c0-45cb-a5b0-7435a23ed35a | Muse Glimmer 1.5 (Xhigh) | muse-glimmer-1-5 | 2026-12-18 | #0089f4 | 31 |  |  | 43 | 46 | 38 | 37 | 36 | 44 | 1631.38 | 2.77 | 0.3 | 1.2 | 0.04 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7a64ffc4-36c3-4369-981e-73abdd6ff5e2 | Muse Ember (Xhigh) | muse-ember-xhigh | 2026-11-09 | #0089f4 |  |  |  |  |  |  |  | 37 |  |  |  | 0.1 | 0.5 | 0.004 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 80f7860a-7665-4658-9f05-15bccf5f832f | Llama 3.2 Instruct 1B | llama-3-2-instruct-1b | 2024-09-25 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 82879bb8-89fb-4adc-b519-315b8ef30b77 | Llama 3 Instruct 8B | llama-3-instruct-8b | 2024-04-18 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  | 0.05 | 0.25 |  |  |  |  |  |  |  |  |  |  |
@@ -1140,8 +1142,8 @@ Model count: 38
 | Text-to-Image Arena | 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1127 | 11 | -11/+11 |
 | Image Editing Arena | b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1161 | 15 | -15/+15 |
 | Image Editing Arena | 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1132 | 11 | -11/+11 |
-| Text-to-Video Arena | 0cc9dd73-bd38-4732-8952-109312487d8e | Muse Video 2 (720p) | muse-video-2-720p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1251 | 14 | -14/+14 |
-| Image-to-Video Arena | 0cc9dd73-bd38-4732-8952-109312487d8e | Muse Video 2 (720p) | muse-video-2-720p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1181 | 14 | -14/+14 |
+| Text-to-Video Arena | 0cc9dd73-bd38-4732-8952-109312487d8e | Muse Video 2 (720p) | muse-video-2-720p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1250 | 14 | -14/+14 |
+| Image-to-Video Arena | 0cc9dd73-bd38-4732-8952-109312487d8e | Muse Video 2 (720p) | muse-video-2-720p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1182 | 14 | -14/+14 |
 
 ## MetaVoice
 
@@ -1213,15 +1215,15 @@ Model count: 27
 | Image Editing Arena | 5c408cba-eb9a-4806-a44c-1d77030e9990 | H3-Image Highspeed | minimax-h3-image-highspeed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1132 | 13 | -13/+13 |
 | Image Editing Arena | 9b61629e-500e-452f-bfaa-5e3cd11f545d | H3-Image | minimax-h3-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1130 | 13 | -13/+13 |
 | Text-to-Speech Arena | 1a91c803-1508-4c8e-9327-e05d09b0cfc8 | Speech 2.8 HD | speech-2-8-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1172 | 9 | -9/+9 |
-| Text-to-Speech Arena | 827b69bd-3c20-415c-b5cd-9228e439c326 | Speech 2.8 Turbo | speech-2-8-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1151 | 10 | -10/+10 |
+| Text-to-Speech Arena | 827b69bd-3c20-415c-b5cd-9228e439c326 | Speech 2.8 Turbo | speech-2-8-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1150 | 10 | -10/+10 |
 | Text-to-Speech Arena | 365ea52f-0abb-4d28-a292-3d77e32fe468 | Speech 2.6 Turbo | speech-2.6-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1127 | 10 | -10/+10 |
 | Text-to-Speech Arena | 0b68ecd2-8ad5-4035-bafc-e76e61bb536b | Speech 2.6 HD | speech-2.6-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1125 | 10 | -10/+10 |
-| Text-to-Speech Arena | 65166a7b-b42c-4a68-b051-9662facd2f91 | Speech-02-HD | speech-02-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1100 | 10 | -10/+10 |
+| Text-to-Speech Arena | 65166a7b-b42c-4a68-b051-9662facd2f91 | Speech-02-HD | speech-02-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1099 | 10 | -10/+10 |
 | Text-to-Speech Arena | 953aeced-7f15-4a02-a2f5-3c9cfccbbb39 | Speech-02-Turbo | speech-02-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1086 | 11 | -11/+11 |
 | Text-to-Speech Arena | 0707d10e-e111-484c-8fd5-5dbb0a78029e | T2A-01-HD | t2a-01-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1072 | 10 | -10/+10 |
 | Text-to-Speech Arena | c8c8fcf1-03cb-4b63-a6c9-d72cab227b3f | T2A-01-Turbo | t2a-01-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1029 | 11 | -11/+11 |
 | Text-to-Video Arena | da987d84-718f-4ac2-a278-518595967b42 | MiniMax H3 (768p) | minimax-h3-768p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1127 | 13 | -13/+13 |
-| Image-to-Video Arena | da987d84-718f-4ac2-a278-518595967b42 | MiniMax H3 (768p) | minimax-h3-768p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1109 | 13 | -13/+13 |
+| Image-to-Video Arena | da987d84-718f-4ac2-a278-518595967b42 | MiniMax H3 (768p) | minimax-h3-768p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1112 | 13 | -13/+13 |
 
 ## Mistral
 
@@ -1267,8 +1269,8 @@ Model count: 40
 | LLM Leaderboard | e5dd499f-c330-45ec-9ff0-a99209c82af7 | Mistral Small 3 | mistral-small-3 | 2025-01-30 | #f32e02 |  |  |  |  |  |  |  |  |  |  | 0.05 | 0.08 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ea5019ae-b0b7-49a5-80b3-0e584807af0f | Mistral Large 4 (High) | mistral-large-4 | 2026-10-29 | #f32e02 | 24 |  |  | 40 | 44 | 36 | 36 | 31 | 38 |  | 0.7 | 2.1 | 0.07 | 0.7 |  |  |  |  | 1653.86 | 2.77 |  |  |  |
 | Text-to-Speech Arena | d5b70ea1-06c1-4bcf-a77a-dc47f0e81e91 | Mistral Voxtral 3.1 TTS | voxtral-mini-tts-3-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1344 | 17 | -17/+17 |
-| Text-to-Speech Arena | ec6b1b97-62a5-4bf3-b838-17ab97d632c6 | Mistral Voxtral 3 TTS | voxtral-3-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1212 | 12 | -12/+12 |
-| Text-to-Speech Arena | b424cd2e-abb9-4131-8f47-7731bdbff455 | Voxtral TTS | voxtral-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1096 | 11 | -11/+11 |
+| Text-to-Speech Arena | ec6b1b97-62a5-4bf3-b838-17ab97d632c6 | Mistral Voxtral 3 TTS | voxtral-3-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1211 | 12 | -12/+12 |
+| Text-to-Speech Arena | b424cd2e-abb9-4131-8f47-7731bdbff455 | Voxtral TTS | voxtral-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1095 | 11 | -11/+11 |
 
 ## MOSS AI
 
@@ -1276,7 +1278,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 2b4a0975-2444-413e-a68d-8085651556b5 | MOSS-TTS-2.0-Pro-Preview | moss-tts-2-0-pro-preview | 1310 | 16 | -16/+16 |
+| Text-to-Speech Arena | 2b4a0975-2444-413e-a68d-8085651556b5 | MOSS-TTS-2.0-Pro-Preview | moss-tts-2-0-pro-preview | 1311 | 16 | -16/+16 |
 
 ## Motif Technologies
 
@@ -1304,9 +1306,9 @@ Model count: 3
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 58476ab8-ff13-4b24-9340-58d94ebea241 | Falcon 2 | falcon-2 | 1157 | 11 | -11/+11 |
-| Text-to-Speech Arena | 06e8b0ac-d729-4e81-a9d9-bf5730451311 | Falcon 2.1 | falcon-2.1 | 1150 | 13 | -13/+13 |
-| Text-to-Speech Arena | 86d3b629-8222-4ab6-ba77-6d2841fbf212 | Murf Speech Gen 2 | murf-speech-gen-2 | 988 | 12 | -12/+12 |
+| Text-to-Speech Arena | 58476ab8-ff13-4b24-9340-58d94ebea241 | Falcon 2 | falcon-2 | 1158 | 11 | -11/+11 |
+| Text-to-Speech Arena | 06e8b0ac-d729-4e81-a9d9-bf5730451311 | Falcon 2.1 | falcon-2.1 | 1148 | 13 | -13/+13 |
+| Text-to-Speech Arena | 86d3b629-8222-4ab6-ba77-6d2841fbf212 | Murf Speech Gen 2 | murf-speech-gen-2 | 989 | 12 | -12/+12 |
 
 ## Nanbeige
 
@@ -1340,7 +1342,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | dcf9eb55-0ddc-43b8-a990-bf89ebd4da75 | Pearl TTS v2 Flash | pearl-tts-v2-flash | 1130 | 15 | -15/+15 |
+| Text-to-Speech Arena | dcf9eb55-0ddc-43b8-a990-bf89ebd4da75 | Pearl TTS v2 Flash | pearl-tts-v2-flash | 1131 | 15 | -15/+15 |
 
 ## Noiz
 
@@ -1396,11 +1398,11 @@ Model count: 27
 | Text-to-Image Arena | 3ab1625b-0838-4314-a684-3d34328dfe65 | Cosmos3-Super-Text2Image (agentic) | cosmos3-super-text2image-agentic |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 996 | 9 | -9/+9 |
 | Text-to-Image Arena | 498395f7-5cde-4443-9f05-1dfc164caa6f | Cosmos3-Super-Text2Image | cosmos3-super-text2image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 986 | 10 | -10/+10 |
 | Text-to-Image Arena | a972f679-3043-42fd-a8d2-a866b5acb516 | Cosmos3-Super-Text2Image-4Step | cosmos3-super-text2image-4step |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 971 | 10 | -10/+10 |
-| Text-to-Speech Arena | 49198771-e5ea-4c4e-bad9-e57671a92291 | Magpie-Multilingual 357M (Feb 2026) | magpie-multilingual-357m-feb-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1060 | 11 | -11/+11 |
+| Text-to-Speech Arena | 49198771-e5ea-4c4e-bad9-e57671a92291 | Magpie-Multilingual 357M (Feb 2026) | magpie-multilingual-357m-feb-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1061 | 11 | -11/+11 |
 
 ## OpenAI
 
-Model count: 146
+Model count: 145
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,7 +1445,6 @@ Model count: 146
 | LLM Leaderboard | 52eebe3e-6ede-4e46-92db-c5dea49fc410 | GPT-6 Sol (High) | gpt-6-sol-high | 2026-09-22 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 10 | 0.2 | 2.5 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 538e945c-6c27-4fd3-995d-ded80a36cd10 | GPT-5.4 (Low) | gpt-5-4-low | 2026-03-05 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2.5 | 15 | 0.25 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 575498d6-60ec-466b-9372-fea19911fd07 | GPT-4o (March 2025, chatgpt-4o-latest) | gpt-4o-chatgpt-03-25 | 2025-03-27 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 57897275-148e-49b5-8004-e2559f729d7f | GPT-6.3 Astra (Max, Default System Prompt) | gpt-6-3-astra-default-system-prompt | 2026-12-11 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 583498f2-dcb7-42ff-b705-40ce8ef87a88 | Astra for Law 6.2 (Max) | astra-for-law-6-2 | 2026-11-17 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 8 | 40 | 0.4 | 10 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 58b812bf-8498-46db-b834-f43ccc614b61 | GPT-5.6 Luna (Medium) | gpt-5-6-luna-medium | 2026-07-09 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.2 | 0.02 | 0.25 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 592572d5-f789-4106-abbc-fadf2206d10b | GPT-6.2 Astra (Xhigh) | gpt-6-2-astra-xhigh | 2026-11-17 | #1f1f1f |  |  |  |  |  |  | 55 | 60 |  |  | 8 | 40 | 0.4 | 10 |  |  |  |  |  |  |  |  |  |
@@ -1597,10 +1598,10 @@ Model count: 4
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | eded0137-413c-4980-9a0f-b3d14607949b | Pika H3 Flex | pika-h3-flex | 1093 | 13 | -13/+13 |
+| Text-to-Video Arena | eded0137-413c-4980-9a0f-b3d14607949b | Pika H3 Flex | pika-h3-flex | 1094 | 13 | -13/+13 |
 | Text-to-Video Arena | e6709ae3-1527-4977-9b9a-aa13dbbc3647 | Pika 2.5 | pika-2-5 | 828 | 15 | -15/+15 |
-| Image-to-Video Arena | eded0137-413c-4980-9a0f-b3d14607949b | Pika H3 Flex | pika-h3-flex | 1097 | 13 | -13/+13 |
-| Image-to-Video Arena | e6709ae3-1527-4977-9b9a-aa13dbbc3647 | Pika 2.5 | pika-2-5 | 838 | 15 | -15/+15 |
+| Image-to-Video Arena | eded0137-413c-4980-9a0f-b3d14607949b | Pika H3 Flex | pika-h3-flex | 1096 | 13 | -13/+13 |
+| Image-to-Video Arena | e6709ae3-1527-4977-9b9a-aa13dbbc3647 | Pika 2.5 | pika-2-5 | 838 | 14 | -14/+14 |
 
 ## PixVerse
 
@@ -1609,11 +1610,11 @@ Model count: 6
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Video Arena | c624ed63-f983-452a-8cff-cda3d566687b | PixVerse V7 | pixverse-v7 | 1195 | 14 | -14/+14 |
-| Text-to-Video Arena | 0c062f7b-ef60-484b-b9a6-8f5b6abeee49 | PixVerse V6 Max | pixverse-v6-max | 1039 | 14 | -14/+14 |
-| Text-to-Video Arena | 9b3e12f0-45fb-41af-9562-8d914a8d6a61 | PixVerse V6 | pixverse-v6 | 984 | 14 | -14/+14 |
-| Image-to-Video Arena | c624ed63-f983-452a-8cff-cda3d566687b | PixVerse V7 | pixverse-v7 | 1173 | 14 | -14/+14 |
+| Text-to-Video Arena | 0c062f7b-ef60-484b-b9a6-8f5b6abeee49 | PixVerse V6 Max | pixverse-v6-max | 1038 | 14 | -14/+14 |
+| Text-to-Video Arena | 9b3e12f0-45fb-41af-9562-8d914a8d6a61 | PixVerse V6 | pixverse-v6 | 982 | 14 | -14/+14 |
+| Image-to-Video Arena | c624ed63-f983-452a-8cff-cda3d566687b | PixVerse V7 | pixverse-v7 | 1174 | 14 | -14/+14 |
 | Image-to-Video Arena | 0c062f7b-ef60-484b-b9a6-8f5b6abeee49 | PixVerse V6 Max | pixverse-v6-max | 1051 | 14 | -14/+14 |
-| Image-to-Video Arena | 9b3e12f0-45fb-41af-9562-8d914a8d6a61 | PixVerse V6 | pixverse-v6 | 945 | 15 | -15/+15 |
+| Image-to-Video Arena | 9b3e12f0-45fb-41af-9562-8d914a8d6a61 | PixVerse V6 | pixverse-v6 | 945 | 14 | -14/+14 |
 
 ## Prime Intellect
 
@@ -1635,9 +1636,9 @@ Model count: 9
 | Text-to-Image Arena | d5a99ffc-7fb6-48c3-8543-75c4c07706f0 | P-Image-Ideogram (Low) | p-image-ideogram-low | 962 | 12 | -12/+12 |
 | Text-to-Image Arena | e2fa2f78-4a0c-4e2f-b3cf-53d213a18872 | P-Image-Ideogram (Very Low) | p-image-ideogram-very-low | 913 | 13 | -13/+13 |
 | Image Editing Arena | 9284721d-5dc9-4eec-ab5a-235aa6fdcc9f | P-Image-Edit | pruna_p-image-edit | 980 | 12 | -12/+12 |
-| Text-to-Video Arena | b473ac8b-88db-480f-b12e-2a67f37ee216 | P-Video-2-Pro | p-video-2-pro | 1105 | 14 | -14/+14 |
+| Text-to-Video Arena | b473ac8b-88db-480f-b12e-2a67f37ee216 | P-Video-2-Pro | p-video-2-pro | 1104 | 13 | -13/+13 |
 | Text-to-Video Arena | e3ae2457-aad0-469a-ae99-5bc082b59d76 | P-Video | p-video | 798 | 15 | -15/+15 |
-| Image-to-Video Arena | b473ac8b-88db-480f-b12e-2a67f37ee216 | P-Video-2-Pro | p-video-2-pro | 1107 | 13 | -13/+13 |
+| Image-to-Video Arena | b473ac8b-88db-480f-b12e-2a67f37ee216 | P-Video-2-Pro | p-video-2-pro | 1108 | 13 | -13/+13 |
 
 ## Recraft
 
@@ -1673,7 +1674,7 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 06b8f3e3-e4fe-4cf7-9774-30816972bb59 | Chatterbox HD | chatterbox-hd | 1109 | 11 | -11/+11 |
+| Text-to-Speech Arena | 06b8f3e3-e4fe-4cf7-9774-30816972bb59 | Chatterbox HD | chatterbox-hd | 1110 | 11 | -11/+11 |
 | Text-to-Speech Arena | 6cb43d71-bd49-4b44-9635-9ea5f28fd376 | Chatterbox | chatterbox | 1021 | 11 | -11/+11 |
 
 ## Rime
@@ -1701,8 +1702,8 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 1141 | 13 | -13/+13 |
-| Image-to-Video Arena | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 1154 | 13 | -13/+13 |
+| Text-to-Video Arena | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 1139 | 13 | -13/+13 |
+| Image-to-Video Arena | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 1152 | 13 | -13/+13 |
 
 ## Sapiens AI
 
@@ -1713,7 +1714,7 @@ Model count: 4
 | LLM Leaderboard | d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0 | Agnes 2.5 Pro Theta | agnes-2-5-pro-theta | 2026-11-07 | #1521a9 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.3 | 0.01 |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f3a0e101-086f-44b3-a1b2-d23498f9716b | Agnes 2.5 Pro Beta | agnes-2-5-pro-beta | 2026-08-26 | #1521a9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Text-to-Video Arena | 5518540d-d1bc-48cc-9ad3-8f20769c021e | Agnes-Video-2.5 | agnes-video-2-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1060 | 13 | -13/+13 |
-| Image-to-Video Arena | 5518540d-d1bc-48cc-9ad3-8f20769c021e | Agnes-Video-2.5 | agnes-video-2-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1109 | 13 | -13/+13 |
+| Image-to-Video Arena | 5518540d-d1bc-48cc-9ad3-8f20769c021e | Agnes-Video-2.5 | agnes-video-2-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1110 | 13 | -13/+13 |
 
 ## Sarvam
 
@@ -1749,7 +1750,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | ae30f7ac-a820-4e67-beb1-93d50b5985bf | SILMA TTS v2 | silma-tts-v2 | 1114 | 12 | -12/+12 |
+| Text-to-Speech Arena | ae30f7ac-a820-4e67-beb1-93d50b5985bf | SILMA TTS v2 | silma-tts-v2 | 1116 | 12 | -12/+12 |
 
 ## SK Telecom
 
@@ -1766,7 +1767,7 @@ Model count: 2
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Video Arena | 58ced33a-e967-4ed9-8d78-2f1eb30f4972 | SkyReels V4 | skyreels-v4 | 1099 | 13 | -13/+13 |
-| Image-to-Video Arena | 58ced33a-e967-4ed9-8d78-2f1eb30f4972 | SkyReels V4 | skyreels-v4 | 1115 | 13 | -13/+13 |
+| Image-to-Video Arena | 58ced33a-e967-4ed9-8d78-2f1eb30f4972 | SkyReels V4 | skyreels-v4 | 1114 | 13 | -13/+13 |
 
 ## Smallest.ai
 
@@ -1791,7 +1792,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 9e67d197-552b-4186-be31-c8ce21a7179b | Soniox TTS Real-Time v2 | soniox-tts-rt-v2 | 1182 | 10 | -10/+10 |
+| Text-to-Speech Arena | 9e67d197-552b-4186-be31-c8ce21a7179b | Soniox TTS Real-Time v2 | soniox-tts-rt-v2 | 1183 | 10 | -10/+10 |
 
 ## SpaceXAI
 
@@ -1833,10 +1834,10 @@ Model count: 38
 | Image Editing Arena | 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1117 | 11 | -11/+11 |
 | Image Editing Arena | bcc5b88d-1bb0-45e6-9940-2f8b99567b40 | grok-imagine-image | grok-imagine-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1073 | 11 | -11/+11 |
 | Text-to-Speech Arena | 549cd293-e561-4bf3-8e9a-440b61afe4bf | SpaceXAI TTS | xai-text-to-speech |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1166 | 11 | -11/+11 |
-| Text-to-Video Arena | e83498b8-ae29-4eb7-a343-2a2a74eb0e53 | Grok Imagine Video 1.5 | grok-imagine-video-1.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1044 | 13 | -13/+13 |
-| Text-to-Video Arena | c478c4a7-cd9f-41ac-8995-355556eb8707 | Grok Imagine Video 1.5 Lite | grok-imagine-video-1-5-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 972 | 13 | -13/+13 |
+| Text-to-Video Arena | e83498b8-ae29-4eb7-a343-2a2a74eb0e53 | Grok Imagine Video 1.5 | grok-imagine-video-1.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1043 | 13 | -13/+13 |
+| Text-to-Video Arena | c478c4a7-cd9f-41ac-8995-355556eb8707 | Grok Imagine Video 1.5 Lite | grok-imagine-video-1-5-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 970 | 13 | -13/+13 |
 | Image-to-Video Arena | e83498b8-ae29-4eb7-a343-2a2a74eb0e53 | Grok Imagine Video 1.5 | grok-imagine-video-1.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1040 | 13 | -13/+13 |
-| Image-to-Video Arena | c478c4a7-cd9f-41ac-8995-355556eb8707 | Grok Imagine Video 1.5 Lite | grok-imagine-video-1-5-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 998 | 13 | -13/+13 |
+| Image-to-Video Arena | c478c4a7-cd9f-41ac-8995-355556eb8707 | Grok Imagine Video 1.5 Lite | grok-imagine-video-1-5-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 997 | 13 | -13/+13 |
 
 ## SpeechifyAI
 
@@ -1845,8 +1846,8 @@ Model count: 3
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Speech Arena | f65ccaf3-a765-4f09-9813-acbac77de69e | Simba 3.5 | simba-3-5 | 1300 | 14 | -14/+14 |
-| Text-to-Speech Arena | 5177af39-8605-4e2f-b13a-b97f94cb8022 | Simba 3.2 | simba-3-2 | 1257 | 10 | -10/+10 |
-| Text-to-Speech Arena | fd453d8f-75f5-45b4-84ba-47cfd5ca2a93 | Simba 3.0 | simba-3-0 | 1108 | 10 | -10/+10 |
+| Text-to-Speech Arena | 5177af39-8605-4e2f-b13a-b97f94cb8022 | Simba 3.2 | simba-3-2 | 1258 | 10 | -10/+10 |
+| Text-to-Speech Arena | fd453d8f-75f5-45b4-84ba-47cfd5ca2a93 | Simba 3.0 | simba-3-0 | 1110 | 10 | -10/+10 |
 
 ## StepFun
 
@@ -1860,10 +1861,10 @@ Model count: 10
 | LLM Leaderboard | 6c7b322e-2f35-48ff-9171-fb621a726fc0 | Step 3.7 Flash | step-3-7-flash | 2026-05-29 | #00F5E7 |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.15 | 0.04 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | acad0665-9457-4531-abd5-b59efd7a89ea | Step3 VL 10B | step-3-vl-10b | 2026-01-20 | #00F5E7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | c8158c23-6fff-4c31-911d-954c32d80c28 | Step 3.5 Flash | step-3-5-flash-0202 | 2026-02-02 | #00F5E7 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.3 | 0.02 |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Speech Arena | 115a5db6-9345-48df-a046-918f3126f8f6 | StepAudio 3 TTS | stepaudio-3-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1309 | 14 | -14/+14 |
-| Text-to-Speech Arena | b8ae91a5-c9c0-4972-9b31-293bce09c984 | StepAudio 2.5 TTS (Aug 2026) | st260826 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1217 | 11 | -11/+11 |
+| Text-to-Speech Arena | 115a5db6-9345-48df-a046-918f3126f8f6 | StepAudio 3 TTS | stepaudio-3-tts |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1308 | 14 | -14/+14 |
+| Text-to-Speech Arena | b8ae91a5-c9c0-4972-9b31-293bce09c984 | StepAudio 2.5 TTS (Aug 2026) | st260826 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1218 | 11 | -11/+11 |
 | Text-to-Speech Arena | 7b1ca2ff-3ba6-4071-b78f-925c913725b4 | Step TTS 2 (Mar 2026) | step-tts-2-mar-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1136 | 10 | -10/+10 |
-| Text-to-Speech Arena | 0af2723d-0560-45b0-8cdb-81f19bcdceba | Step Audio EditX (Mar 2026) | step-audio-editx-mar-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1098 | 11 | -11/+11 |
+| Text-to-Speech Arena | 0af2723d-0560-45b0-8cdb-81f19bcdceba | Step Audio EditX (Mar 2026) | step-audio-editx-mar-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1099 | 11 | -11/+11 |
 
 ## StyleTTS 
 
@@ -1871,7 +1872,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 3b322e37-a016-4b2e-aacb-1aef8df00829 | StyleTTS 2 | styletts-2 | 884 | 15 | -15/+15 |
+| Text-to-Speech Arena | 3b322e37-a016-4b2e-aacb-1aef8df00829 | StyleTTS 2 | styletts-2 | 885 | 15 | -15/+15 |
 
 ## Subquadratic
 
@@ -1879,7 +1880,7 @@ Model count: 1
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LLM Leaderboard | 73d020ae-d00f-4285-b185-d163d464b33c | SubQ Savant 1.5 | subq-savant-1-5 | 2026-12-21 | #000000 | 37 |  |  | 46 | 55 | 41 | 41 | 40 | 44 | 546.95 | 0.91 | 0.1 | 0.5 | 0.01 |  |  |  |  |  |
+| LLM Leaderboard | 73d020ae-d00f-4285-b185-d163d464b33c | SubQ Savant 1.5 | subq-savant-1-5 | 2026-12-21 | #000000 | 37 |  |  | 46 | 55 | 41 | 41 | 40 | 44 | 538.95 | 0.89 | 0.1 | 0.5 | 0.01 |  |  |  |  |  |
 
 ## Swiss AI Initiative
 
@@ -1959,8 +1960,8 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | 1144 | 14 | -14/+14 |
-| Image-to-Video Arena | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | 1144 | 14 | -14/+14 |
+| Text-to-Video Arena | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | 1141 | 14 | -14/+14 |
+| Image-to-Video Arena | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | 1145 | 13 | -13/+13 |
 
 ## Video Rebirth
 
@@ -1968,9 +1969,9 @@ Model count: 3
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | d55f3c1f-f2c8-4093-aeab-7d8816f6aae7 | Hyperflow H3 | hyperflow-h3 | 1135 | 13 | -13/+13 |
+| Text-to-Video Arena | d55f3c1f-f2c8-4093-aeab-7d8816f6aae7 | Hyperflow H3 | hyperflow-h3 | 1133 | 13 | -13/+13 |
 | Image-to-Video Arena | 332b987c-6a2a-4c65-a67c-d75724e6256f | Bach 1.0 Pro | bach-1-0-pro | 1147 | 13 | -13/+13 |
-| Image-to-Video Arena | d55f3c1f-f2c8-4093-aeab-7d8816f6aae7 | Hyperflow H3 | hyperflow-h3 | 1121 | 14 | -14/+14 |
+| Image-to-Video Arena | d55f3c1f-f2c8-4093-aeab-7d8816f6aae7 | Hyperflow H3 | hyperflow-h3 | 1120 | 13 | -13/+13 |
 
 ## Vidu
 
@@ -1978,10 +1979,10 @@ Model count: 5
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Video Arena | d7c0367f-1adf-40ec-8195-5c5d1906efa8 | Vidu Q3 Pro | vidu-q3-pro | 904 | 14 | -14/+14 |
-| Text-to-Video Arena | 043f0cb2-3565-45ad-bf78-7e2de8288e94 | Vidu Q3 Turbo | vidu-q3-turbo | 892 | 14 | -14/+14 |
-| Image-to-Video Arena | ae5428ad-3603-4ff2-9ddc-bc4f43bdf265 | Vidu Q4 Preview | vidu-q4-preview | 991 | 13 | -13/+13 |
-| Image-to-Video Arena | 043f0cb2-3565-45ad-bf78-7e2de8288e94 | Vidu Q3 Turbo | vidu-q3-turbo | 916 | 14 | -14/+14 |
+| Text-to-Video Arena | d7c0367f-1adf-40ec-8195-5c5d1906efa8 | Vidu Q3 Pro | vidu-q3-pro | 903 | 14 | -14/+14 |
+| Text-to-Video Arena | 043f0cb2-3565-45ad-bf78-7e2de8288e94 | Vidu Q3 Turbo | vidu-q3-turbo | 891 | 14 | -14/+14 |
+| Image-to-Video Arena | ae5428ad-3603-4ff2-9ddc-bc4f43bdf265 | Vidu Q4 Preview | vidu-q4-preview | 990 | 13 | -13/+13 |
+| Image-to-Video Arena | 043f0cb2-3565-45ad-bf78-7e2de8288e94 | Vidu Q3 Turbo | vidu-q3-turbo | 915 | 14 | -14/+14 |
 | Image-to-Video Arena | d7c0367f-1adf-40ec-8195-5c5d1906efa8 | Vidu Q3 Pro | vidu-q3-pro | 904 | 14 | -14/+14 |
 
 ## VUI Labs
