@@ -6,7 +6,7 @@
     "source_description": "Text-to-speech arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 113,
-    "fetched_at": "2026-12-23T12:17:37.934377+00:00"
+    "fetched_at": "2026-12-24T12:26:13.369459+00:00"
   },
   "models": [
     {
@@ -106,6 +106,18 @@
       "ci95_range": "-14/+14"
     },
     {
+      "id": "ea2dcac4-5e02-470c-a0ab-04253f86746b",
+      "name": "Lightning V3.1 Pro (Oct 2026)",
+      "slug": "lightning-v3-1-pro-oct-2026",
+      "creator": {
+        "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
+        "name": "Smallest.ai"
+      },
+      "elo": 1299,
+      "ci_95": 16,
+      "ci95_range": "-16/+16"
+    },
+    {
       "id": "d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be",
       "name": "Sonic 3.6",
       "slug": "sonic-3-6",
@@ -128,18 +140,6 @@
       "elo": 1289,
       "ci_95": 11,
       "ci95_range": "-11/+11"
-    },
-    {
-      "id": "7cb7b052-fd60-41ca-b718-b298f4ebf5a0",
-      "name": "Lightning V3.1 Pro (Oct 2026)",
-      "slug": "lightning-v3-1-pro-oct-2026",
-      "creator": {
-        "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
-        "name": "Smallest.ai"
-      },
-      "elo": 1282,
-      "ci_95": 13,
-      "ci95_range": "-13/+13"
     },
     {
       "id": "93cb64af-01fd-4f98-bec7-4f70c6c07abb",

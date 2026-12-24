@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/image-to-video/models/free](https://artificialanalysis.ai/api/v2/media/image-to-video/models/free)
-- Fetched at: 2026-12-23T12:17:37.934377+00:00
-- Model count: 49
+- Fetched at: 2026-12-24T12:26:13.369459+00:00
+- Model count: 50
 
 > Generated from `internal/image-to-video.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -14,6 +14,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 52a6a6fb-cc43-480d-882b-c51da5ac89c5 | HappyWan | happywan | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1185 | 16 | -16/+16 |
 | 0cc9dd73-bd38-4732-8952-109312487d8e | Muse Video 2 (720p) | muse-video-2-720p | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | 1182 | 14 | -14/+14 |
 | c624ed63-f983-452a-8cff-cda3d566687b | PixVerse V7 | pixverse-v7 | 1942f8d6-ab55-4408-99dd-2f99c70353f6 | PixVerse | 1174 | 14 | -14/+14 |
+| 5cf4f073-39e5-48a7-9661-7ed4eacc51c6 | Dreamina Seedance 2.6 | seedance-2-6-1080p | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1167 | 14 | -14/+14 |
 | 3fcc695a-8e84-463e-8bae-5344f6806853 | MAGI-2 | magi-2 | 319e519d-a916-49f0-8708-ce0b54073a3c | Sand.ai | 1152 | 13 | -13/+13 |
 | 332b987c-6a2a-4c65-a67c-d75724e6256f | Bach 1.0 Pro | bach-1-0-pro | 8fd60081-cd8e-4838-bd7c-01f705ed7f7e | Video Rebirth | 1147 | 13 | -13/+13 |
 | 48635dd3-c2f3-400e-b739-49a29c61c0ad | Utopai X | utopai-x | a38daf25-05f7-417a-9d4f-2ebfbab51ae5 | Utopai Studios | 1145 | 13 | -13/+13 |

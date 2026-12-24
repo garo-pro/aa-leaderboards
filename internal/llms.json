@@ -6,7 +6,7 @@
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
     "model_count": 826,
-    "fetched_at": "2026-12-23T12:17:37.934377+00:00"
+    "fetched_at": "2026-12-24T12:26:13.369459+00:00"
   },
   "models": [
     {
@@ -206,9 +206,9 @@
         "artificial_analysis_economics_index": 44
       },
       "intelligence_index_cost": {
-        "total_cost": 48.87,
+        "total_cost": 50.25,
         "cost_per_task": {
-          "total_cost": 0.063
+          "total_cost": 0.066
         }
       },
       "pricing": {
@@ -242,13 +242,13 @@
         "artificial_analysis_strategy_and_ops_index": 56,
         "artificial_analysis_legal_index": 46,
         "artificial_analysis_healthcare_and_medical_index": 46,
-        "artificial_analysis_engineering_index": 46,
+        "artificial_analysis_engineering_index": 47,
         "artificial_analysis_economics_index": 51
       },
       "intelligence_index_cost": {
-        "total_cost": 1292.45,
+        "total_cost": 1236.09,
         "cost_per_task": {
-          "total_cost": 1.91
+          "total_cost": 1.8
         }
       },
       "pricing": {
@@ -1696,9 +1696,9 @@
         "artificial_analysis_economics_index": 63
       },
       "intelligence_index_cost": {
-        "total_cost": 3033.91,
+        "total_cost": 3011.26,
         "cost_per_task": {
-          "total_cost": 4.61
+          "total_cost": 4.57
         }
       },
       "pricing": {
@@ -1736,9 +1736,9 @@
         "artificial_analysis_economics_index": 40
       },
       "intelligence_index_cost": {
-        "total_cost": 823.7,
+        "total_cost": 749.67,
         "cost_per_task": {
-          "total_cost": 1.29
+          "total_cost": 1.15
         }
       },
       "pricing": {
@@ -1856,9 +1856,9 @@
         "artificial_analysis_economics_index": 59
       },
       "intelligence_index_cost": {
-        "total_cost": 5582.57,
+        "total_cost": 5544.53,
         "cost_per_task": {
-          "total_cost": 7.53
+          "total_cost": 7.45
         }
       },
       "pricing": {
@@ -2870,7 +2870,7 @@
         "color": "#00F5E7"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 52,
@@ -2881,9 +2881,9 @@
         "artificial_analysis_economics_index": 50
       },
       "intelligence_index_cost": {
-        "total_cost": 1237.81,
+        "total_cost": 1223.6,
         "cost_per_task": {
-          "total_cost": 1.93
+          "total_cost": 1.9
         }
       },
       "pricing": {
@@ -3316,9 +3316,9 @@
         "artificial_analysis_economics_index": 65
       },
       "intelligence_index_cost": {
-        "total_cost": 6134.97,
+        "total_cost": 6440.87,
         "cost_per_task": {
-          "total_cost": 8.06
+          "total_cost": 8.71
         }
       },
       "pricing": {
@@ -3896,9 +3896,9 @@
         "artificial_analysis_economics_index": 44
       },
       "intelligence_index_cost": {
-        "total_cost": 2685.82,
+        "total_cost": 2755.42,
         "cost_per_task": {
-          "total_cost": 4.28
+          "total_cost": 4.38
         }
       },
       "pricing": {
@@ -4426,7 +4426,7 @@
         "artificial_analysis_economics_index": 39
       },
       "intelligence_index_cost": {
-        "total_cost": 239.78,
+        "total_cost": 239.6,
         "cost_per_task": {
           "total_cost": 0.32
         }
@@ -4466,9 +4466,9 @@
         "artificial_analysis_economics_index": 63
       },
       "intelligence_index_cost": {
-        "total_cost": 2491.69,
+        "total_cost": 2495.83,
         "cost_per_task": {
-          "total_cost": 3.37
+          "total_cost": 3.38
         }
       },
       "pricing": {
@@ -4745,7 +4745,7 @@
         "color": "#736cd3"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 33,
+        "artificial_analysis_intelligence_index": 34,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 51,
@@ -4756,9 +4756,9 @@
         "artificial_analysis_economics_index": 49
       },
       "intelligence_index_cost": {
-        "total_cost": 7253.3,
+        "total_cost": 8240.25,
         "cost_per_task": {
-          "total_cost": 11.31
+          "total_cost": 13.13
         }
       },
       "pricing": {
@@ -5081,9 +5081,9 @@
         "artificial_analysis_economics_index": 37
       },
       "intelligence_index_cost": {
-        "total_cost": 1983.54,
+        "total_cost": 1966.18,
         "cost_per_task": {
-          "total_cost": 3.47
+          "total_cost": 3.43
         }
       },
       "pricing": {
@@ -5581,9 +5581,9 @@
         "artificial_analysis_economics_index": 58
       },
       "intelligence_index_cost": {
-        "total_cost": 1699.11,
+        "total_cost": 1685.02,
         "cost_per_task": {
-          "total_cost": 2.28
+          "total_cost": 2.25
         }
       },
       "pricing": {
@@ -6327,13 +6327,13 @@
         "artificial_analysis_strategy_and_ops_index": 68,
         "artificial_analysis_legal_index": 64,
         "artificial_analysis_healthcare_and_medical_index": 63,
-        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_engineering_index": 64,
         "artificial_analysis_economics_index": 64
       },
       "intelligence_index_cost": {
-        "total_cost": 4953.58,
+        "total_cost": 4989.03,
         "cost_per_task": {
-          "total_cost": 7.89
+          "total_cost": 7.96
         }
       },
       "pricing": {
@@ -6855,7 +6855,7 @@
         "color": "#0089f4"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 51,
@@ -6866,9 +6866,9 @@
         "artificial_analysis_economics_index": 50
       },
       "intelligence_index_cost": {
-        "total_cost": 3537.01,
+        "total_cost": 3737.02,
         "cost_per_task": {
-          "total_cost": 5.21
+          "total_cost": 5.64
         }
       },
       "pricing": {
@@ -7560,17 +7560,22 @@
         "color": "#1f1f1f"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_intelligence_index": 61,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 63,
         "artificial_analysis_strategy_and_ops_index": 66,
         "artificial_analysis_legal_index": 61,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_engineering_index": 63,
         "artificial_analysis_economics_index": 65
       },
-      "intelligence_index_cost": null,
+      "intelligence_index_cost": {
+        "total_cost": 20576.82,
+        "cost_per_task": {
+          "total_cost": 30.53
+        }
+      },
       "pricing": {
         "price_1m_input_tokens": 8,
         "price_1m_output_tokens": 40,
@@ -8426,9 +8431,9 @@
         "artificial_analysis_economics_index": 49
       },
       "intelligence_index_cost": {
-        "total_cost": 630.92,
+        "total_cost": 618.43,
         "cost_per_task": {
-          "total_cost": 0.99
+          "total_cost": 0.97
         }
       },
       "pricing": {
@@ -8816,9 +8821,9 @@
         "artificial_analysis_economics_index": 63
       },
       "intelligence_index_cost": {
-        "total_cost": 1862.13,
+        "total_cost": 1868.17,
         "cost_per_task": {
-          "total_cost": 2.83
+          "total_cost": 2.84
         }
       },
       "pricing": {
@@ -9520,7 +9525,7 @@
         "color": "#f32e02"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 33,
+        "artificial_analysis_intelligence_index": 34,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 49,
@@ -9531,9 +9536,9 @@
         "artificial_analysis_economics_index": 46
       },
       "intelligence_index_cost": {
-        "total_cost": 354.84,
+        "total_cost": 349.38,
         "cost_per_task": {
-          "total_cost": 0.58
+          "total_cost": 0.57
         }
       },
       "pricing": {
@@ -10131,7 +10136,7 @@
         "artificial_analysis_economics_index": 67
       },
       "intelligence_index_cost": {
-        "total_cost": 2410.05,
+        "total_cost": 2409.79,
         "cost_per_task": {
           "total_cost": 3.48
         }
@@ -10381,7 +10386,7 @@
         "artificial_analysis_economics_index": 14
       },
       "intelligence_index_cost": {
-        "total_cost": 140.24,
+        "total_cost": 142.88,
         "cost_per_task": {
           "total_cost": 0.17
         }
@@ -10487,13 +10492,13 @@
         "artificial_analysis_strategy_and_ops_index": 71,
         "artificial_analysis_legal_index": 65,
         "artificial_analysis_healthcare_and_medical_index": 66,
-        "artificial_analysis_engineering_index": 68,
+        "artificial_analysis_engineering_index": 69,
         "artificial_analysis_economics_index": 69
       },
       "intelligence_index_cost": {
-        "total_cost": 23285.61,
+        "total_cost": 23310.91,
         "cost_per_task": {
-          "total_cost": 32.63
+          "total_cost": 32.67
         }
       },
       "pricing": {
@@ -10531,9 +10536,9 @@
         "artificial_analysis_economics_index": 49
       },
       "intelligence_index_cost": {
-        "total_cost": 9627.85,
+        "total_cost": 10271.7,
         "cost_per_task": {
-          "total_cost": 14.89
+          "total_cost": 16.07
         }
       },
       "pricing": {
@@ -10992,9 +10997,9 @@
       },
       "intelligence_index_cost": null,
       "pricing": {
-        "price_1m_input_tokens": 0.55,
-        "price_1m_output_tokens": 2.3,
-        "price_1m_cache_hit_tokens": 0.11,
+        "price_1m_input_tokens": 0.6,
+        "price_1m_output_tokens": 2.4,
+        "price_1m_cache_hit_tokens": 0.12,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -12111,7 +12116,7 @@
         "artificial_analysis_economics_index": 20
       },
       "intelligence_index_cost": {
-        "total_cost": 91.58,
+        "total_cost": 90.38,
         "cost_per_task": {
           "total_cost": 0.16
         }
@@ -12361,9 +12366,9 @@
         "artificial_analysis_economics_index": 53
       },
       "intelligence_index_cost": {
-        "total_cost": 3188.72,
+        "total_cost": 3161.84,
         "cost_per_task": {
-          "total_cost": 4.59
+          "total_cost": 4.55
         }
       },
       "pricing": {
@@ -13281,7 +13286,7 @@
         "artificial_analysis_economics_index": 37
       },
       "intelligence_index_cost": {
-        "total_cost": 180.51,
+        "total_cost": 182.58,
         "cost_per_task": {
           "total_cost": 0.27
         }
@@ -13835,7 +13840,7 @@
         "color": "#000000"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 37,
+        "artificial_analysis_intelligence_index": 38,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 46,
@@ -13846,9 +13851,9 @@
         "artificial_analysis_economics_index": 44
       },
       "intelligence_index_cost": {
-        "total_cost": 538.95,
+        "total_cost": 552.16,
         "cost_per_task": {
-          "total_cost": 0.89
+          "total_cost": 0.92
         }
       },
       "pricing": {
@@ -14026,7 +14031,7 @@
         "artificial_analysis_economics_index": 61
       },
       "intelligence_index_cost": {
-        "total_cost": 1688.99,
+        "total_cost": 1689.8,
         "cost_per_task": {
           "total_cost": 2.39
         }
@@ -14160,7 +14165,7 @@
         "color": "#4fb5ff"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 29,
+        "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 44,
@@ -14171,9 +14176,9 @@
         "artificial_analysis_economics_index": 41
       },
       "intelligence_index_cost": {
-        "total_cost": 2485.22,
+        "total_cost": 2415.41,
         "cost_per_task": {
-          "total_cost": 4.2
+          "total_cost": 4.06
         }
       },
       "pricing": {
@@ -14246,9 +14251,9 @@
         "artificial_analysis_economics_index": 67
       },
       "intelligence_index_cost": {
-        "total_cost": 12391.18,
+        "total_cost": 12373.94,
         "cost_per_task": {
-          "total_cost": 18.26
+          "total_cost": 18.22
         }
       },
       "pricing": {
@@ -14461,9 +14466,9 @@
         "artificial_analysis_economics_index": 46
       },
       "intelligence_index_cost": {
-        "total_cost": 73.64,
+        "total_cost": 76.02,
         "cost_per_task": {
-          "total_cost": 0.0882
+          "total_cost": 0.0932
         }
       },
       "pricing": {
@@ -14992,13 +14997,13 @@
         "artificial_analysis_strategy_and_ops_index": 68,
         "artificial_analysis_legal_index": 66,
         "artificial_analysis_healthcare_and_medical_index": 62,
-        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_engineering_index": 64,
         "artificial_analysis_economics_index": 64
       },
       "intelligence_index_cost": {
-        "total_cost": 7688.96,
+        "total_cost": 7699.74,
         "cost_per_task": {
-          "total_cost": 7.52
+          "total_cost": 7.54
         }
       },
       "pricing": {
@@ -15071,7 +15076,7 @@
         "artificial_analysis_economics_index": 45
       },
       "intelligence_index_cost": {
-        "total_cost": 1440.89,
+        "total_cost": 1437.24,
         "cost_per_task": {
           "total_cost": 2.28
         }
@@ -15455,20 +15460,20 @@
         "color": "#2243e6"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 38,
+        "artificial_analysis_intelligence_index": 40,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 47,
         "artificial_analysis_strategy_and_ops_index": 55,
         "artificial_analysis_legal_index": 41,
         "artificial_analysis_healthcare_and_medical_index": 43,
-        "artificial_analysis_engineering_index": 41,
+        "artificial_analysis_engineering_index": 42,
         "artificial_analysis_economics_index": 45
       },
       "intelligence_index_cost": {
-        "total_cost": 608.88,
+        "total_cost": 701,
         "cost_per_task": {
-          "total_cost": 0.97
+          "total_cost": 1.17
         }
       },
       "pricing": {
@@ -17311,9 +17316,9 @@
         "artificial_analysis_economics_index": 62
       },
       "intelligence_index_cost": {
-        "total_cost": 7869.05,
+        "total_cost": 7843.66,
         "cost_per_task": {
-          "total_cost": 8.8
+          "total_cost": 8.75
         }
       },
       "pricing": {
@@ -17916,9 +17921,9 @@
         "artificial_analysis_economics_index": 51
       },
       "intelligence_index_cost": {
-        "total_cost": 3141.51,
+        "total_cost": 3131.02,
         "cost_per_task": {
-          "total_cost": 4.96
+          "total_cost": 4.94
         }
       },
       "pricing": {
@@ -18236,9 +18241,9 @@
         "artificial_analysis_economics_index": 62
       },
       "intelligence_index_cost": {
-        "total_cost": 3604.17,
+        "total_cost": 3592.51,
         "cost_per_task": {
-          "total_cost": 4.39
+          "total_cost": 4.36
         }
       },
       "pricing": {
@@ -18300,7 +18305,7 @@
         "color": "#047AFE"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 43,
+        "artificial_analysis_intelligence_index": 44,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 53,
@@ -18311,9 +18316,9 @@
         "artificial_analysis_economics_index": 53
       },
       "intelligence_index_cost": {
-        "total_cost": 949.43,
+        "total_cost": 996.39,
         "cost_per_task": {
-          "total_cost": 1.54
+          "total_cost": 1.64
         }
       },
       "pricing": {
@@ -18912,13 +18917,13 @@
         "artificial_analysis_strategy_and_ops_index": 74,
         "artificial_analysis_legal_index": 69,
         "artificial_analysis_healthcare_and_medical_index": 70,
-        "artificial_analysis_engineering_index": 69,
+        "artificial_analysis_engineering_index": 70,
         "artificial_analysis_economics_index": 69
       },
       "intelligence_index_cost": {
-        "total_cost": 7844.13,
+        "total_cost": 7834.6,
         "cost_per_task": {
-          "total_cost": 11.56
+          "total_cost": 11.54
         }
       },
       "pricing": {
@@ -20692,11 +20697,11 @@
         "artificial_analysis_strategy_and_ops_index": 50,
         "artificial_analysis_legal_index": 48,
         "artificial_analysis_healthcare_and_medical_index": 45,
-        "artificial_analysis_engineering_index": 49,
+        "artificial_analysis_engineering_index": 50,
         "artificial_analysis_economics_index": 51
       },
       "intelligence_index_cost": {
-        "total_cost": 932.54,
+        "total_cost": 930.06,
         "cost_per_task": {
           "total_cost": 1.08
         }
@@ -20806,9 +20811,9 @@
         "artificial_analysis_economics_index": 57
       },
       "intelligence_index_cost": {
-        "total_cost": 8676.14,
+        "total_cost": 8674.77,
         "cost_per_task": {
-          "total_cost": 12.25
+          "total_cost": 12.24
         }
       },
       "pricing": {
@@ -21231,9 +21236,9 @@
         "artificial_analysis_economics_index": 57
       },
       "intelligence_index_cost": {
-        "total_cost": 5763.62,
+        "total_cost": 5782.73,
         "cost_per_task": {
-          "total_cost": 8.01
+          "total_cost": 8.05
         }
       },
       "pricing": {
@@ -22936,9 +22941,9 @@
         "artificial_analysis_economics_index": 36
       },
       "intelligence_index_cost": {
-        "total_cost": 723.14,
+        "total_cost": 691.41,
         "cost_per_task": {
-          "total_cost": 1.16
+          "total_cost": 1.09
         }
       },
       "pricing": {
@@ -24286,9 +24291,9 @@
         "artificial_analysis_economics_index": 43
       },
       "intelligence_index_cost": {
-        "total_cost": 1472.55,
+        "total_cost": 1488.4,
         "cost_per_task": {
-          "total_cost": 2.12
+          "total_cost": 2.15
         }
       },
       "pricing": {
@@ -24436,9 +24441,9 @@
         "artificial_analysis_economics_index": 29
       },
       "intelligence_index_cost": {
-        "total_cost": 575.69,
+        "total_cost": 570.62,
         "cost_per_task": {
-          "total_cost": 0.94
+          "total_cost": 0.93
         }
       },
       "pricing": {
@@ -25281,9 +25286,9 @@
         "artificial_analysis_economics_index": 35
       },
       "intelligence_index_cost": {
-        "total_cost": 454.34,
+        "total_cost": 459.66,
         "cost_per_task": {
-          "total_cost": 0.71
+          "total_cost": 0.72
         }
       },
       "pricing": {
@@ -25345,20 +25350,20 @@
         "color": "#34A853"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 50,
+        "artificial_analysis_intelligence_index": 51,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 59,
         "artificial_analysis_strategy_and_ops_index": 62,
         "artificial_analysis_legal_index": 58,
         "artificial_analysis_healthcare_and_medical_index": 54,
-        "artificial_analysis_engineering_index": 55,
+        "artificial_analysis_engineering_index": 56,
         "artificial_analysis_economics_index": 57
       },
       "intelligence_index_cost": {
-        "total_cost": 3988.17,
+        "total_cost": 4052.03,
         "cost_per_task": {
-          "total_cost": 3.61
+          "total_cost": 3.74
         }
       },
       "pricing": {
@@ -25396,9 +25401,9 @@
         "artificial_analysis_economics_index": 55
       },
       "intelligence_index_cost": {
-        "total_cost": 1749.38,
+        "total_cost": 1760.68,
         "cost_per_task": {
-          "total_cost": 2.17
+          "total_cost": 2.19
         }
       },
       "pricing": {
@@ -25751,9 +25756,9 @@
         "artificial_analysis_economics_index": 38
       },
       "intelligence_index_cost": {
-        "total_cost": 437.61,
+        "total_cost": 428.28,
         "cost_per_task": {
-          "total_cost": 0.71
+          "total_cost": 0.69
         }
       },
       "pricing": {
@@ -26356,9 +26361,9 @@
         "artificial_analysis_economics_index": 27
       },
       "intelligence_index_cost": {
-        "total_cost": 575.4,
+        "total_cost": 581.18,
         "cost_per_task": {
-          "total_cost": 0.87
+          "total_cost": 0.88
         }
       },
       "pricing": {
@@ -26431,9 +26436,9 @@
         "artificial_analysis_economics_index": 45
       },
       "intelligence_index_cost": {
-        "total_cost": 871.36,
+        "total_cost": 878.29,
         "cost_per_task": {
-          "total_cost": 1.37
+          "total_cost": 1.39
         }
       },
       "pricing": {
@@ -26740,20 +26745,20 @@
         "color": "#2243e6"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 46,
         "artificial_analysis_strategy_and_ops_index": 54,
         "artificial_analysis_legal_index": 40,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_engineering_index": 40,
         "artificial_analysis_economics_index": 43
       },
       "intelligence_index_cost": {
-        "total_cost": 580.85,
+        "total_cost": 664.79,
         "cost_per_task": {
-          "total_cost": 0.96
+          "total_cost": 1.14
         }
       },
       "pricing": {
@@ -27107,11 +27112,11 @@
         "artificial_analysis_strategy_and_ops_index": 66,
         "artificial_analysis_legal_index": 63,
         "artificial_analysis_healthcare_and_medical_index": 59,
-        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_engineering_index": 60,
         "artificial_analysis_economics_index": 62
       },
       "intelligence_index_cost": {
-        "total_cost": 4271.67,
+        "total_cost": 4270.77,
         "cost_per_task": {
           "total_cost": 3.8
         }
@@ -27680,7 +27685,7 @@
         "color": "#0089f4"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 35,
+        "artificial_analysis_intelligence_index": 36,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 46,
@@ -27691,9 +27696,9 @@
         "artificial_analysis_economics_index": 45
       },
       "intelligence_index_cost": {
-        "total_cost": 61.38,
+        "total_cost": 64.45,
         "cost_per_task": {
-          "total_cost": 0.0733
+          "total_cost": 0.08
         }
       },
       "pricing": {
@@ -27801,9 +27806,9 @@
         "artificial_analysis_economics_index": 50
       },
       "intelligence_index_cost": {
-        "total_cost": 732.63,
+        "total_cost": 754.8,
         "cost_per_task": {
-          "total_cost": 0.9
+          "total_cost": 0.95
         }
       },
       "pricing": {
@@ -27830,7 +27835,7 @@
         "color": "#EB3568"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 37,
+        "artificial_analysis_intelligence_index": 38,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 44,
@@ -27841,9 +27846,9 @@
         "artificial_analysis_economics_index": 42
       },
       "intelligence_index_cost": {
-        "total_cost": 887.9,
+        "total_cost": 717.62,
         "cost_per_task": {
-          "total_cost": 1.49
+          "total_cost": 1.19
         }
       },
       "pricing": {
@@ -27881,7 +27886,7 @@
         "artificial_analysis_economics_index": 41
       },
       "intelligence_index_cost": {
-        "total_cost": 478.37,
+        "total_cost": 480.42,
         "cost_per_task": {
           "total_cost": 0.69
         }
@@ -28801,9 +28806,9 @@
         "artificial_analysis_economics_index": 50
       },
       "intelligence_index_cost": {
-        "total_cost": 4051.54,
+        "total_cost": 4027.76,
         "cost_per_task": {
-          "total_cost": 6.62
+          "total_cost": 6.57
         }
       },
       "pricing": {
@@ -29301,9 +29306,9 @@
         "artificial_analysis_economics_index": 53
       },
       "intelligence_index_cost": {
-        "total_cost": 2376.03,
+        "total_cost": 2349.94,
         "cost_per_task": {
-          "total_cost": 3.72
+          "total_cost": 3.65
         }
       },
       "pricing": {
@@ -29341,9 +29346,9 @@
         "artificial_analysis_economics_index": 52
       },
       "intelligence_index_cost": {
-        "total_cost": 5522.62,
+        "total_cost": 5750.92,
         "cost_per_task": {
-          "total_cost": 7.83
+          "total_cost": 8.32
         }
       },
       "pricing": {

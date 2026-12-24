@@ -2,9 +2,9 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-Snapshot fetched at: 2026-12-23T12:17:37.934377+00:00
+Snapshot fetched at: 2026-12-24T12:26:13.369459+00:00
 - Provider count: 123
-- Model count: 1184
+- Model count: 1186
 
 > Generated from `internal/*.json` by `scripts/render_by_provider.py`. Do not edit by hand.
 
@@ -122,11 +122,11 @@ Model count: 126
 | LLM Leaderboard | ce3d286e-093d-413d-a81a-0270309f039e | Qwen3 VL 30B A3B (Reasoning) | qwen3-vl-30b-a3b-reasoning | 2025-10-03 | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.5 | 0.5 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ceb4d610-d0a4-48c1-bea0-80ed76f1e5ca | QwQ 32B | qwq-32b | 2025-03-05 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d1768b3a-0a21-4e08-b3f6-56a9ab6cfbf3 | Qwen1.5 Chat 110B | qwen1.5-110b-chat | 2024-04-25 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | d3592abd-9b12-48be-abef-69e77074771c | Qwen4 35B A3B (Non-reasoning) | qwen4-35b-a3b-non-reasoning | 2026-12-04 | #ff7018 | 14 |  |  | 30 | 27 | 27 |  | 20 | 29 |  | 0.06 | 0.36 | 0.003 |  |  |  |  |  | 575.69 | 0.94 |  |  |  |
+| LLM Leaderboard | d3592abd-9b12-48be-abef-69e77074771c | Qwen4 35B A3B (Non-reasoning) | qwen4-35b-a3b-non-reasoning | 2026-12-04 | #ff7018 | 14 |  |  | 30 | 27 | 27 |  | 20 | 29 |  | 0.06 | 0.36 | 0.003 |  |  |  |  |  | 570.62 | 0.93 |  |  |  |
 | LLM Leaderboard | d370fcbf-c4a1-41a2-abc4-d204fcc3fcbf | Qwen3 VL 32B (Reasoning) | qwen3-vl-32b-reasoning | 2025-10-21 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d58cf573-1bd3-4d1f-9182-5482a460f570 | Qwen3 VL 235B A22B Instruct | qwen3-vl-235b-a22b-instruct | 2025-09-23 | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.21 | 1.39 | 0.16 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | da9fe224-8af3-46d7-a8c4-6220779c3f35 | Qwen3 Coder 30B A3B Instruct | qwen3-coder-30b-a3b-instruct | 2025-07-31 | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.19 | 0.77 |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | ddfa876f-ec7d-4b90-8d60-24b6dde38328 | Qwen4 35B A3B (Xhigh) | qwen4-35b-a3b | 2026-12-04 | #ff7018 | 24 |  |  | 40 | 41 | 36 | 32 | 31 | 38 |  | 0.06 | 0.36 | 0.003 |  |  |  |  |  | 437.61 | 0.71 |  |  |  |
+| LLM Leaderboard | ddfa876f-ec7d-4b90-8d60-24b6dde38328 | Qwen4 35B A3B (Xhigh) | qwen4-35b-a3b | 2026-12-04 | #ff7018 | 24 |  |  | 40 | 41 | 36 | 32 | 31 | 38 |  | 0.06 | 0.36 | 0.003 |  |  |  |  |  | 428.28 | 0.69 |  |  |  |
 | LLM Leaderboard | dec8073c-57e2-41c0-b1aa-7a62960f103f | Qwen3 VL 8B (Reasoning) | qwen3-vl-8b-reasoning | 2025-10-14 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | e410e854-104d-4b35-a171-899ff9d974bb | Qwen2.5 Coder Instruct 7B | qwen2-5-coder-7b-instruct | 2024-09-19 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | e46198a7-cd29-4afd-933d-cdf180f0f305 | Qwen3 4B (Non-reasoning) | qwen3-4b-instruct | 2025-04-28 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -138,19 +138,19 @@ Model count: 126
 | LLM Leaderboard | f6ccbe1d-bd7e-484b-9795-18cc9f91552d | Qwen3 235B A22B 2507 (Reasoning) | qwen3-235b-a22b-instruct-2507-reasoning | 2025-07-25 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f93d0750-b659-4ceb-a123-7e657904ef2b | Qwen3 VL 4B (Reasoning) | qwen3-vl-4b-reasoning | 2025-10-14 | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fc92f822-04b7-420d-9c07-a21af5e9aac7 | Qwen3 Coder Next | qwen3-coder-next | 2026-02-03 | #ff7018 |  |  |  |  |  |  |  |  |  |  | 0.31 | 1 | 0.29 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | fef6625d-9097-45f6-95c0-bcaa06e3d8e1 | Qwen4 Max | qwen4-max | 2026-11-16 | #ff7018 | 39 |  |  | 55 | 58 | 50 | 47 | 46 | 53 |  | 1.5 | 4.5 | 0.075 |  |  |  |  |  | 2376.03 | 3.72 |  |  |  |
+| LLM Leaderboard | fef6625d-9097-45f6-95c0-bcaa06e3d8e1 | Qwen4 Max | qwen4-max | 2026-11-16 | #ff7018 | 39 |  |  | 55 | 58 | 50 | 47 | 46 | 53 |  | 1.5 | 4.5 | 0.075 |  |  |  |  |  | 2349.94 | 3.65 |  |  |  |
 | Text-to-Image Arena | 5538a039-fb86-4cd7-a207-4d692f358032 | Qwen-Image-3.0-Pro | qwen-image-3-0-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1093 | 11 | -11/+11 |
 | Text-to-Image Arena | 2253749f-b609-4016-b639-0ce39a42375a | Qwen-Image-3.0 | qwen-image-3-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1078 | 11 | -11/+11 |
-| Text-to-Image Arena | 74eeddb9-9c0b-4dbc-b188-27f91a811bd3 | Qwen-Image-2.1-Pro | qwen-image-2-1-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1058 | 11 | -11/+11 |
+| Text-to-Image Arena | 74eeddb9-9c0b-4dbc-b188-27f91a811bd3 | Qwen-Image-2.1-Pro | qwen-image-2-1-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1057 | 11 | -11/+11 |
 | Text-to-Image Arena | dea37206-747e-49f3-8bed-6541ca505d03 | Qwen-Image-2.1 | qwen-image-2-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1046 | 11 | -11/+11 |
-| Text-to-Image Arena | 16e22800-1485-4b5f-b28c-bf802ca160ac | Qwen Image 2.0 Pro (2026-04-22) | qwen-image-2-0-pro-alibaba-cloud-may-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1033 | 11 | -11/+11 |
+| Text-to-Image Arena | 16e22800-1485-4b5f-b28c-bf802ca160ac | Qwen Image 2.0 Pro (2026-04-22) | qwen-image-2-0-pro-alibaba-cloud-may-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1033 | 10 | -10/+10 |
 | Text-to-Image Arena | c8a7698c-a595-476d-a56b-8b3ef4f239b7 | Wan 2.6 Image | wan_wan-2-6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1026 | 11 | -11/+11 |
 | Text-to-Image Arena | 3c29418c-ff63-459d-9d78-b9cceea260ce | Qwen-Image-2.1-Turbo | qwen-image-2-1-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1025 | 11 | -11/+11 |
 | Text-to-Image Arena | caa670a4-e827-4a4b-84fb-2dd240205fe2 | Wan2.6 Text to Image | wan_wan-2-6-text-to-image-v2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1015 | 11 | -11/+11 |
-| Text-to-Image Arena | 7795ac1e-7098-4dc0-9507-cfa8478cda6d | Wan 2.7 | wan-2-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 989 | 11 | -11/+11 |
+| Text-to-Image Arena | 7795ac1e-7098-4dc0-9507-cfa8478cda6d | Wan 2.7 | wan-2-7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 990 | 11 | -11/+11 |
 | Text-to-Image Arena | 59b0cb98-b550-40f1-b863-a2daca08ab81 | Qwen Image 2.0 (2026-03-03) | qwen-image-2-0-alibaba-cloud-may-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 989 | 13 | -13/+13 |
-| Text-to-Image Arena | d587cfaa-e0f2-495c-a012-5f1cfcdf5c09 | Wan 2.7 Pro | wan-2-7-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 983 | 11 | -11/+11 |
-| Text-to-Image Arena | d48735c9-9f0f-45b6-ad45-cc03eec252c8 | Z-Image Turbo | alibaba_z-image-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 934 | 10 | -10/+10 |
+| Text-to-Image Arena | d587cfaa-e0f2-495c-a012-5f1cfcdf5c09 | Wan 2.7 Pro | wan-2-7-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 984 | 11 | -11/+11 |
+| Text-to-Image Arena | d48735c9-9f0f-45b6-ad45-cc03eec252c8 | Z-Image Turbo | alibaba_z-image-turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 935 | 10 | -10/+10 |
 | Text-to-Image Arena | a7ce8a95-072f-4ca2-b574-35400c21d005 | Qwen Image | qwen-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 910 | 15 | -15/+15 |
 | Image Editing Arena | 5538a039-fb86-4cd7-a207-4d692f358032 | Qwen-Image-3.0-Pro | qwen-image-3-0-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1092 | 11 | -11/+11 |
 | Image Editing Arena | dea37206-747e-49f3-8bed-6541ca505d03 | Qwen-Image-2.1 | qwen-image-2-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1084 | 11 | -11/+11 |
@@ -217,7 +217,7 @@ Model count: 19
 | LLM Leaderboard | 76bce7fb-3a3f-4b66-a78d-35ccf3edf5d2 | Nova 2.0 Lite (Non-reasoning) | nova-2-0-lite | 2025-10-29 | #FF9900 |  |  |  |  |  |  |  |  |  |  | 0.3 | 2.5 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | a20ae33a-46e1-41e6-81a0-fe8b00d2e538 | Nova 2.0 Pro Preview (Non-reasoning) | nova-2-0-pro | 2025-11-27 | #FF9900 |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b36ff8f3-0323-49d1-a063-ab09704fdb0c | Nova 2.0 Omni (Low) | nova-2-0-omni-reasoning-low | 2025-11-26 | #FF9900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | d17d37b6-218d-4933-a82e-02a44da5d142 | Amazon Ergo | amazon-ergo | 2026-12-01 | #FF9900 | 35 |  |  | 47 | 54 | 42 | 43 | 39 | 43 |  | 1 | 3 | 0.03 | 1.25 |  |  |  |  | 1472.55 | 2.12 |  |  |  |
+| LLM Leaderboard | d17d37b6-218d-4933-a82e-02a44da5d142 | Amazon Ergo | amazon-ergo | 2026-12-01 | #FF9900 | 35 |  |  | 47 | 54 | 42 | 43 | 39 | 43 |  | 1 | 3 | 0.03 | 1.25 |  |  |  |  | 1488.4 | 2.15 |  |  |  |
 | LLM Leaderboard | e58bbffd-fdc2-412a-b6d7-ca0e3f5d611a | Nova Premier | nova-premier | 2025-04-30 | #FF9900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f4274721-ef28-4121-aa88-8e97267a5a82 | Nova 2.0 Pro Preview (Low) | nova-2-0-pro-reasoning-low | 2025-11-27 | #FF9900 |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fbdf8da1-b341-448c-b3cb-8aff1d8f70b9 | Nova 2.0 Lite (Medium) | nova-2-0-lite-reasoning-medium | 2025-10-29 | #FF9900 |  |  |  |  |  |  |  |  |  |  | 0.3 | 2.5 |  |  |  |  |  |  |  |  |  |  |  |
@@ -244,7 +244,7 @@ Model count: 78
 | LLM Leaderboard | 042e8a37-fcd0-40f4-8f41-99215fb68eda | Claude Sonnet 5.5 (Medium, Default Fallback) | claude-sonnet-5-5-medium | 2026-09-28 | #cc785c | 28 |  |  | 41 | 43 | 39 | 37 | 34 | 40 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 607.46 | 0.94 |
 | LLM Leaderboard | 05776db7-f5c0-40f7-b824-079160f8cfa8 | Claude Fable 5.1 (Low, Default Fallback) | claude-fable-5-1-low | 2026-09-01 | #cc785c |  |  |  |  |  |  |  |  |  |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  |  |  |
 | LLM Leaderboard | 0a603978-03b9-4f47-a273-2f7fd969be85 | Claude 3.5 Sonnet (Oct '24) | claude-35-sonnet | 2024-10-22 | #cc785c |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 | 3.75 |  |  |  |  |  |  |
-| LLM Leaderboard | 0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8 | Claude Fable 5.2 (Medium, Default Fallback) | claude-fable-5-2-medium | 2026-11-09 | #cc785c | 54 |  |  | 60 | 61 | 59 |  | 61 | 63 |  | 8 | 40 | 0.2 | 10 |  |  |  |  | 3033.91 | 4.61 |
+| LLM Leaderboard | 0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8 | Claude Fable 5.2 (Medium, Default Fallback) | claude-fable-5-2-medium | 2026-11-09 | #cc785c | 54 |  |  | 60 | 61 | 59 |  | 61 | 63 |  | 8 | 40 | 0.2 | 10 |  |  |  |  | 3011.26 | 4.57 |
 | LLM Leaderboard | 1305c921-7aaa-4d6d-99b5-99b3acf15e19 | Claude Opus 5 (Xhigh) | claude-opus-5-xhigh | 2026-07-24 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
 | LLM Leaderboard | 13358187-4584-479c-ab43-5bcdf8f297a4 | Claude 3.7 Sonnet (Reasoning) | claude-3-7-sonnet-thinking | 2025-02-24 | #cc785c |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 142b93bf-09c4-42dc-9c3a-50b1a222cbd4 | Claude Sonnet 5 (Low) | claude-sonnet-5-low | 2026-06-30 | #cc785c |  |  |  |  |  |  |  |  |  |  | 2 | 10 | 0.2 | 2.5 |  |  |  |  |  |  |
@@ -259,7 +259,7 @@ Model count: 78
 | LLM Leaderboard | 2e40e695-3cec-43da-83f9-615af30b8e91 | Claude Sonnet 4.6 (Non-reasoning, High) | claude-sonnet-4-6 | 2026-02-17 | #cc785c |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 | 3.75 |  |  |  |  |  |  |
 | LLM Leaderboard | 2f3c4dc9-a450-4303-8697-0237257cf08f | Claude Opus 5.5 (Max, Default Fallback) | claude-opus-5-5 | 2026-09-22 | #cc785c | 55 |  |  | 60 | 61 | 59 | 56 | 61 | 62 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 9364.86 | 12.22 |
 | LLM Leaderboard | 2fa8e143-77a8-4d05-bfa8-d3b54634c00f | Claude Opus 4.7 (Non-reasoning, High) | claude-opus-4-7-non-reasoning | 2026-04-16 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
-| LLM Leaderboard | 33fa44c1-6be4-4eb6-9543-bca3a6f6a132 | Claude Sonnet 5.6 (Max, Default Fallback) | claude-sonnet-5-6 | 2026-12-21 | #cc785c | 59 |  |  | 67 | 68 | 64 | 63 | 63 | 64 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 4953.58 | 7.89 |
+| LLM Leaderboard | 33fa44c1-6be4-4eb6-9543-bca3a6f6a132 | Claude Sonnet 5.6 (Max, Default Fallback) | claude-sonnet-5-6 | 2026-12-21 | #cc785c | 59 |  |  | 67 | 68 | 64 | 63 | 64 | 64 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 4989.03 | 7.96 |
 | LLM Leaderboard | 3b7de71c-e034-4591-8ca6-6b6be2fa471f | Claude Fable 5.1 (Medium, Default Fallback) | claude-fable-5-1-medium | 2026-09-01 | #cc785c |  |  |  |  |  |  |  |  |  |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  |  |  |
 | LLM Leaderboard | 3e87c73e-a257-495e-9730-367a66229811 | Claude Fable 5.1 (Max, Default Fallback) | claude-fable-5-1 | 2026-09-01 | #cc785c |  |  |  |  |  |  |  |  |  |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  |  |  |
 | LLM Leaderboard | 4077490a-bbfb-404e-979a-a97a20e3b5de | Claude Opus 4.5 (Non-reasoning) | claude-opus-4-5 | 2025-11-24 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
@@ -267,34 +267,34 @@ Model count: 78
 | LLM Leaderboard | 42908ae3-d3bd-4934-be19-fbff93d3fde8 | Claude Haiku 5.5 (Low) | claude-haiku-5-5-low | 2026-10-07 | #cc785c | 17 |  |  | 30 | 28 | 27 | 24 | 25 | 30 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 111.49 | 0.18 |
 | LLM Leaderboard | 4386585e-71b4-4a0c-8a63-afb333419cd6 | Claude Opus 4.6 (Non-reasoning, High) | claude-opus-4-6 | 2026-02-05 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
 | LLM Leaderboard | 4416ca93-fde6-4b7b-abbc-3a6be109cc3d | Claude Opus 5.5 (Low, Default Fallback) | claude-opus-5-5-low | 2026-09-22 | #cc785c | 32 |  |  | 43 | 45 | 43 | 43 | 40 | 46 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 785.8 | 1.16 |
-| LLM Leaderboard | 48835014-e7ce-46c1-b892-c0c32a1cb157 | Claude Sonnet 5.6 (Xhigh, Default Fallback) | claude-sonnet-5-6-xhigh | 2026-12-21 | #cc785c | 57 |  |  | 65 | 66 | 62 |  | 61 | 63 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 1862.13 | 2.83 |
+| LLM Leaderboard | 48835014-e7ce-46c1-b892-c0c32a1cb157 | Claude Sonnet 5.6 (Xhigh, Default Fallback) | claude-sonnet-5-6-xhigh | 2026-12-21 | #cc785c | 57 |  |  | 65 | 66 | 62 |  | 61 | 63 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 1868.17 | 2.84 |
 | LLM Leaderboard | 4e04b9e9-385d-4660-8645-a29301d6eca6 | Claude Sonnet 5.6 (High, Default Fallback) | claude-sonnet-5-6-high | 2026-12-21 | #cc785c | 54 |  |  | 63 | 65 | 60 |  | 59 | 60 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 964.63 | 1.42 |
 | LLM Leaderboard | 504412c2-2ada-499b-aebf-7e0a35c9d286 | Claude 4 Opus (Non-reasoning) | claude-4-opus | 2025-05-22 | #cc785c |  |  |  |  |  |  |  |  |  |  | 15 | 75 | 1.5 | 18.75 |  |  |  |  |  |  |
 | LLM Leaderboard | 53c98840-47af-49aa-94e6-469fb17e9a1b | Claude Opus 4.6 (Max) | claude-opus-4-6-adaptive | 2026-02-05 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
-| LLM Leaderboard | 54a371c8-20a4-4ea9-a615-61d0cc549c63 | Claude Opus 5.6 (Xhigh, Default Fallback) | claude-opus-5-6-xhigh | 2026-12-21 | #cc785c | 62 |  |  | 69 | 70 | 68 |  | 67 | 67 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 2410.05 | 3.48 |
-| LLM Leaderboard | 593f2d23-247b-41c9-a679-cebd225f0a9a | Claude Fable 5.2 (Max, Default Fallback) | claude-fable-5-2 | 2026-11-09 | #cc785c | 62 |  |  | 65 | 71 | 65 | 66 | 68 | 69 |  | 8 | 40 | 0.2 | 10 |  |  |  |  | 23285.6 | 32.63 |
+| LLM Leaderboard | 54a371c8-20a4-4ea9-a615-61d0cc549c63 | Claude Opus 5.6 (Xhigh, Default Fallback) | claude-opus-5-6-xhigh | 2026-12-21 | #cc785c | 62 |  |  | 69 | 70 | 68 |  | 67 | 67 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 2409.79 | 3.48 |
+| LLM Leaderboard | 593f2d23-247b-41c9-a679-cebd225f0a9a | Claude Fable 5.2 (Max, Default Fallback) | claude-fable-5-2 | 2026-11-09 | #cc785c | 62 |  |  | 65 | 71 | 65 | 66 | 69 | 69 |  | 8 | 40 | 0.2 | 10 |  |  |  |  | 23310.9 | 32.67 |
 | LLM Leaderboard | 712be54a-77ae-41b2-9a58-21181479d6ee | Claude Opus 5 (High) | claude-opus-5-high | 2026-07-24 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
-| LLM Leaderboard | 76942526-cc96-46b0-bc27-29561c53ed70 | Claude Fable 5.2 (Xhigh, Default Fallback) | claude-fable-5-2-xhigh | 2026-11-09 | #cc785c | 59 |  |  | 64 | 65 | 64 |  | 66 | 67 |  | 8 | 40 | 0.2 | 10 |  |  |  |  | 12391.2 | 18.26 |
+| LLM Leaderboard | 76942526-cc96-46b0-bc27-29561c53ed70 | Claude Fable 5.2 (Xhigh, Default Fallback) | claude-fable-5-2-xhigh | 2026-11-09 | #cc785c | 59 |  |  | 64 | 65 | 64 |  | 66 | 67 |  | 8 | 40 | 0.2 | 10 |  |  |  |  | 12373.9 | 18.22 |
 | LLM Leaderboard | 7829427f-f0e3-4f6d-a228-5fbf70dacc02 | Claude 3 Opus | claude-3-opus | 2024-03-04 | #cc785c |  |  |  |  |  |  |  |  |  |  | 15 | 75 | 1.5 | 18.75 |  |  |  |  |  |  |
-| LLM Leaderboard | 7d064a11-6e78-4030-b535-cdf940615041 | Claude Haiku 5.5 (Max) | claude-haiku-5-5 | 2026-10-07 | #cc785c | 34 |  |  | 45 | 43 | 40 | 38 | 39 | 45 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 1440.89 | 2.28 |
+| LLM Leaderboard | 7d064a11-6e78-4030-b535-cdf940615041 | Claude Haiku 5.5 (Max) | claude-haiku-5-5 | 2026-10-07 | #cc785c | 34 |  |  | 45 | 43 | 40 | 38 | 39 | 45 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 1437.24 | 2.28 |
 | LLM Leaderboard | 83cb898e-05d9-4e4b-9de3-2d305014d923 | Claude Instant | claude-instant | 2023-03-14 | #cc785c |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 8a4a5ead-7789-4389-8400-30e9d20370b7 | Claude 4 Opus (Reasoning) | claude-4-opus-thinking | 2025-05-22 | #cc785c |  |  |  |  |  |  |  |  |  |  | 15 | 75 | 1.5 | 18.75 |  |  |  |  |  |  |
 | LLM Leaderboard | 8dbfd68d-413f-4bfa-85e2-f862679a7268 | Claude Opus 5.6 (High, Default Fallback) | claude-opus-5-6-high | 2026-12-21 | #cc785c | 61 |  |  | 68 | 69 | 67 |  | 66 | 66 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 1561.21 | 2.2 |
 | LLM Leaderboard | 90e078f2-051b-4c63-8919-76618971cb3f | Claude 4.5 Sonnet (Reasoning) | claude-4-5-sonnet-thinking | 2025-09-29 | #cc785c |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 | 3.75 |  |  |  |  |  |  |
 | LLM Leaderboard | 91cb6144-4937-4e4e-aeda-b4341d355c10 | Claude 4.5 Sonnet (Non-reasoning) | claude-4-5-sonnet | 2025-09-29 | #cc785c |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 | 3.75 |  |  |  |  |  |  |
-| LLM Leaderboard | 975aeaef-50bd-4a65-9c73-f1015adcd4d4 | Claude Sonnet 5.5 (Xhigh, Default Fallback) | claude-sonnet-5-5-xhigh | 2026-09-28 | #cc785c | 46 |  |  | 48 | 52 | 48 | 45 | 50 | 51 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 3141.51 | 4.96 |
+| LLM Leaderboard | 975aeaef-50bd-4a65-9c73-f1015adcd4d4 | Claude Sonnet 5.5 (Xhigh, Default Fallback) | claude-sonnet-5-5-xhigh | 2026-09-28 | #cc785c | 46 |  |  | 48 | 52 | 48 | 45 | 50 | 51 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 3131.02 | 4.94 |
 | LLM Leaderboard | 992b7b84-5069-4c6a-9295-834252553d50 | Claude Opus 4.8 (Max) | claude-opus-4-8 | 2026-05-28 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
 | LLM Leaderboard | 99f376bf-cbcb-4124-bf3e-6b0a4e6e9bea | Claude Sonnet 5 (Xhigh) | claude-sonnet-5-xhigh | 2026-06-30 | #cc785c |  |  |  |  |  |  |  |  |  |  | 2 | 10 | 0.2 | 2.5 |  |  |  |  |  |  |
 | LLM Leaderboard | 9b166bf3-42db-4f63-8338-1c4a1244ffe8 | Claude Fable 5.1 (Xhigh, Default Fallback) | claude-fable-5-1-xhigh | 2026-09-01 | #cc785c |  |  |  |  |  |  |  |  |  |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  |  |  |
 | LLM Leaderboard | 9d7d72cd-d95d-45a0-b109-4ad292c9aabd | Claude Fable 5.1 (High, Default Fallback) | claude-fable-5-1-high | 2026-09-01 | #cc785c |  |  |  |  |  |  |  |  |  |  | 10 | 50 | 0.25 | 12.5 |  |  |  |  |  |  |
 | LLM Leaderboard | 9e141c0d-fc82-4e07-bb2e-fe0003bc030b | Claude 2.1 | claude-21 | 2023-11-21 | #cc785c |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | a2357475-4e83-47bf-91a7-bf69f9c24c90 | Claude Opus 5.6 (Max, Default Fallback) | claude-opus-5-6 | 2026-12-21 | #cc785c | 65 |  |  | 70 | 74 | 69 | 70 | 69 | 69 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 7844.13 | 11.56 |
+| LLM Leaderboard | a2357475-4e83-47bf-91a7-bf69f9c24c90 | Claude Opus 5.6 (Max, Default Fallback) | claude-opus-5-6 | 2026-12-21 | #cc785c | 65 |  |  | 70 | 74 | 69 | 70 | 70 | 69 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 7834.6 | 11.54 |
 | LLM Leaderboard | a4420f12-6102-455f-a699-d3fd4487be86 | Claude Opus 5.6 (Low, Default Fallback) | claude-opus-5-6-low | 2026-12-21 | #cc785c | 59 |  |  | 64 | 66 | 65 |  | 64 | 63 |  | 4 | 20 | 0.2 | 5 |  |  |  |  | 1029.64 | 1.44 |
 | LLM Leaderboard | a6340098-d7ae-462d-b372-0a0a67fc44b4 | Claude 4.5 Haiku (Reasoning) | claude-4-5-haiku-reasoning | 2025-10-15 | #cc785c |  |  |  |  |  |  |  |  |  |  | 1 | 5 | 0.1 | 1.25 |  |  |  |  |  |  |
 | LLM Leaderboard | a7564055-f8ba-4c4b-9e2d-060f61263645 | Claude 4 Sonnet (Reasoning) | claude-4-sonnet-thinking | 2025-05-22 | #cc785c |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | aca9c1ad-fc86-49f3-a312-b1e517ea100c | Claude 3.5 Sonnet (June '24) | claude-35-sonnet-june-24 | 2024-06-21 | #cc785c |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 | 3.75 |  |  |  |  |  |  |
 | LLM Leaderboard | af26fff4-8120-41be-a5f0-86aaea023f20 | Claude Haiku 5.5 (Medium) | claude-haiku-5-5-medium | 2026-10-07 | #cc785c | 22 |  |  | 35 | 34 | 33 | 29 | 29 | 35 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 273.45 | 0.46 |
-| LLM Leaderboard | b171d979-5ec1-45de-b8b9-db1ee65e77ec | Claude Sonnet 5.5 (Max, Default Fallback) | claude-sonnet-5-5 | 2026-09-28 | #cc785c | 52 |  |  | 56 | 59 | 53 | 52 | 55 | 57 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 8676.14 | 12.25 |
+| LLM Leaderboard | b171d979-5ec1-45de-b8b9-db1ee65e77ec | Claude Sonnet 5.5 (Max, Default Fallback) | claude-sonnet-5-5 | 2026-09-28 | #cc785c | 52 |  |  | 56 | 59 | 53 | 52 | 55 | 57 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 8674.77 | 12.24 |
 | LLM Leaderboard | b2e68f0a-8f66-4e4c-9821-2b786cea601b | Claude 3 Sonnet | claude-3-sonnet | 2024-03-04 | #cc785c |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b8fc61f7-5e9a-49e6-8547-6ac56db24627 | Claude Opus 5 (Max) | claude-opus-5 | 2026-07-24 | #cc785c |  |  |  |  |  |  |  |  |  |  | 5 | 25 | 0.5 | 6.25 |  |  |  |  |  |  |
 | LLM Leaderboard | ba0224cf-0351-4f56-8508-b3f1a740ae4a | Claude Sonnet 5 (High) | claude-sonnet-5-high | 2026-06-30 | #cc785c |  |  |  |  |  |  |  |  |  |  | 2 | 10 | 0.2 | 2.5 |  |  |  |  |  |  |
@@ -333,7 +333,7 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Image Arena | f703abde-dd2d-4d74-8c2e-32f15528eda6 | ADM 3 Cloud (Image) | adm-3-cloud-image | 912 | 14 | -14/+14 |
+| Text-to-Image Arena | f703abde-dd2d-4d74-8c2e-32f15528eda6 | ADM 3 Cloud (Image) | adm-3-cloud-image | 913 | 14 | -14/+14 |
 | Image Editing Arena | f703abde-dd2d-4d74-8c2e-32f15528eda6 | ADM 3 Cloud (Image) | adm-3-cloud-image | 1034 | 13 | -13/+13 |
 
 ## Arcee AI
@@ -369,7 +369,7 @@ Model count: 3
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | intelligence_index_cost |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LLM Leaderboard | 0cb139e2-02de-4c49-b7b4-b174937a83fc | ERNIE 5.5 Flash Preview | ernie-5-5-flash | 2026-11-23 | #2436d8 | 29 |  |  | 43 | 49 | 39 | 38 | 33 | 40 | 823.7 | 1.29 | 0.28 | 1.13 | 0.028 |  |  |  |  |  |  |
+| LLM Leaderboard | 0cb139e2-02de-4c49-b7b4-b174937a83fc | ERNIE 5.5 Flash Preview | ernie-5-5-flash | 2026-11-23 | #2436d8 | 29 |  |  | 43 | 49 | 39 | 38 | 33 | 40 | 749.67 | 1.15 | 0.28 | 1.13 | 0.028 |  |  |  |  |  |  |
 | LLM Leaderboard | a518a64b-e337-48f3-85a1-ba7dc0e8f961 | ERNIE 5.0 Thinking Preview | ernie-5-0-thinking-preview | 2025-11-13 | #2436d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ae4fe623-80ab-4ea3-8921-70a18ea0fc7e | ERNIE 4.5 300B A47B | ernie-4-5-300b-a47b | 2025-06-30 | #2436d8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -380,16 +380,16 @@ Model count: 26
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Image Arena | 9d1bf57a-e701-4583-963a-81d0146e0a99 | FLUX 3.1 Image (Fast) | flux-3-1-image-fast | 1185 | 12 | -12/+12 |
-| Text-to-Image Arena | b0751958-4d0b-4fda-a056-efeb47fa076d | FLUX 3.1 Image (Quality) | flux-3-1-image-quality | 1182 | 12 | -12/+12 |
-| Text-to-Image Arena | 952cb4e8-6155-45f4-a653-f426669cf80a | FLUX 3 Image | flux-3-image | 1114 | 11 | -11/+11 |
+| Text-to-Image Arena | b0751958-4d0b-4fda-a056-efeb47fa076d | FLUX 3.1 Image (Quality) | flux-3-1-image-quality | 1183 | 12 | -12/+12 |
+| Text-to-Image Arena | 952cb4e8-6155-45f4-a653-f426669cf80a | FLUX 3 Image | flux-3-image | 1115 | 11 | -11/+11 |
 | Text-to-Image Arena | 2fcb2223-b343-48c5-b6ed-31bdc0e0678c | FLUX 3 Image Klein | flux-3-image-klein | 1037 | 11 | -11/+11 |
 | Text-to-Image Arena | e2201d15-3e29-48c6-89ba-e63ccf3dde15 | FLUX.2 [flex] | flux_flux-2--flex | 1024 | 10 | -10/+10 |
-| Text-to-Image Arena | 6a398b55-7f36-4039-bbbf-2045ef8ab525 | FLUX.2 [max] | black_forest_labs_flux-2-max | 1019 | 10 | -10/+10 |
+| Text-to-Image Arena | 6a398b55-7f36-4039-bbbf-2045ef8ab525 | FLUX.2 [max] | black_forest_labs_flux-2-max | 1020 | 10 | -10/+10 |
 | Text-to-Image Arena | 18874791-11a3-4cb7-bc0e-6ca10138eec7 | FLUX.2 [pro] | flux_flux-2--pro | 1002 | 10 | -10/+10 |
 | Text-to-Image Arena | df44f7b5-8035-4a99-a0bb-ff22149d0464 | FLUX.2 [dev] | flux_flux-2--dev | 1000 | 0 | -0/+0 |
-| Text-to-Image Arena | 3a03722d-32c0-44f3-adde-188c51b639f1 | FLUX.2 [klein] 9B | flux_flux-2-klein-9b | 928 | 10 | -10/+10 |
+| Text-to-Image Arena | 3a03722d-32c0-44f3-adde-188c51b639f1 | FLUX.2 [klein] 9B | flux_flux-2-klein-9b | 929 | 10 | -10/+10 |
 | Text-to-Image Arena | 6443510e-aedc-423b-9a16-478534b16269 | FLUX.2 [klein] 4B | flux_flux-2-klein-4b | 835 | 12 | -12/+12 |
-| Text-to-Image Arena | 42f6daca-7146-4620-8977-d190d7fac51a | FLUX.1 [dev] | flux-1-dev | 810 | 25 | -25/+25 |
+| Text-to-Image Arena | 42f6daca-7146-4620-8977-d190d7fac51a | FLUX.1 [dev] | flux-1-dev | 812 | 24 | -24/+24 |
 | Text-to-Image Arena | d77cfc0a-2fa1-4f8e-9f7f-a666b348b1e9 | FLUX.1 [schnell] | flux-1-schnell | 743 | 17 | -17/+17 |
 | Image Editing Arena | b0751958-4d0b-4fda-a056-efeb47fa076d | FLUX 3.1 Image (Quality) | flux-3-1-image-quality | 1168 | 12 | -12/+12 |
 | Image Editing Arena | 9d1bf57a-e701-4583-963a-81d0146e0a99 | FLUX 3.1 Image (Fast) | flux-3-1-image-fast | 1162 | 12 | -12/+12 |
@@ -441,23 +441,25 @@ Model count: 2
 
 ## ByteDance Seed
 
-Model count: 16
+Model count: 18
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LLM Leaderboard | 4d6dd5ce-08cb-4e87-9288-1dd2f022aa35 | Doubao Seed Code | doubao-seed-code | 2025-11-11 | #3c8bff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5c6533f3-75a2-4109-b9a9-3623afc6b86a | Seed-OSS-36B-Instruct | seed-oss-36b-instruct | 2025-08-20 | #3c8bff |  |  |  |  |  |  |  |  |  |  | 0.21 | 0.57 |  |  |  |  |  |  |  |  |  |
 | Text-to-Image Arena | b8852bf6-1e75-4209-ac4d-a135170dc1f3 | Seedream 5.5 | seedream-5-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1134 | 11 | -11/+11 |
-| Text-to-Image Arena | c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3 | Seedream 5.0 Pro | seedream-5-0-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1104 | 10 | -10/+10 |
+| Text-to-Image Arena | c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3 | Seedream 5.0 Pro | seedream-5-0-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1105 | 10 | -10/+10 |
 | Text-to-Image Arena | 08f19008-675e-4d70-98b2-49ad3178c1f0 | Seedream 4.5 | seedream-4-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1030 | 11 | -11/+11 |
 | Text-to-Image Arena | d82c66de-d55a-4b6a-af16-f5bf808431cc | Seedream 5.0 Lite | seedream-5-0-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1016 | 11 | -11/+11 |
 | Image Editing Arena | b8852bf6-1e75-4209-ac4d-a135170dc1f3 | Seedream 5.5 | seedream-5-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1155 | 12 | -12/+12 |
 | Image Editing Arena | c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3 | Seedream 5.0 Pro | seedream-5-0-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1139 | 11 | -11/+11 |
 | Image Editing Arena | d82c66de-d55a-4b6a-af16-f5bf808431cc | Seedream 5.0 Lite | seedream-5-0-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1059 | 11 | -11/+11 |
 | Image Editing Arena | 08f19008-675e-4d70-98b2-49ad3178c1f0 | Seedream 4.5 | seedream-4-5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1038 | 12 | -12/+12 |
+| Text-to-Video Arena | 5cf4f073-39e5-48a7-9661-7ed4eacc51c6 | Dreamina Seedance 2.6 | seedance-2-6-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1200 | 15 | -15/+15 |
 | Text-to-Video Arena | 57913d03-a959-4752-8027-8991612448ed | Dreamina Seedance 2.5 | seedance-2-5-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1108 | 13 | -13/+13 |
 | Text-to-Video Arena | b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0 | Dreamina Seedance 2.0 | seedance-2-0-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1088 | 13 | -13/+13 |
 | Text-to-Video Arena | d1af56ed-8b8d-4bb1-8877-f6b0f14323ce | Dreamina Seedance 2.5 Flash (720p) | seedance-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1078 | 14 | -14/+14 |
+| Image-to-Video Arena | 5cf4f073-39e5-48a7-9661-7ed4eacc51c6 | Dreamina Seedance 2.6 | seedance-2-6-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1167 | 14 | -14/+14 |
 | Image-to-Video Arena | 57913d03-a959-4752-8027-8991612448ed | Dreamina Seedance 2.5 | seedance-2-5-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1125 | 13 | -13/+13 |
 | Image-to-Video Arena | d1af56ed-8b8d-4bb1-8877-f6b0f14323ce | Dreamina Seedance 2.5 Flash (720p) | seedance-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1105 | 14 | -14/+14 |
 | Image-to-Video Arena | b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0 | Dreamina Seedance 2.0 | seedance-2-0-1080p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1089 | 13 | -13/+13 |
@@ -468,7 +470,7 @@ Model count: 1
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Image Arena | 5724146e-3b38-4387-9814-6c45a22aff75 | Canva Craft | canva-craft | 1156 | 12 | -12/+12 |
+| Text-to-Image Arena | 5724146e-3b38-4387-9814-6c45a22aff75 | Canva Craft | canva-craft | 1157 | 11 | -11/+11 |
 
 ## Cartesia
 
@@ -579,7 +581,7 @@ Model count: 43
 | LLM Leaderboard | 75e1c197-f239-4361-a9d6-66dccfead236 | DeepSeek V3 0324 | deepseek-v3-0324 | 2025-03-25 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7707a46f-895f-4247-b7a8-ddab87c9a11d | DeepSeek V4 Flash Vision (Max) | deepseek-v4-flash-vision | 2026-08-21 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.44 | 1.32 | 0.014 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7764d514-694f-444c-8d60-bdc6e24e223f | DeepSeek LLM 67B Chat (V1) | deepseek-llm-67b-chat | 2023-11-29 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | #2243e6 | 38 |  |  | 47 | 55 | 41 | 43 | 41 | 45 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 608.88 | 0.97 |
+| LLM Leaderboard | 80ecf181-9035-4955-b4b1-5fe885ebeb1d | DeepSeek V4.1 Flash 1214 (Max) | deepseek-v4-1-flash | 2026-12-14 | #2243e6 | 40 |  |  | 47 | 55 | 41 | 43 | 42 | 45 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 701 | 1.17 |
 | LLM Leaderboard | 83173329-c09a-41f1-a028-a282a5f908d7 | DeepSeek V4 Pro 0813 (Max) | deepseek-v4-pro | 2026-08-13 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 1.32 | 3.96 | 0.044 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 89a2c945-1fab-4ee4-9f45-83a9f46cb221 | DeepSeek V4 Flash 0420 (High) | deepseek-v4-flash-0420-high | 2026-04-24 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.11 | 0.23 | 0.0235 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 8a24865b-90d9-4e2b-a2fd-6851c2e9d627 | DeepSeek-V2.5 | deepseek-v2-5-sep-2024 | 2024-09-06 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -598,9 +600,9 @@ Model count: 43
 | LLM Leaderboard | dbe7c625-3100-4463-b479-a228c41f75dd | DeepSeek V4.1 Flash (Max) | deepseek-v4-1-flash-0910 | 2026-09-10 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  |  |  |
 | LLM Leaderboard | df95f83f-5ebb-466a-9d2d-b95efc8c012c | DeepSeek R1 Distill Qwen 32B | deepseek-r1-distill-qwen-32b | 2025-01-20 | #2243e6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | dfb9292d-bc7c-4425-a260-4256217e709f | DeepSeek V3.1 Terminus (Non-reasoning) | deepseek-v3-1-terminus | 2025-09-22 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 1.64 | 2.75 | 1.57 |  |  |  |  |  |  |  |
-| LLM Leaderboard | e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0 | DeepSeek V4.1 Flash 1214 (High) | deepseek-v4-1-flash-1214-high | 2026-12-14 | #2243e6 | 36 |  |  | 46 | 54 | 40 |  | 39 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 580.85 | 0.96 |
+| LLM Leaderboard | e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0 | DeepSeek V4.1 Flash 1214 (High) | deepseek-v4-1-flash-1214-high | 2026-12-14 | #2243e6 | 37 |  |  | 46 | 54 | 40 |  | 40 | 43 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 664.79 | 1.14 |
 | LLM Leaderboard | e94c7595-a320-4c88-8f07-d9fd50fc4595 | DeepSeek V4 Pro 0813 (High) | deepseek-v4-pro-high | 2026-08-13 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 1.32 | 3.96 | 0.044 |  |  |  |  |  |  |  |
-| LLM Leaderboard | f151fd0b-2139-40cf-a3ec-995e8cedc592 | DeepSeek V4.1 Flash 1017 (Max) | deepseek-v4-1-flash-1017 | 2026-10-17 | #2243e6 | 31 |  |  | 44 | 52 | 39 | 39 | 35 | 41 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 478.37 | 0.69 |
+| LLM Leaderboard | f151fd0b-2139-40cf-a3ec-995e8cedc592 | DeepSeek V4.1 Flash 1017 (Max) | deepseek-v4-1-flash-1017 | 2026-10-17 | #2243e6 | 31 |  |  | 44 | 52 | 39 | 39 | 35 | 41 |  | 0.3 | 1.2 | 0.006 |  |  |  |  |  | 480.42 | 0.69 |
 | LLM Leaderboard | fb65266f-5a7d-403c-85d5-ccdf0d1ca838 | DeepSeek V3.1 (Non-reasoning) | deepseek-v3-1 | 2025-08-21 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.56 | 1.68 | 0.56 |  |  |  |  |  |  |  |
 | LLM Leaderboard | fe4c0848-e284-4e52-a79d-cdc28392f1a9 | DeepSeek V4 Flash 0731 (Max) | deepseek-v4-flash | 2026-07-31 | #2243e6 |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.28 | 0.028 |  |  |  |  |  |  |  |
 
@@ -624,11 +626,11 @@ Model count: 11
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Image Arena | db7a9087-0b50-41f8-ac41-fb48db3aa459 | FLUX.2 [dev] Turbo | fal_flux-2-dev-turbo | 999 | 10 | -10/+10 |
+| Text-to-Image Arena | db7a9087-0b50-41f8-ac41-fb48db3aa459 | FLUX.2 [dev] Turbo | fal_flux-2-dev-turbo | 1000 | 10 | -10/+10 |
 | Text-to-Image Arena | 740929c5-09b6-4a81-b98e-00e903e27d84 | Ideogram 4.0 Instant | ideogram-v4-instant | 983 | 11 | -11/+11 |
 | Text-to-Image Arena | 16ecb9ee-9d8d-4151-a9f6-e6ef2aa12d26 | Ideogram 4.0 Fast (Quality) | ideogram-v4-fast-quality | 983 | 11 | -11/+11 |
 | Text-to-Image Arena | 0413f436-9aa3-4f92-aa34-9432841c1830 | FLUX.2 [dev] Flash | fal_flux-2-dev-flash | 981 | 11 | -11/+11 |
-| Text-to-Image Arena | a7537dba-f8c0-4e26-9693-c593a69a3db8 | Ideogram 4.0 Fast | ideogram-v4-fast | 964 | 11 | -11/+11 |
+| Text-to-Image Arena | a7537dba-f8c0-4e26-9693-c593a69a3db8 | Ideogram 4.0 Fast | ideogram-v4-fast | 965 | 11 | -11/+11 |
 | Image Editing Arena | db7a9087-0b50-41f8-ac41-fb48db3aa459 | FLUX.2 [dev] Turbo | fal_flux-2-dev-turbo | 1011 | 14 | -14/+14 |
 | Image Editing Arena | 0413f436-9aa3-4f92-aa34-9432841c1830 | FLUX.2 [dev] Flash | fal_flux-2-dev-flash | 1004 | 14 | -14/+14 |
 | Text-to-Video Arena | f1da1147-517d-431a-8d98-886d71546d66 | MiniMax H3 Max | minimax-h3-max-oct | 1134 | 13 | -13/+13 |
@@ -664,7 +666,7 @@ Model count: 117
 | LLM Leaderboard | 073b5329-c4b3-4f1f-8f97-4753aadf4398 | Gemini 2.5 Pro Preview (May' 25) | gemini-2-5-pro-05-06 | 2025-05-06 | #34A853 |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 093b9df2-ebee-4309-943f-5a7e88360adf | Gemini 3.5 Flash-Lite | gemini-3-5-flash-lite | 2026-07-21 | #34A853 |  |  |  |  |  |  | 21 |  |  |  | 0.3 | 2.5 | 0.03 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 09fea5f5-7217-452d-b693-fcca01e07bdf | Gemini 4 Neon (Low) | gemini-4-neon-low | 2026-11-18 | #34A853 | 39 |  |  | 54 | 54 | 55 | 49 | 46 | 53 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 767.49 | 1.02 |  |  |  |
-| LLM Leaderboard | 0d3eaafd-54ed-4f78-bdd7-05a2db883986 | Gemini 4 Carbon (Medium) | gemini-4-carbon-medium | 2026-10-28 | #34A853 | 53 |  |  | 59 | 58 | 60 | 53 | 59 | 59 |  | 4 | 20 | 0.2 | 4 |  |  |  |  | 5582.57 | 7.53 |  |  |  |
+| LLM Leaderboard | 0d3eaafd-54ed-4f78-bdd7-05a2db883986 | Gemini 4 Carbon (Medium) | gemini-4-carbon-medium | 2026-10-28 | #34A853 | 53 |  |  | 59 | 58 | 60 | 53 | 59 | 59 |  | 4 | 20 | 0.2 | 4 |  |  |  |  | 5544.53 | 7.45 |  |  |  |
 | LLM Leaderboard | 16f2578b-1b28-4be3-b371-700c2677bcd6 | Gemini 1.5 Pro (May '24) | gemini-1-5-pro-may-2024 | 2024-05-15 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 1d81aa1c-64c8-442a-9c41-81b37e407b91 | Gemini 2.5 Flash-Lite (Non-reasoning) | gemini-2-5-flash-lite | 2025-06-17 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.4 | 0.01 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 219ed587-60c5-4a48-9517-8480e08d0ca1 | Gemini 2.5 Flash (Reasoning) | gemini-2-5-flash-reasoning | 2025-05-20 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.3 | 2.5 | 0.03 |  |  |  |  |  |  |  |  |  |  |
@@ -674,7 +676,7 @@ Model count: 117
 | LLM Leaderboard | 2ae624ca-25b4-4cc8-8970-cdfdd3320691 | Gemini 1.0 Ultra | gemini-1-0-ultra | 2023-12-06 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 2ba1a8f6-e052-4a33-b178-4db1e86157e4 | Gemini 4 Neon (Medium) | gemini-4-neon-medium | 2026-11-18 | #34A853 | 51 |  |  | 60 | 61 | 61 | 55 | 56 | 59 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 1710.99 | 2.18 |  |  |  |
 | LLM Leaderboard | 2bfdd17a-e027-4068-a54e-b0e90a6df118 | Gemma 3 27B Instruct | gemma-3-27b | 2025-03-12 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 2d6fe409-b577-4a78-9a14-1945c8bb47ce | Gemini Helium (High) | gemini-helium-high | 2026-12-18 | #34A853 | 50 |  |  | 60 | 62 | 60 |  | 55 | 58 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 1699.11 | 2.28 |  |  |  |
+| LLM Leaderboard | 2d6fe409-b577-4a78-9a14-1945c8bb47ce | Gemini Helium (High) | gemini-helium-high | 2026-12-18 | #34A853 | 50 |  |  | 60 | 62 | 60 |  | 55 | 58 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 1685.02 | 2.25 |  |  |  |
 | LLM Leaderboard | 2e6400f5-85ca-4ebc-ba8f-c2811a631138 | Gemma 3 12B Instruct | gemma-3-12b | 2025-03-12 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 3de55b83-e02b-412e-8211-315bbebe3e94 | Gemini 2.0 Flash-Lite (Preview) | gemini-2-0-flash-lite-preview | 2025-02-05 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 41faf421-118b-465b-b170-d200776580d1 | Gemini 1.5 Flash (Sep '24) | gemini-1-5-flash | 2024-09-24 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -696,17 +698,17 @@ Model count: 117
 | LLM Leaderboard | 78332c88-fe60-42c8-af9d-3617e44cf1f5 | Gemini 3.6 Flash (High) | gemini-3-6-flash | 2026-07-21 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.75 | 3.75 | 0.15 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 783a0ea2-1eef-422a-8c3d-f6d40d943f54 | Gemini 3 Flash Preview (Non-reasoning) | gemini-3-flash | 2025-12-17 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.5 | 3 | 0.05 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7b269763-ecc0-41ef-aa29-47ef632ac065 | Gemini 2.0 Flash-Lite (Feb '25) | gemini-2-0-flash-lite-001 | 2025-02-25 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 7c667f2d-0149-4eb1-864c-7e66c166ad88 | Gemini 4 Neon (Xhigh) | gemini-4-neon | 2026-11-18 | #34A853 | 59 |  |  | 66 | 68 | 66 | 62 | 63 | 64 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 7688.96 | 7.52 |  |  |  |
+| LLM Leaderboard | 7c667f2d-0149-4eb1-864c-7e66c166ad88 | Gemini 4 Neon (Xhigh) | gemini-4-neon | 2026-11-18 | #34A853 | 59 |  |  | 66 | 68 | 66 | 62 | 64 | 64 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 7699.74 | 7.54 |  |  |  |
 | LLM Leaderboard | 7c73c3be-7f51-4d14-bec8-d5789488df25 | Gemini 3 Flash Preview (Reasoning) | gemini-3-flash-reasoning | 2025-12-17 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.5 | 3 | 0.05 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 84922739-425f-46e1-87ac-bb4268dcacbb | Gemini 2.5 Flash-Lite Preview (Sep '25) (Reasoning) | gemini-2-5-flash-lite-preview-09-2025-reasoning | 2025-09-25 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.4 | 0.01 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 877fdfc9-2026-477a-af96-e4fd602c0131 | Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning) | gemini-2-5-flash-preview-09-2025 | 2025-09-25 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 88c68c50-03c1-458a-9292-bd398c27adc5 | Gemini 4 Hydrogen (Low) | gemini-4-hydrogen-low | 2026-11-12 | #34A853 | 22 |  |  | 40 | 39 | 41 | 35 | 32 | 39 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 306.53 | 0.41 |  |  |  |
 | LLM Leaderboard | 8a999846-4c1d-4ce7-a8b7-1310a7166fd7 | Gemini 3.8 Flash (High) | gemini-3-8-flash | 2026-09-02 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.75 | 3.75 | 0.075 | 0.75 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 8ddacd41-bf43-411b-aa30-43ebf0567dd8 | Gemini 1.0 Pro | gemini-1-0-pro | 2023-12-06 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 909ed0ba-bcc5-4f38-8162-08a4e187a772 | Gemini 4 Carbon (High) | gemini-4-carbon | 2026-10-28 | #34A853 | 55 |  |  | 62 | 62 | 63 | 55 | 60 | 62 |  | 4 | 20 | 0.2 | 4 |  |  |  |  | 7869.05 | 8.8 |  |  |  |
+| LLM Leaderboard | 909ed0ba-bcc5-4f38-8162-08a4e187a772 | Gemini 4 Carbon (High) | gemini-4-carbon | 2026-10-28 | #34A853 | 55 |  |  | 62 | 62 | 63 | 55 | 60 | 62 |  | 4 | 20 | 0.2 | 4 |  |  |  |  | 7843.66 | 8.75 |  |  |  |
 | LLM Leaderboard | 93e0c33d-1f89-4533-897a-0ec4a428eabc | Gemini Helium (Medium) | gemini-helium-medium | 2026-12-18 | #34A853 | 40 |  |  | 55 | 56 | 55 |  | 47 | 53 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 660.52 | 0.91 |  |  |  |
 | LLM Leaderboard | 94229066-9381-4ee1-bf70-a16d63756a6e | Gemini 1.5 Flash-8B | gemini-1-5-flash-8b | 2024-10-03 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421 | Gemini 4 Neon (High) | gemini-4-neon-high | 2026-11-18 | #34A853 | 57 |  |  | 64 | 66 | 64 | 59 | 61 | 62 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 3604.17 | 4.39 |  |  |  |
+| LLM Leaderboard | 9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421 | Gemini 4 Neon (High) | gemini-4-neon-high | 2026-11-18 | #34A853 | 57 |  |  | 64 | 66 | 64 | 59 | 61 | 62 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 3592.51 | 4.36 |  |  |  |
 | LLM Leaderboard | a5092ece-d5a7-461f-b036-3faef262423f | Gemini 3 Deep Think | gemini-3-deep-think | 2026-02-05 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | a797eaf3-6d75-4f29-86a8-e1243ce52d43 | Gemma 3n E4B Instruct | gemma-3n-e4b | 2025-06-26 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | a862575e-913e-4fa0-b3db-910544ed70bc | Gemini Helium (Minimal) | gemini-helium-minimal | 2026-12-18 | #34A853 | 21 |  |  | 41 | 42 | 38 |  | 29 | 38 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 122.11 | 0.15 |  |  |  |
@@ -715,7 +717,7 @@ Model count: 117
 | LLM Leaderboard | b07aef0a-b192-46a1-b1c9-40b06d1b9061 | Gemma 4 E2B (Reasoning) | gemma-4-e2b | 2026-04-02 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b2331108-72ed-415a-82d1-188633875bbc | Gemini 3.7 Flash (High) | gemini-3-7-flash | 2026-08-13 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b2f3191f-77d6-4155-8be6-330f0baa1ae5 | Gemini 3 Pro Preview (Low) | gemini-3-pro-low | 2025-11-18 | #34A853 |  |  |  |  |  |  |  |  |  |  | 2 | 12 | 0.2 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | b3866703-a9f7-4ea2-8f3f-b361c90aaf0e | Gemini 4 Carbon (Low) | gemini-4-carbon-low | 2026-10-28 | #34A853 | 50 |  |  | 58 | 58 | 56 | 52 | 55 | 57 |  | 4 | 20 | 0.2 | 4 |  |  |  |  | 5763.62 | 8.01 |  |  |  |
+| LLM Leaderboard | b3866703-a9f7-4ea2-8f3f-b361c90aaf0e | Gemini 4 Carbon (Low) | gemini-4-carbon-low | 2026-10-28 | #34A853 | 50 |  |  | 58 | 58 | 56 | 52 | 55 | 57 |  | 4 | 20 | 0.2 | 4 |  |  |  |  | 5782.73 | 8.05 |  |  |  |
 | LLM Leaderboard | bbd93ebe-80da-4594-bb19-61e69d0331df | Gemini 3.1 Pro Preview | gemini-3-1-pro-preview | 2026-02-19 | #34A853 |  |  |  |  |  |  |  |  |  |  | 2 | 12 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | bcca0e70-7e80-4c07-b1fa-b33bcfb19e51 | Gemini 2.0 Flash (Feb '25) | gemini-2-0-flash | 2025-02-05 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | bd2c3517-00d8-4ba5-a989-1f1e52f3ffab | Gemma 3n E4B Instruct Preview (May '25) | gemma-3n-e4b-preview-0520 | 2025-05-20 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -728,23 +730,23 @@ Model count: 117
 | LLM Leaderboard | d1720545-d0a8-4c15-a53e-ef5ca99ac7ea | Gemma 3 1B Instruct | gemma-3-1b | 2025-03-13 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d366dfa1-d940-4788-aa73-d298c45699b3 | Gemini 4 Argon (High) | gemini-4-argon | 2026-09-30 | #34A853 |  |  |  |  |  |  | 50 |  |  |  | 4 | 20 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d80eb0f1-f62e-4d31-99d2-7a925eb126b0 | Gemma 4 E4B (Reasoning) | gemma-4-e4b | 2026-04-03 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | dad0e3b1-e3e7-477a-99f9-c14457a91114 | Gemini 4 Hydrogen (Xhigh) | gemini-4-hydrogen | 2026-11-12 | #34A853 | 50 |  |  | 59 | 62 | 58 | 54 | 55 | 57 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 3988.17 | 3.61 |  |  |  |
-| LLM Leaderboard | dae0262d-26a4-44d1-925a-6f2731cbda6a | Gemini 4 Hydrogen (High) | gemini-4-hydrogen-high | 2026-11-12 | #34A853 | 47 |  |  | 57 | 58 | 56 | 52 | 52 | 55 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 1749.38 | 2.17 |  |  |  |
+| LLM Leaderboard | dad0e3b1-e3e7-477a-99f9-c14457a91114 | Gemini 4 Hydrogen (Xhigh) | gemini-4-hydrogen | 2026-11-12 | #34A853 | 51 |  |  | 59 | 62 | 58 | 54 | 56 | 57 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 4052.03 | 3.74 |  |  |  |
+| LLM Leaderboard | dae0262d-26a4-44d1-925a-6f2731cbda6a | Gemini 4 Hydrogen (High) | gemini-4-hydrogen-high | 2026-11-12 | #34A853 | 47 |  |  | 57 | 58 | 56 | 52 | 52 | 55 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 1760.68 | 2.19 |  |  |  |
 | LLM Leaderboard | ddfdaf64-3f8e-40a6-a492-608ee83a1351 | Gemini 3.7 Flash (Low) | gemini-3-7-flash-low | 2026-08-13 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | dfeeb904-e784-4d5c-ad66-9400146b150b | Gemini 2.0 Flash Thinking Experimental (Dec '24) | gemini-2-0-flash-thinking-exp-1219 | 2024-12-19 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | ea1d8234-bcd1-4106-98dd-e0cc5570011d | Gemini Helium (Xhigh) | gemini-helium | 2026-12-18 | #34A853 | 55 |  |  | 64 | 66 | 63 | 59 | 59 | 62 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 4271.67 | 3.8 |  |  |  |
+| LLM Leaderboard | ea1d8234-bcd1-4106-98dd-e0cc5570011d | Gemini Helium (Xhigh) | gemini-helium | 2026-12-18 | #34A853 | 55 |  |  | 64 | 66 | 63 | 59 | 60 | 62 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 4270.77 | 3.8 |  |  |  |
 | LLM Leaderboard | eb0d4272-7204-42b9-b875-8866fed58548 | Gemini 3.7 Flash (Medium) | gemini-3-7-flash-medium | 2026-08-13 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | f0537484-af30-4a8a-bf34-368c552e5cfd | Gemini 4 Hydrogen (Medium) | gemini-4-hydrogen-medium | 2026-11-12 | #34A853 | 36 |  |  | 52 | 51 | 51 | 45 | 44 | 50 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 732.63 | 0.9 |  |  |  |
+| LLM Leaderboard | f0537484-af30-4a8a-bf34-368c552e5cfd | Gemini 4 Hydrogen (Medium) | gemini-4-hydrogen-medium | 2026-11-12 | #34A853 | 36 |  |  | 52 | 51 | 51 | 45 | 44 | 50 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 754.8 | 0.95 |  |  |  |
 | LLM Leaderboard | f4e8194a-d0e6-48eb-92be-4307de5aeeec | Gemini 2.5 Flash-Lite (Reasoning) | gemini-2-5-flash-lite-reasoning | 2025-06-17 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.4 | 0.01 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f6db039b-0f3b-485c-9d7f-982988e44f26 | Gemini 3.8 Flash (Low) | gemini-3-8-flash-low | 2026-09-02 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0.75 | 3.75 | 0.075 | 0.75 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fddb72bd-60d3-41af-acc5-3df9a290eb8e | Gemini 2.0 Flash (experimental) | gemini-2-0-flash-experimental | 2024-12-11 | #34A853 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | feb02d3b-ff8d-4ed4-b165-13f8d4a7192c | Gemma 4 12B (Reasoning) | gemma-4-12b | 2026-06-03 | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Image Arena | 6c67c1ee-4f87-402f-b612-151864736d31 | Nano Banana 3 | nano-banana-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1213 | 13 | -13/+13 |
-| Text-to-Image Arena | b6f834da-1ca2-4f4c-a215-158970a058fa | Nano Banana 2.1 | nano-banana-2-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1170 | 11 | -11/+11 |
+| Text-to-Image Arena | 6c67c1ee-4f87-402f-b612-151864736d31 | Nano Banana 3 | nano-banana-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1214 | 13 | -13/+13 |
+| Text-to-Image Arena | b6f834da-1ca2-4f4c-a215-158970a058fa | Nano Banana 2.1 | nano-banana-2-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1169 | 11 | -11/+11 |
 | Text-to-Image Arena | 3180162e-693d-487d-adbb-721f859f768d | Nano Banana 2 (Gemini 3.1 Flash Image) | nano-banana-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1146 | 10 | -10/+10 |
-| Text-to-Image Arena | 6a5056eb-6854-43c4-bf18-01d185ce9e2f | Nano Banana Pro (Gemini 3 Pro Image) | gemini_nano-banana-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1117 | 10 | -10/+10 |
+| Text-to-Image Arena | 6a5056eb-6854-43c4-bf18-01d185ce9e2f | Nano Banana Pro (Gemini 3 Pro Image) | gemini_nano-banana-pro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1118 | 10 | -10/+10 |
 | Text-to-Image Arena | 7f1079f3-b886-4ac1-bd3e-7059da87ff28 | Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) | nano-banana-2-lite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1108 | 10 | -10/+10 |
-| Text-to-Image Arena | ead01c00-8518-4f8d-8033-76fcaef910fd | Nano Banana (Gemini 2.5 Flash Image) | google_gemini-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 986 | 11 | -11/+11 |
+| Text-to-Image Arena | ead01c00-8518-4f8d-8033-76fcaef910fd | Nano Banana (Gemini 2.5 Flash Image) | google_gemini-2-5-flash |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 987 | 11 | -11/+11 |
 | Image Editing Arena | 6c67c1ee-4f87-402f-b612-151864736d31 | Nano Banana 3 | nano-banana-3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1190 | 13 | -13/+13 |
 | Image Editing Arena | b6f834da-1ca2-4f4c-a215-158970a058fa | Nano Banana 2.1 | nano-banana-2-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1150 | 11 | -11/+11 |
 | Image Editing Arena | 3180162e-693d-487d-adbb-721f859f768d | Nano Banana 2 (Gemini 3.1 Flash Image) | nano-banana-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1129 | 11 | -11/+11 |
@@ -848,9 +850,9 @@ Model count: 6
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Image Arena | f625feda-2695-40cc-ba87-a5e65b914021 | Ideogram 4.0 (Quality) | ideogram-v4-quality | 1024 | 10 | -10/+10 |
-| Text-to-Image Arena | 8358ca21-5c7b-48f2-9b26-a1a1fa770f46 | Ideogram 4.5 (High) | ideogram-v4-5-high | 1017 | 13 | -13/+13 |
-| Text-to-Image Arena | ffb60b61-95c2-414d-a4d1-7070e2daad59 | Ideogram 4.0 | ideogram-v4 | 1001 | 10 | -10/+10 |
+| Text-to-Image Arena | f625feda-2695-40cc-ba87-a5e65b914021 | Ideogram 4.0 (Quality) | ideogram-v4-quality | 1024 | 9 | -9/+9 |
+| Text-to-Image Arena | 8358ca21-5c7b-48f2-9b26-a1a1fa770f46 | Ideogram 4.5 (High) | ideogram-v4-5-high | 1018 | 13 | -13/+13 |
+| Text-to-Image Arena | ffb60b61-95c2-414d-a4d1-7070e2daad59 | Ideogram 4.0 | ideogram-v4 | 1001 | 9 | -9/+9 |
 | Text-to-Image Arena | c1843eeb-10df-475b-b966-b3d2f203903f | Ideogram 4.6 (High) | ideogram-4-6 | 985 | 12 | -12/+12 |
 | Image Editing Arena | c1843eeb-10df-475b-b966-b3d2f203903f | Ideogram 4.6 (High) | ideogram-4-6 | 1088 | 13 | -13/+13 |
 | Image Editing Arena | 8358ca21-5c7b-48f2-9b26-a1a1fa770f46 | Ideogram 4.5 (High) | ideogram-v4-5-high | 1062 | 13 | -13/+13 |
@@ -878,7 +880,7 @@ Model count: 19
 | LLM Leaderboard | 47b7df55-5804-40de-ba11-317de786710a | Ring-flash-2.0 | ring-flash-2-0 | 2025-09-19 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 539ed227-38f4-4bea-a015-117057c14b18 | Ling 3.1 Flash 1019 | ling-3-1-flash | 2026-10-22 | #4fb5ff |  |  |  |  |  |  | 37 |  |  |  | 0.3 | 0.9 | 0.06 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6d6fa1c9-b833-40b2-8a58-fa810e24a84e | Ling-3.0-flash-Fin | ling-3-0-flash-fin | 2026-09-11 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 7658b3fe-bf11-42c1-a82b-05166eae1755 | Ling 3.2 Flash | ling-3-2-flash | 2026-12-05 | #4fb5ff | 29 |  |  | 44 | 46 | 38 | 36 | 34 | 41 |  | 0.3 | 0.9 | 0.06 |  |  |  |  |  | 2485.22 | 4.2 |  |  |  |
+| LLM Leaderboard | 7658b3fe-bf11-42c1-a82b-05166eae1755 | Ling 3.2 Flash | ling-3-2-flash | 2026-12-05 | #4fb5ff | 30 |  |  | 44 | 46 | 38 | 36 | 34 | 41 |  | 0.3 | 0.9 | 0.06 |  |  |  |  |  | 2415.41 | 4.06 |  |  |  |
 | LLM Leaderboard | 7eaf926c-5f39-4e58-ae50-c38b5fc630fc | Ling 3.0 Tiny | ling-3-0-tiny | 2026-08-06 | #4fb5ff |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 882a5da3-94ca-4602-8693-c45970df17e2 | Ling-flash-2.0 | ling-flash-2-0 | 2025-09-17 | #4fb5ff |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.57 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 91f3a4c8-b000-4513-942c-bfe283375c35 | Ling 2.6 Flash | ling-2-6-flash | 2026-04-21 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -888,7 +890,7 @@ Model count: 19
 | LLM Leaderboard | eb4ba465-3fcd-4065-9fe2-e8225e7b2c6c | Ring-2.6-1T | ring-2-6-1t | 2026-05-08 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f232d373-e666-488c-b0f2-39ef90321f64 | Ling-3.2-air | ling-3-2-air | 2026-11-23 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Text-to-Image Arena | 735df01c-b832-43c4-a267-5633dc2d7f91 | Ming-Image-0.2-Design | ming-image-0-2-design |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1094 | 12 | -12/+12 |
-| Text-to-Image Arena | a035e463-270c-4ad4-aa7e-d31509b300f7 | Ming-Image-0.1-Design | ming-image-0-1-design |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1002 | 9 | -9/+9 |
+| Text-to-Image Arena | a035e463-270c-4ad4-aa7e-d31509b300f7 | Ming-Image-0.1-Design | ming-image-0-1-design |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1003 | 9 | -9/+9 |
 
 ## Institute of Foundation Models
 
@@ -937,9 +939,9 @@ Model count: 14
 | LLM Leaderboard | 512d17ef-13d2-4f65-bf9b-154b0dec7e8d | Kimi K3 (Low) | kimi-k3-low | 2026-07-16 | #047AFE |  |  |  |  |  |  |  |  |  |  | 3 | 15 | 0.3 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 598de97d-029e-47b6-96ec-dbc1e0f9045a | Kimi Linear 48B A3B Instruct | kimi-linear-48b-a3b-instruct | 2025-10-30 | #047AFE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 66445f84-b2e3-4202-afdc-92ba0f0e5f36 | Kimi K2 0905 | kimi-k2-0905 | 2025-09-05 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.6 | 2.5 |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 665c67ca-09eb-48f0-a7a3-0096e1d5de51 | Kimi K3.1 Pro (Max) | kimi-k3-1-pro | 2026-10-23 | #047AFE | 43 |  |  | 54 | 58 | 50 | 49 | 47 | 53 |  | 2 | 10 | 0.2 |  |  |  |  |  | 3188.72 | 4.59 |
+| LLM Leaderboard | 665c67ca-09eb-48f0-a7a3-0096e1d5de51 | Kimi K3.1 Pro (Max) | kimi-k3-1-pro | 2026-10-23 | #047AFE | 43 |  |  | 54 | 58 | 50 | 49 | 47 | 53 |  | 2 | 10 | 0.2 |  |  |  |  |  | 3161.84 | 4.55 |
 | LLM Leaderboard | 8d0cb231-7303-452c-9923-a9620b948475 | Kimi K2.7 Code | kimi-k2-7-code | 2026-06-12 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.95 | 4 | 0.19 |  |  |  |  |  |  |  |
-| LLM Leaderboard | 9c369cb1-c6e7-4d29-a3a4-bd937efa02ce | Kimi K3.2 Flash (Max) | kimi-k3-2-flash | 2026-12-21 | #047AFE | 43 |  |  | 53 | 59 | 48 | 48 | 47 | 53 |  | 0.3 | 1.2 | 0.006 | 0.6 |  |  |  |  | 949.43 | 1.54 |
+| LLM Leaderboard | 9c369cb1-c6e7-4d29-a3a4-bd937efa02ce | Kimi K3.2 Flash (Max) | kimi-k3-2-flash | 2026-12-21 | #047AFE | 44 |  |  | 53 | 59 | 48 | 48 | 47 | 53 |  | 0.3 | 1.2 | 0.006 | 0.6 |  |  |  |  | 996.39 | 1.64 |
 | LLM Leaderboard | a550ffca-f89e-4381-ade6-a85dc6a1fb4c | Kimi K2.5 (Reasoning) | kimi-k2-5 | 2026-01-27 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.55 | 2.75 | 0.33 |  |  |  |  |  |  |  |
 | LLM Leaderboard | ba04694d-326a-4a6a-8f1b-46316f872a7f | Kimi K2.5 (Non-reasoning) | kimi-k2-5-non-reasoning | 2026-01-27 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.6 | 3 |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | bddebfd3-0a8d-47f5-b722-bc4c2ca5a5dc | Kimi K2 Thinking | kimi-k2-thinking | 2025-11-06 | #047AFE |  |  |  |  |  |  |  |  |  |  | 0.6 | 2.5 |  |  |  |  |  |  |  |  |
@@ -951,7 +953,7 @@ Model count: 12
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Image Arena | c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 1177 | 12 | -12/+12 |
+| Text-to-Image Arena | c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 1178 | 11 | -11/+11 |
 | Image Editing Arena | c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 1182 | 12 | -12/+12 |
 | Text-to-Video Arena | 24560c8e-f93a-4e8b-b58c-fe9f3590294d | Kling 4.5 Preview | kling-4-5-preview | 1239 | 15 | -15/+15 |
 | Text-to-Video Arena | 19004fef-bfc0-43c4-b9bb-a7a101e322a7 | Kling 4.0 | kling-4-0 | 1115 | 14 | -14/+14 |
@@ -998,7 +1000,7 @@ Model count: 5
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Image Arena | 4f4bff18-e48f-4f7f-aa6b-94e9a9a11b68 | Krea 2 Large | krea-2-large | 1035 | 9 | -9/+9 |
 | Text-to-Image Arena | b461c47d-a141-4f70-8ed1-c42f808ee44c | Krea 2 Medium Turbo | krea-2-medium-turbo | 1018 | 10 | -10/+10 |
-| Text-to-Image Arena | 01ec8e55-dad9-4e6f-9036-e1da2a5226b6 | Krea 2 Medium | krea-2-medium | 1012 | 9 | -9/+9 |
+| Text-to-Image Arena | 01ec8e55-dad9-4e6f-9036-e1da2a5226b6 | Krea 2 Medium | krea-2-medium | 1013 | 9 | -9/+9 |
 | Image Editing Arena | 6bce2e1f-3d76-4d7f-b850-d4fe4d6d34c6 | Krea 3 (Ultra) | krea-3-ultra | 1158 | 12 | -12/+12 |
 | Image Editing Arena | 8d618a95-57c5-4566-8027-74faa75478f0 | Krea 3 (Fast) | krea-3-fast | 1123 | 12 | -12/+12 |
 
@@ -1106,19 +1108,19 @@ Model count: 38
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | intelligence_index_cost | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LLM Leaderboard | 0149249d-beff-42ff-86b7-0282a10d3560 | Muse Ember 1.1 (High) | muse-ember-1-1-high | 2026-12-08 | #0089f4 | 34 |  |  | 44 | 45 | 39 |  | 39 | 44 | 48.87 | 0.063 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 0149249d-beff-42ff-86b7-0282a10d3560 | Muse Ember 1.1 (High) | muse-ember-1-1-high | 2026-12-08 | #0089f4 | 34 |  |  | 44 | 45 | 39 |  | 39 | 44 | 50.25 | 0.066 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 04ee6719-0327-463b-a1a1-70a6a78254f9 | Muse Spark 1.2 (Xhigh) | muse-spark-1-2 | 2026-08-05 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  | 1.25 | 4.25 | 0.15 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 3661c8fb-caf7-4118-aa18-65b84fea8e44 | Muse Spark Open (Xhigh) | muse-spark-open | 2026-10-15 | #0089f4 |  |  |  | 42 | 41 | 40 | 36 |  | 41 |  |  | 1.25 | 4.25 | 0.15 |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 38a98e3d-779b-49ec-b005-230a3a72088a | Muse Wonder (High) | muse-wonder-high | 2026-10-12 | #0089f4 | 36 |  |  | 51 | 50 | 47 |  | 42 | 50 | 3537.01 | 5.21 | 4 | 20 | 0.2 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 38a98e3d-779b-49ec-b005-230a3a72088a | Muse Wonder (High) | muse-wonder-high | 2026-10-12 | #0089f4 | 37 |  |  | 51 | 50 | 47 |  | 42 | 50 | 3737.02 | 5.64 | 4 | 20 | 0.2 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 45c87531-2d57-48e0-8012-202cd636189e | Llama 3.1 Instruct 405B | llama-3-1-instruct-405b | 2024-07-23 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 466aecdb-3d96-4191-bc52-b3366db38851 | Llama 3.1 Instruct 70B | llama-3-1-instruct-70b | 2024-07-23 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  | 0.81 | 0.81 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 583f98fb-c4b8-4df3-8d40-60ac0ed69882 | Muse Glimmer (High) | muse-glimmer | 2026-08-10 | #0089f4 | 6 |  |  | 10 | 10 | 13 |  | 15 | 14 | 140.24 | 0.17 | 0.32 | 1.35 | 0.04 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 583f98fb-c4b8-4df3-8d40-60ac0ed69882 | Muse Glimmer (High) | muse-glimmer | 2026-08-10 | #0089f4 | 6 |  |  | 10 | 10 | 13 |  | 15 | 14 | 142.88 | 0.17 | 0.32 | 1.35 | 0.04 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 599da8e0-bd9c-4b38-a127-b50e371fbcf8 | Llama 2 Chat 70B | llama-2-chat-70b | 2023-07-18 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5fb47ff6-a30e-4c2c-96f2-55e95a13390f | Llama 3.2 Instruct 11B (Vision) | llama-3-2-instruct-11b-vision | 2024-09-25 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6b08a75a-19ee-40b4-be33-133b8ef42f92 | Llama 2 Chat 13B | llama-2-chat-13b | 2023-07-18 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 71e8d48c-1920-4f27-8ea9-1f10becc615a | Llama 3.2 Instruct 3B | llama-3-2-instruct-3b | 2024-09-25 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 739684ba-0f63-4e2a-b4ee-30741c9e9320 | Llama 3.1 Instruct 8B | llama-3-1-instruct-8b | 2024-07-23 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.15 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 77d3633a-0341-4326-965b-6dd3fc23cb55 | Muse Ember 1.1 (Max) | muse-ember-1-1 | 2026-12-08 | #0089f4 | 37 |  |  | 47 | 49 | 40 | 41 | 42 | 46 | 73.64 | 0.0882 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 77d3633a-0341-4326-965b-6dd3fc23cb55 | Muse Ember 1.1 (Max) | muse-ember-1-1 | 2026-12-08 | #0089f4 | 37 |  |  | 47 | 49 | 40 | 41 | 42 | 46 | 76.02 | 0.0932 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 79f4d93a-79c0-45cb-a5b0-7435a23ed35a | Muse Glimmer 1.5 (Xhigh) | muse-glimmer-1-5 | 2026-12-18 | #0089f4 | 31 |  |  | 43 | 46 | 38 | 37 | 36 | 44 | 1631.38 | 2.77 | 0.3 | 1.2 | 0.04 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7a64ffc4-36c3-4369-981e-73abdd6ff5e2 | Muse Ember (Xhigh) | muse-ember-xhigh | 2026-11-09 | #0089f4 |  |  |  |  |  |  |  | 37 |  |  |  | 0.1 | 0.5 | 0.004 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 80f7860a-7665-4658-9f05-15bccf5f832f | Llama 3.2 Instruct 1B | llama-3-2-instruct-1b | 2024-09-25 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1134,12 +1136,12 @@ Model count: 38
 | LLM Leaderboard | dbf63365-127f-41ee-9e51-81173adb3502 | Muse Ember (Max) | muse-ember | 2026-11-09 | #0089f4 |  |  |  |  |  |  | 39 | 38 |  |  |  | 0.1 | 0.5 | 0.004 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2 | Muse Wonder Full (Max) | muse-wonder-full | 2026-10-12 | #0089f4 | 46 |  |  | 57 | 56 | 52 | 50 | 51 | 57 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ebf3b39f-0be6-43a1-a37a-f9b2978c9916 | Muse Spark | muse-spark | 2026-04-08 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | eeca496e-b9fa-4290-b47c-2ab23e1bfd87 | Muse Ember 1.1 (Xhigh) | muse-ember-1-1-xhigh | 2026-12-08 | #0089f4 | 35 |  |  | 46 | 45 | 40 |  | 41 | 45 | 61.38 | 0.0733 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | eeca496e-b9fa-4290-b47c-2ab23e1bfd87 | Muse Ember 1.1 (Xhigh) | muse-ember-1-1-xhigh | 2026-12-08 | #0089f4 | 36 |  |  | 46 | 45 | 40 |  | 41 | 45 | 64.45 | 0.08 | 0.07 | 0.35 | 0.002 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fe11ab6c-a4dd-4c28-9fef-07da76d5ed14 | Llama 65B | llama-65b | 2023-02-24 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | ff2f3f3d-783f-4e27-8a39-47237501a313 | Muse Wonder (Max) | muse-wonder | 2026-10-12 | #0089f4 | 40 |  |  | 51 | 50 | 47 | 46 | 46 | 52 | 5522.62 | 7.83 | 4 | 20 | 0.2 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | ff2f3f3d-783f-4e27-8a39-47237501a313 | Muse Wonder (Max) | muse-wonder | 2026-10-12 | #0089f4 | 40 |  |  | 51 | 50 | 47 | 46 | 46 | 52 | 5750.92 | 8.32 | 4 | 20 | 0.2 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ffd65ef7-fbdb-4145-98ae-b5d01cda770b | Llama 2 Chat 7B | llama-2-chat-7b | 2023-07-18 | #0089f4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Image Arena | b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1185 | 15 | -15/+15 |
-| Text-to-Image Arena | 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1127 | 11 | -11/+11 |
+| Text-to-Image Arena | b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1186 | 15 | -15/+15 |
+| Text-to-Image Arena | 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1127 | 10 | -10/+10 |
 | Image Editing Arena | b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1161 | 15 | -15/+15 |
 | Image Editing Arena | 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1132 | 11 | -11/+11 |
 | Text-to-Video Arena | 0cc9dd73-bd38-4732-8952-109312487d8e | Muse Video 2 (720p) | muse-video-2-720p |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1250 | 14 | -14/+14 |
@@ -1177,12 +1179,12 @@ Model count: 14
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
 | Text-to-Image Arena | 19495b13-2819-4280-a705-97b7700687d5 | MAI-Image-2.7 | mai-image-2-7 | 1206 | 12 | -12/+12 |
-| Text-to-Image Arena | 5d931c2e-797e-406e-8eb9-83ce18b5710c | MAI-Image-2.6 | mai-image-2-6 | 1168 | 11 | -11/+11 |
-| Text-to-Image Arena | 03e11c81-0db5-4eb2-934e-0a91d6138276 | MAI-Image-2.7-Flash | mai-image-2-7-flash | 1161 | 11 | -11/+11 |
+| Text-to-Image Arena | 5d931c2e-797e-406e-8eb9-83ce18b5710c | MAI-Image-2.6 | mai-image-2-6 | 1169 | 11 | -11/+11 |
+| Text-to-Image Arena | 03e11c81-0db5-4eb2-934e-0a91d6138276 | MAI-Image-2.7-Flash | mai-image-2-7-flash | 1163 | 11 | -11/+11 |
 | Text-to-Image Arena | daa01918-0450-4825-992a-eade1f981683 | MAI-Image-2.6-Flash | mai-image-2-6-flash | 1124 | 11 | -11/+11 |
-| Text-to-Image Arena | 3f8a2d6b-9c4e-4f1a-b7d2-8e5a0c3d71f9 | MAI-Image-2.5 | mai-image-2-5 | 1118 | 10 | -10/+10 |
-| Text-to-Image Arena | 503fdcd1-5895-4145-8484-1ab301320f6d | MAI-Image-2.5-Pro | mai-image-2-5-pro | 1115 | 9 | -9/+9 |
-| Text-to-Image Arena | e23a6328-1441-4633-b53c-bb2c40c5a647 | MAI-Image-2.5-Flash | mai-image-2-5-flash | 1038 | 11 | -11/+11 |
+| Text-to-Image Arena | 3f8a2d6b-9c4e-4f1a-b7d2-8e5a0c3d71f9 | MAI-Image-2.5 | mai-image-2-5 | 1119 | 10 | -10/+10 |
+| Text-to-Image Arena | 503fdcd1-5895-4145-8484-1ab301320f6d | MAI-Image-2.5-Pro | mai-image-2-5-pro | 1116 | 9 | -9/+9 |
+| Text-to-Image Arena | e23a6328-1441-4633-b53c-bb2c40c5a647 | MAI-Image-2.5-Flash | mai-image-2-5-flash | 1039 | 11 | -11/+11 |
 | Image Editing Arena | 19495b13-2819-4280-a705-97b7700687d5 | MAI-Image-2.7 | mai-image-2-7 | 1220 | 13 | -13/+13 |
 | Image Editing Arena | 03e11c81-0db5-4eb2-934e-0a91d6138276 | MAI-Image-2.7-Flash | mai-image-2-7-flash | 1180 | 12 | -12/+12 |
 | Image Editing Arena | 5d931c2e-797e-406e-8eb9-83ce18b5710c | MAI-Image-2.6 | mai-image-2-6 | 1155 | 11 | -11/+11 |
@@ -1197,7 +1199,7 @@ Model count: 27
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | intelligence_index_cost | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LLM Leaderboard | 016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a | MiniMax-M4 (Max) | minimax-m4 | 2026-12-03 | #EB3568 | 43 |  |  | 53 | 56 | 46 | 46 | 46 | 51 | 1292.45 | 1.91 | 0.8 | 3.1 | 0.05 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a | MiniMax-M4 (Max) | minimax-m4 | 2026-12-03 | #EB3568 | 43 |  |  | 53 | 56 | 46 | 46 | 47 | 51 | 1236.09 | 1.8 | 0.8 | 3.1 | 0.05 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 12adec16-19fe-4d92-aeff-5ef3eb7e780a | MiniMax-M2.5 | minimax-m2-5 | 2026-02-12 | #EB3568 |  |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.06 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 272ff333-442f-4169-a804-ac9177bc99d7 | MiniMax-M2.1 | minimax-m2-1 | 2025-12-23 | #EB3568 |  |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 277f939a-985b-4b37-859d-b3eabc7c0b26 | MiniMax-M3 | minimax-m3 | 2026-06-01 | #EB3568 |  |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.06 | 0.38 |  |  |  |  |  |  |  |  |
@@ -1208,10 +1210,10 @@ Model count: 27
 | LLM Leaderboard | 9ca246a7-cf13-42c9-9182-5b5ad6b79026 | MiniMax M1 80k | minimax-m1-80k | 2025-06-17 | #EB3568 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b3d91450-e480-47c1-b1dc-89d7caf309eb | MiniMax-M4 (High) | minimax-m4-high | 2026-12-03 | #EB3568 |  |  |  |  |  |  |  |  |  |  |  | 0.8 | 3.1 | 0.05 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | d49c8680-e29b-400e-9511-824f7ddebe07 | MiniMax-M3.1-Flash | minimax-m3-1-flash | 2026-10-19 | #EB3568 |  |  |  |  |  |  | 34 |  |  |  |  | 0.15 | 0.6 | 0.015 |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | f0e05550-97c8-4e5f-ba99-9bc4ac45f77b | MiniMax-M4 (Low) | minimax-m4-low | 2026-12-03 | #EB3568 | 37 |  |  | 44 | 51 | 38 |  | 40 | 42 | 887.9 | 1.49 | 0.8 | 3.1 | 0.05 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | f0e05550-97c8-4e5f-ba99-9bc4ac45f77b | MiniMax-M4 (Low) | minimax-m4-low | 2026-12-03 | #EB3568 | 38 |  |  | 44 | 51 | 38 |  | 40 | 42 | 717.62 | 1.19 | 0.8 | 3.1 | 0.05 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | f74ea286-cd29-4eb4-af14-1389b19c21e5 | MiniMax-M2 | minimax-m2 | 2025-10-26 | #EB3568 |  |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Image Arena | 5c408cba-eb9a-4806-a44c-1d77030e9990 | H3-Image Highspeed | minimax-h3-image-highspeed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1067 | 13 | -13/+13 |
-| Text-to-Image Arena | 9b61629e-500e-452f-bfaa-5e3cd11f545d | H3-Image | minimax-h3-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1063 | 13 | -13/+13 |
+| Text-to-Image Arena | 5c408cba-eb9a-4806-a44c-1d77030e9990 | H3-Image Highspeed | minimax-h3-image-highspeed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1068 | 13 | -13/+13 |
+| Text-to-Image Arena | 9b61629e-500e-452f-bfaa-5e3cd11f545d | H3-Image | minimax-h3-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1064 | 13 | -13/+13 |
 | Image Editing Arena | 5c408cba-eb9a-4806-a44c-1d77030e9990 | H3-Image Highspeed | minimax-h3-image-highspeed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1132 | 13 | -13/+13 |
 | Image Editing Arena | 9b61629e-500e-452f-bfaa-5e3cd11f545d | H3-Image | minimax-h3-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1130 | 13 | -13/+13 |
 | Text-to-Speech Arena | 1a91c803-1508-4c8e-9327-e05d09b0cfc8 | Speech 2.8 HD | speech-2-8-hd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1172 | 9 | -9/+9 |
@@ -1245,9 +1247,9 @@ Model count: 40
 | LLM Leaderboard | 3edcb2ed-6981-4f88-a556-563f7f8f00aa | Mixtral 8x7B Instruct | mixtral-8x7b-instruct | 2023-12-11 | #f32e02 |  |  |  |  |  |  |  |  |  |  | 0.45 | 0.7 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 3fd96175-4ef1-434c-8795-f873aec2abc1 | Mistral Small 4 (Reasoning) | mistral-small-4 | 2026-03-16 | #f32e02 |  |  |  |  |  |  | 9 |  |  |  | 0.15 | 0.6 | 0.015 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 43da3718-3d6e-40dd-901a-05664179ff7f | Mistral Small 3.2 | mistral-small-3-2 | 2025-06-20 | #f32e02 |  |  |  |  |  |  |  |  |  |  | 0.075 | 0.2 |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 44cb7922-27b5-4333-b054-108e6178a519 | Mistral 5 Flash (Max) | mistral-5-0-flash | 2026-12-17 | #f32e02 | 37 |  |  | 50 | 57 | 46 | 45 | 40 | 49 |  | 0.21 | 0.6 | 0.025 |  |  |  |  |  | 630.92 | 0.99 |  |  |  |
+| LLM Leaderboard | 44cb7922-27b5-4333-b054-108e6178a519 | Mistral 5 Flash (Max) | mistral-5-0-flash | 2026-12-17 | #f32e02 | 37 |  |  | 50 | 57 | 46 | 45 | 40 | 49 |  | 0.21 | 0.6 | 0.025 |  |  |  |  |  | 618.43 | 0.97 |  |  |  |
 | LLM Leaderboard | 4928e950-7f37-4475-b0dc-c5bad781a321 | Mistral Large 3 | mistral-large-3 | 2025-12-02 | #f32e02 |  |  |  |  |  |  |  |  |  |  | 0.5 | 1.5 | 0.05 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 50945556-858a-4154-83e5-8a9d0a211eae | Mistral 5 Nano (Max) | mistral-5-0-nano | 2026-12-17 | #f32e02 | 33 |  |  | 49 | 53 | 41 |  | 38 | 46 |  | 0.1 | 0.3 | 0.0125 |  |  |  |  |  | 354.84 | 0.58 |  |  |  |
+| LLM Leaderboard | 50945556-858a-4154-83e5-8a9d0a211eae | Mistral 5 Nano (Max) | mistral-5-0-nano | 2026-12-17 | #f32e02 | 34 |  |  | 49 | 53 | 41 |  | 38 | 46 |  | 0.1 | 0.3 | 0.0125 |  |  |  |  |  | 349.38 | 0.57 |  |  |  |
 | LLM Leaderboard | 50f92d5f-f413-4c97-8dab-331101622a28 | Mistral Large 2 (Nov '24) | mistral-large-2 | 2024-11-18 | #f32e02 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 59e22326-1bca-4432-a5fa-147fbe8854e7 | Mistral Medium 3 | mistral-medium-3 | 2025-05-07 | #f32e02 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5e4e4590-a77e-4b66-95f8-f3960a1a7c68 | Mistral Large (Feb '24) | mistral-large | 2024-02-26 | #f32e02 |  |  |  |  |  |  |  |  |  |  | 4 | 12 |  |  |  |  |  |  |  |  |  |  |  |
@@ -1378,7 +1380,7 @@ Model count: 27
 | LLM Leaderboard | 26c0b5df-efa7-470f-a65e-2d883329e493 | Llama Nemotron Super 49B v1.5 (Non-reasoning) | llama-nemotron-super-49b-v1-5 | 2025-07-25 | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 29976311-665a-4b2f-ac72-557c33e0758e | Nemotron 3.5 Lightning | nemotron-3-5-lightning | 2026-08-11 | #76b900 |  |  |  |  |  |  | 9 |  |  |  | 0.06 | 0.2 | 0.04 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 2e8694f9-7782-47a6-a6ba-fdce89d939c8 | NVIDIA Nemotron Nano 9B V2 (Non-reasoning) | nvidia-nemotron-nano-9b-v2 | 2025-08-18 | #76b900 |  |  |  |  |  |  |  |  |  |  | 0.06 | 0.23 |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 5b52def2-ac9b-4465-ad80-91ea8079e253 | Nemotron 3 Ultra 550B A55B (Reasoning) | nvidia-nemotron-3-ultra-550b-a55b | 2026-06-04 | #76b900 |  |  |  | 25 | 17 | 23 | 18 |  | 25 |  | 0.55 | 2.3 | 0.11 |  |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 5b52def2-ac9b-4465-ad80-91ea8079e253 | Nemotron 3 Ultra 550B A55B (Reasoning) | nvidia-nemotron-3-ultra-550b-a55b | 2026-06-04 | #76b900 |  |  |  | 25 | 17 | 23 | 18 |  | 25 |  | 0.6 | 2.4 | 0.12 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 610595ba-a40d-46c4-acfd-44fa239a6351 | Nemotron 3.5 Bolt E4B 4GB (Reasoning) | nemotron-3-5-bolt-e4b-4gb | 2026-10-23 | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 63872e9c-3377-4a6b-b477-7bba244c38e9 | Nemotron 3 Super 120B A12B (Reasoning) | nvidia-nemotron-3-super-120b-a12b | 2026-03-11 | #76b900 |  |  |  |  |  |  |  |  |  |  | 0.3 | 0.9 | 0.075 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6e6e02fd-9cbd-417f-9bfc-673df89c313d | NVIDIA Nemotron Nano 12B v2 VL (Reasoning) | nvidia-nemotron-nano-12b-v2-vl-reasoning | 2025-10-28 | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1393,11 +1395,11 @@ Model count: 27
 | LLM Leaderboard | c4c3b42f-e0f0-48ca-b6f9-b296e7697806 | Llama 3.3 Nemotron Super 49B v1 (Non-reasoning) | llama-3-3-nemotron-super-49b | 2025-03-18 | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | cf095603-72b6-47f8-8ee1-09a42890f92a | Llama 3.1 Nemotron Ultra 253B v1 (Reasoning) | llama-3-1-nemotron-ultra-253b-v1-reasoning | 2025-04-07 | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | e1cfa926-9e2b-4a0d-8c31-48366a5041c5 | Llama Nemotron Super 49B v1.5 (Reasoning) | llama-nemotron-super-49b-v1-5-reasoning | 2025-07-25 | #76b900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | e2c0623e-c855-4a61-bb66-be1f1ed43234 | Nemotron 3.5 Super VL | nemotron-3-5-super-vl | 2026-10-15 | #76b900 | 13 |  |  | 27 | 21 | 26 | 20 | 22 | 27 |  | 0.15 | 0.5 | 0.04 |  |  |  |  |  | 575.4 | 0.87 |  |  |  |
+| LLM Leaderboard | e2c0623e-c855-4a61-bb66-be1f1ed43234 | Nemotron 3.5 Super VL | nemotron-3-5-super-vl | 2026-10-15 | #76b900 | 13 |  |  | 27 | 21 | 26 | 20 | 22 | 27 |  | 0.15 | 0.5 | 0.04 |  |  |  |  |  | 581.18 | 0.88 |  |  |  |
 | LLM Leaderboard | f1d52583-9d20-4099-99ac-b5df9430c3b6 | NVIDIA Nemotron Nano 9B V2 (Reasoning) | nvidia-nemotron-nano-9b-v2-reasoning | 2025-08-18 | #76b900 |  |  |  |  |  |  |  |  |  |  | 0.06 | 0.23 |  |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Image Arena | 3ab1625b-0838-4314-a684-3d34328dfe65 | Cosmos3-Super-Text2Image (agentic) | cosmos3-super-text2image-agentic |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 996 | 9 | -9/+9 |
-| Text-to-Image Arena | 498395f7-5cde-4443-9f05-1dfc164caa6f | Cosmos3-Super-Text2Image | cosmos3-super-text2image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 986 | 10 | -10/+10 |
-| Text-to-Image Arena | a972f679-3043-42fd-a8d2-a866b5acb516 | Cosmos3-Super-Text2Image-4Step | cosmos3-super-text2image-4step |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 971 | 10 | -10/+10 |
+| Text-to-Image Arena | 3ab1625b-0838-4314-a684-3d34328dfe65 | Cosmos3-Super-Text2Image (agentic) | cosmos3-super-text2image-agentic |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 997 | 9 | -9/+9 |
+| Text-to-Image Arena | 498395f7-5cde-4443-9f05-1dfc164caa6f | Cosmos3-Super-Text2Image | cosmos3-super-text2image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 986 | 9 | -9/+9 |
+| Text-to-Image Arena | a972f679-3043-42fd-a8d2-a866b5acb516 | Cosmos3-Super-Text2Image-4Step | cosmos3-super-text2image-4step |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 972 | 10 | -10/+10 |
 | Text-to-Speech Arena | 49198771-e5ea-4c4e-bad9-e57671a92291 | Magpie-Multilingual 357M (Feb 2026) | magpie-multilingual-357m-feb-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1061 | 11 | -11/+11 |
 
 ## OpenAI
@@ -1421,10 +1423,10 @@ Model count: 145
 | LLM Leaderboard | 16149b9c-a1e9-4669-a5cb-ff3c00d78f89 | gpt-oss-20b (Low) | gpt-oss-20b-low | 2025-08-05 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.07 | 0.3 | 0.07 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 16c5b637-8bce-4252-81f2-1b87a36a4e4c | o3 | o3 | 2025-04-16 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 19813eb2-460a-475c-af65-810bb8660fec | GPT-6 Luna (Xhigh) | gpt-6-luna-xhigh | 2026-09-22 | #1f1f1f | 21 |  |  | 31 | 38 | 29 | 27 | 26 | 34 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 102.55 | 0.16 |  |  |  |
-| LLM Leaderboard | 1bb40beb-8574-4b7a-94ed-501ebca201d2 | GPT-6.3 Astra (Max) | gpt-6-3-astra | 2026-12-11 | #1f1f1f | 61 |  |  | 63 | 65 | 60 | 58 | 65 | 65 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 6134.97 | 8.06 |  |  |  |
+| LLM Leaderboard | 1bb40beb-8574-4b7a-94ed-501ebca201d2 | GPT-6.3 Astra (Max) | gpt-6-3-astra | 2026-12-11 | #1f1f1f | 61 |  |  | 63 | 65 | 60 | 58 | 65 | 65 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 6440.87 | 8.71 |  |  |  |
 | LLM Leaderboard | 1f054429-397e-4fdb-9e71-67bc92c1735e | GPT-5.5 (Xhigh) | gpt-5-5 | 2026-04-23 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 1f541ef3-913f-4eb2-9d07-0e93c7a9a5e3 | GPT-6 Astra (Xhigh) | gpt-6-astra-xhigh | 2026-09-03 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 10 | 50 | 1 | 12.5 |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 259b56fc-e0f5-47e6-9021-6ee474af7520 | GPT-6.3 Astra (Xhigh) | gpt-6-3-astra-xhigh | 2026-12-11 | #1f1f1f | 59 |  |  | 62 | 64 | 59 |  | 62 | 63 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 2491.69 | 3.37 |  |  |  |
+| LLM Leaderboard | 259b56fc-e0f5-47e6-9021-6ee474af7520 | GPT-6.3 Astra (Xhigh) | gpt-6-3-astra-xhigh | 2026-12-11 | #1f1f1f | 59 |  |  | 62 | 64 | 59 |  | 62 | 63 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 2495.83 | 3.38 |  |  |  |
 | LLM Leaderboard | 26e0f83a-ca98-4f34-94ac-7c5e251ee410 | GPT-5.6 Terra (Medium) | gpt-5-6-terra-medium | 2026-07-09 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 12 | 0.2 | 2.5 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 27c326a6-ec9b-415f-a29e-b1f4927484dc | GPT-6.2 Sol (Xhigh) | gpt-6-2-sol-xhigh | 2026-11-17 | #1f1f1f | 52 |  |  | 56 | 58 | 54 | 52 | 55 | 58 |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  | 598.09 | 0.73 |  |  |  |
 | LLM Leaderboard | 29855680-7469-43eb-8b88-cd3fb1d99da3 | GPT-5 mini (High) | gpt-5-mini | 2025-08-07 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.25 | 2 | 0.025 |  |  |  |  |  |  |  |  |  |  |
@@ -1435,7 +1437,7 @@ Model count: 145
 | LLM Leaderboard | 392063ba-c3b5-47e8-ba67-a7b0b34f6824 | GPT-5.4 mini (Medium) | gpt-5-4-mini-medium | 2026-03-17 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.75 | 4.5 | 0.075 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 3b608b70-6434-4baa-99ad-45d499703c67 | GPT-4.1 | gpt-4-1 | 2025-04-14 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 8 | 0.5 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 3b84fee3-b70a-41bc-819e-5fbdef9a0042 | GPT-6.1 Sol (High) | gpt-6-1-sol-high | 2026-09-29 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 3fcc54ac-145a-4c15-8d8b-59728c07c526 | GPT-6.3 Astra (Persistent) | gpt-6-3-astra-persistent | 2026-12-11 | #1f1f1f |  |  |  | 63 | 66 | 61 |  |  | 65 |  | 8 | 40 | 0.4 | 10 |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 3fcc54ac-145a-4c15-8d8b-59728c07c526 | GPT-6.3 Astra (Persistent) | gpt-6-3-astra-persistent | 2026-12-11 | #1f1f1f | 61 |  |  | 63 | 66 | 61 |  | 63 | 65 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 20576.8 | 30.53 |  |  |  |
 | LLM Leaderboard | 426d24c8-49ae-482a-b4a8-20f1c53f21c1 | GPT-5.6 Luna (Max) | gpt-5-6-luna | 2026-07-09 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.2 | 0.02 | 0.25 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 4343afb1-c928-44c9-92e2-68fa1195b6f5 | GPT-4o mini Realtime (Dec '24) | gpt-4o-mini-realtime-dec-2024 | 2024-12-17 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 48e50f00-1fd1-4acc-b337-61078aa341e6 | GPT-5 (High) | gpt-5 | 2025-08-07 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |  |  |  |
@@ -1454,16 +1456,16 @@ Model count: 145
 | LLM Leaderboard | 5ce30d25-5353-45bb-bef9-6b87480ba3a2 | GPT-4.5 (Preview) | gpt-4-5 | 2025-02-27 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5d11e7a1-4f70-4e5a-9364-e193761d6757 | GPT-5 Codex (High) | gpt-5-codex | 2025-09-23 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5e965af0-ca5c-4f47-9ba9-06000508b84a | GPT-5 (Medium) | gpt-5-medium | 2025-08-07 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.25 | 10 | 0.13 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 63cb48ea-0b0c-4e07-8ded-6d28dec4fa28 | GPT-6 Luna (Non-reasoning) | gpt-6-luna-non-reasoning | 2026-09-22 | #1f1f1f | 9 |  |  | 19 | 17 | 17 | 16 | 16 | 20 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 91.58 | 0.16 |  |  |  |
+| LLM Leaderboard | 63cb48ea-0b0c-4e07-8ded-6d28dec4fa28 | GPT-6 Luna (Non-reasoning) | gpt-6-luna-non-reasoning | 2026-09-22 | #1f1f1f | 9 |  |  | 19 | 17 | 17 | 16 | 16 | 20 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 90.38 | 0.16 |  |  |  |
 | LLM Leaderboard | 6a7c0e25-1dcb-4b15-8495-a8536a9da051 | GPT-4 | gpt-4 | 2023-03-14 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6b79f899-e3c0-45f6-923c-243faccdb2fc | GPT-5.5 (Medium) | gpt-5-5-medium | 2026-04-23 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6dd8ba55-5680-44a9-b309-82928165d5f0 | GPT-5.2 (Non-reasoning) | gpt-5-2-non-reasoning | 2025-12-11 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 1.75 | 14 | 0.17 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6f174934-5b7d-4333-86cb-f5ebf4a862e3 | GPT-5.6 Sol (Medium) | gpt-5-6-sol-medium | 2026-07-09 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 | 6.25 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6f1a7562-6e96-46ac-af4f-6ba5a7a3da96 | GPT-5.5 (Non-reasoning) | gpt-5-5-non-reasoning | 2026-04-23 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 6fb13851-40ce-4bda-ad3f-6b38e0c5daa7 | GPT-6 Luna (Max) | gpt-6-luna | 2026-09-22 | #1f1f1f | 24 |  |  | 35 | 41 | 33 | 32 | 29 | 37 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 180.51 | 0.27 |  |  |  |
+| LLM Leaderboard | 6fb13851-40ce-4bda-ad3f-6b38e0c5daa7 | GPT-6 Luna (Max) | gpt-6-luna | 2026-09-22 | #1f1f1f | 24 |  |  | 35 | 41 | 33 | 32 | 29 | 37 |  | 0.1 | 0.5 | 0.01 | 0.13 |  |  |  |  | 182.58 | 0.27 |  |  |  |
 | LLM Leaderboard | 72c358fd-7d45-4d68-89aa-699743710924 | GPT-4.1 nano | gpt-4-1-nano | 2025-04-14 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.4 | 0.025 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 75c1b0b8-9db3-4c7e-95be-d74e59defee4 | GPT-6.2 Astra (Max) | gpt-6-2-astra | 2026-11-17 | #1f1f1f |  |  |  |  |  |  | 56 | 62 |  |  | 8 | 40 | 0.4 | 10 |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 76111b32-7646-4ecc-8b47-441b4cac4103 | GPT-6.3 Astra (High) | gpt-6-3-astra-high | 2026-12-11 | #1f1f1f | 58 |  |  | 61 | 63 | 58 |  | 61 | 61 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 1688.99 | 2.39 |  |  |  |
+| LLM Leaderboard | 76111b32-7646-4ecc-8b47-441b4cac4103 | GPT-6.3 Astra (High) | gpt-6-3-astra-high | 2026-12-11 | #1f1f1f | 58 |  |  | 61 | 63 | 58 |  | 61 | 61 |  | 8 | 40 | 0.4 | 10 |  |  |  |  | 1689.8 | 2.39 |  |  |  |
 | LLM Leaderboard | 76aa6af5-fdc6-4739-a300-983f14e74a67 | GPT-4 Turbo | gpt-4-turbo | 2023-11-06 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 10 | 30 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 780a4a85-17ff-4175-a8dd-ebca4823e61b | GPT-6 Sol (Medium) | gpt-6-sol-medium | 2026-09-22 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2 | 10 | 0.2 | 2.5 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 7c4d1e30-6ecb-46cf-880c-41446d7b51f1 | GPT-5.6 Sol (Non-reasoning) | gpt-5-6-sol-non-reasoning | 2026-07-09 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 | 6.25 |  |  |  |  |  |  |  |  |  |
@@ -1492,7 +1494,7 @@ Model count: 145
 | LLM Leaderboard | a89c4b28-2d8c-456e-88ea-255fb51fd2b6 | GPT-5.4 (Xhigh) | gpt-5-4 | 2026-03-05 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 2.5 | 15 | 0.25 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | aa55297e-8fbf-4372-b4ab-9b068dc6396c | GPT-5.6 Luna (High) | gpt-5-6-luna-high | 2026-07-09 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.2 | 0.02 | 0.25 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ae447455-940d-4d30-9139-a664fa896eaf | GPT-5.4 mini (Non-reasoning) | gpt-5-4-mini-non-reasoning | 2026-03-17 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.75 | 4.5 | 0.075 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | b0c462cf-f2d0-4126-9434-28db9502219f | GPT-6.1 Terra (Max) | gpt-6-1-terra | 2026-10-26 | #1f1f1f | 47 |  |  | 52 | 50 | 48 | 45 | 49 | 51 |  | 1 | 5 | 0.05 | 1.25 |  |  |  |  | 932.54 | 1.08 |  |  |  |
+| LLM Leaderboard | b0c462cf-f2d0-4126-9434-28db9502219f | GPT-6.1 Terra (Max) | gpt-6-1-terra | 2026-10-26 | #1f1f1f | 47 |  |  | 52 | 50 | 48 | 45 | 50 | 51 |  | 1 | 5 | 0.05 | 1.25 |  |  |  |  | 930.06 | 1.08 |  |  |  |
 | LLM Leaderboard | b13c1257-d746-4027-8fc8-4892dc14701c | GPT-5.5 (High) | gpt-5-5-high | 2026-04-23 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b25ac058-1e33-4c31-bbc9-a20c3ad0717a | GPT-6.1 Sol (Max) | gpt-6-1-sol | 2026-09-29 | #1f1f1f |  |  |  |  |  |  |  | 54 |  |  | 2 | 10 | 0.1 | 2.5 |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b4784397-aa28-411b-b011-9c4331bfa9c8 | GPT-4o (ChatGPT) | gpt-4o-chatgpt | 2025-02-15 | #1f1f1f |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1539,10 +1541,10 @@ Model count: 145
 | LLM Leaderboard | fd4454ff-e703-46c0-a7f5-fa69af09486d | GPT-5.1 Codex mini (High) | gpt-5-1-codex-mini | 2025-11-13 | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.25 | 2 | 0.025 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fe959a7a-944c-4ba8-8e41-349712599b39 | GPT-6.2 Astra (High) | gpt-6-2-astra-high | 2026-11-17 | #1f1f1f |  |  |  |  |  |  | 54 | 58 |  |  | 8 | 40 | 0.4 | 10 |  |  |  |  |  |  |  |  |  |
 | Text-to-Image Arena | a126a6fd-2f15-4da2-8b9a-700b2973a4e3 | GPT Image 2.6 Sunburst (max) | gpt-image-2-6-sunburst |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1265 | 13 | -13/+13 |
-| Text-to-Image Arena | ac1b5565-d063-480e-a593-ce244705cd43 | GPT Image 2.6 Flare (max) | gpt-image-2-6-flare |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1228 | 11 | -11/+11 |
-| Text-to-Image Arena | 98833f93-0f33-4205-b83a-c4d42a25da4f | GPT Image 2.5 Sunburst (max) | gpt-image-2-5-sunburst |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1227 | 10 | -10/+10 |
+| Text-to-Image Arena | ac1b5565-d063-480e-a593-ce244705cd43 | GPT Image 2.6 Flare (max) | gpt-image-2-6-flare |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1229 | 11 | -11/+11 |
+| Text-to-Image Arena | 98833f93-0f33-4205-b83a-c4d42a25da4f | GPT Image 2.5 Sunburst (max) | gpt-image-2-5-sunburst |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1229 | 10 | -10/+10 |
 | Text-to-Image Arena | ac3abe51-14ca-4c04-b215-01a85f3a36ac | GPT Image 2.5 Flare (max) | gpt-image-2-5-flare |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1214 | 10 | -10/+10 |
-| Text-to-Image Arena | 9570e1d0-a390-48c1-a270-1317570fe3d5 | GPT Image 2 (high) | gpt-image-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1199 | 11 | -11/+11 |
+| Text-to-Image Arena | 9570e1d0-a390-48c1-a270-1317570fe3d5 | GPT Image 2 (high) | gpt-image-2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1200 | 11 | -11/+11 |
 | Image Editing Arena | a126a6fd-2f15-4da2-8b9a-700b2973a4e3 | GPT Image 2.6 Sunburst (max) | gpt-image-2-6-sunburst |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1213 | 12 | -12/+12 |
 | Image Editing Arena | ac1b5565-d063-480e-a593-ce244705cd43 | GPT Image 2.6 Flare (max) | gpt-image-2-6-flare |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1207 | 12 | -12/+12 |
 | Image Editing Arena | 98833f93-0f33-4205-b83a-c4d42a25da4f | GPT Image 2.5 Sunburst (max) | gpt-image-2-5-sunburst |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1207 | 10 | -10/+10 |
@@ -1630,10 +1632,10 @@ Model count: 9
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Image Arena | fe1a6e08-b922-4996-b029-4601b8248806 | P-Image-Ideogram (Very High) | p-image-ideogram-very-high | 993 | 13 | -13/+13 |
+| Text-to-Image Arena | fe1a6e08-b922-4996-b029-4601b8248806 | P-Image-Ideogram (Very High) | p-image-ideogram-very-high | 994 | 13 | -13/+13 |
 | Text-to-Image Arena | 9a73193a-8830-4fa8-98f4-0230cd749914 | P-Image-Ideogram (High) | p-image-ideogram-high | 993 | 12 | -12/+12 |
-| Text-to-Image Arena | d74e176c-b2ca-4132-b641-fc4932c2314d | P-Image-Ideogram (Medium) | p-image-ideogram-medium | 975 | 12 | -12/+12 |
-| Text-to-Image Arena | d5a99ffc-7fb6-48c3-8543-75c4c07706f0 | P-Image-Ideogram (Low) | p-image-ideogram-low | 962 | 12 | -12/+12 |
+| Text-to-Image Arena | d74e176c-b2ca-4132-b641-fc4932c2314d | P-Image-Ideogram (Medium) | p-image-ideogram-medium | 976 | 12 | -12/+12 |
+| Text-to-Image Arena | d5a99ffc-7fb6-48c3-8543-75c4c07706f0 | P-Image-Ideogram (Low) | p-image-ideogram-low | 963 | 12 | -12/+12 |
 | Text-to-Image Arena | e2fa2f78-4a0c-4e2f-b3cf-53d213a18872 | P-Image-Ideogram (Very Low) | p-image-ideogram-very-low | 913 | 13 | -13/+13 |
 | Image Editing Arena | 9284721d-5dc9-4eec-ab5a-235aa6fdcc9f | P-Image-Edit | pruna_p-image-edit | 980 | 12 | -12/+12 |
 | Text-to-Video Arena | b473ac8b-88db-480f-b12e-2a67f37ee216 | P-Video-2-Pro | p-video-2-pro | 1104 | 13 | -13/+13 |
@@ -1775,7 +1777,7 @@ Model count: 2
 
 | endpoint | id | name | slug | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- |
-| Text-to-Speech Arena | 7cb7b052-fd60-41ca-b718-b298f4ebf5a0 | Lightning V3.1 Pro (Oct 2026) | lightning-v3-1-pro-oct-2026 | 1282 | 13 | -13/+13 |
+| Text-to-Speech Arena | ea2dcac4-5e02-470c-a0ab-04253f86746b | Lightning V3.1 Pro (Oct 2026) | lightning-v3-1-pro-oct-2026 | 1299 | 16 | -16/+16 |
 | Text-to-Speech Arena | ed574df4-d4f7-4c60-b19a-f1b80828aa98 | Lightning v3.1 | lightning-v3-1 | 1034 | 11 | -11/+11 |
 
 ## Snowflake
@@ -1802,18 +1804,18 @@ Model count: 38
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LLM Leaderboard | 04787c2b-0751-4269-8029-075b727d7aed | Grok 4.20 0309 (Reasoning) | grok-4-20-0309 | 2026-03-10 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 2 | 6 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 0b7efa66-2115-49e0-a1b7-a2ba225fe9f6 | Grok Build 0.1 0616 | grok-build-0-1-06-16 | 2026-06-16 | #736cd3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 208c16f0-8c5b-4524-ac8a-ac74c02e80a9 | Grok 4.7 (Low) | grok-4-7-low | 2026-09-21 | #736cd3 | 28 |  |  | 45 | 48 | 46 | 42 | 34 | 44 |  | 2 | 6 | 0.5 |  |  |  |  |  | 2685.82 | 4.28 |  |  |  |
+| LLM Leaderboard | 208c16f0-8c5b-4524-ac8a-ac74c02e80a9 | Grok 4.7 (Low) | grok-4-7-low | 2026-09-21 | #736cd3 | 28 |  |  | 45 | 48 | 46 | 42 | 34 | 44 |  | 2 | 6 | 0.5 |  |  |  |  |  | 2755.42 | 4.38 |  |  |  |
 | LLM Leaderboard | 23149f9b-c904-43e2-9ec4-afa2bf843941 | Grok 4.1 Fast (Reasoning) | grok-4-1-fast-reasoning | 2025-11-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 2443ac9e-a3db-423d-accb-8963f6fb0a53 | Grok 3 | grok-3 | 2025-02-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 3 | 15 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 26614164-6840-4e17-a65a-2deb2fe7e87b | Grok 4.6 (Medium) | grok-4-6-medium | 2026-08-12 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 2 | 6 | 0.5 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 272f5f03-aea9-4675-a244-2b753b618cdf | Grok 4.7 (High) | grok-4-7-high | 2026-09-21 | #736cd3 | 33 |  |  | 51 | 55 | 49 | 46 | 39 | 49 |  | 2 | 6 | 0.5 |  |  |  |  |  | 7253.3 | 11.31 |  |  |  |
+| LLM Leaderboard | 272f5f03-aea9-4675-a244-2b753b618cdf | Grok 4.7 (High) | grok-4-7-high | 2026-09-21 | #736cd3 | 34 |  |  | 51 | 55 | 49 | 46 | 39 | 49 |  | 2 | 6 | 0.5 |  |  |  |  |  | 8240.25 | 13.13 |  |  |  |
 | LLM Leaderboard | 291a510a-dcc0-40df-8a80-b3aa31900a6c | Grok 2 (Dec '24) | grok-2-1212 | 2024-12-12 | #736cd3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 2dbb6dc7-8c40-4b6d-af9c-cf805f83b79a | Grok 4 Fast (Non-reasoning) | grok-4-fast | 2025-09-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 0.2 | 0.5 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 49fd01f9-887d-4479-b8ce-771a81ecef4e | Grok 4.1 Fast (Non-reasoning) | grok-4-1-fast | 2025-11-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 4c111fbc-d13a-42b4-858c-1dc17fe3c1d1 | Grok-1 | grok-1 | 2024-03-17 | #736cd3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 523125f4-a1da-4990-9abd-dd08a069100e | Grok 4.20 0309 (Non-reasoning) | grok-4-20-0309-non-reasoning | 2026-03-10 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 2 | 6 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 573bbd93-114c-4b71-9ede-a73a7d4bdf84 | Grok 4 Fast (Reasoning) | grok-4-fast-reasoning | 2025-09-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 0.2 | 0.5 |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 59627802-1546-422c-9a65-65b61c022d36 | Grok 4.7 (Xhigh) | grok-4-7 | 2026-09-21 | #736cd3 | 34 |  |  | 53 | 58 | 50 | 46 | 39 | 49 |  | 2 | 6 | 0.5 |  |  |  |  |  | 9627.85 | 14.89 |  |  |  |
+| LLM Leaderboard | 59627802-1546-422c-9a65-65b61c022d36 | Grok 4.7 (Xhigh) | grok-4-7 | 2026-09-21 | #736cd3 | 34 |  |  | 53 | 58 | 50 | 46 | 39 | 49 |  | 2 | 6 | 0.5 |  |  |  |  |  | 10271.7 | 16.07 |  |  |  |
 | LLM Leaderboard | 5e8b0d98-a3b4-42b5-93d8-ecb748788754 | Grok 4.3 (Medium) | grok-4-3-medium | 2026-04-30 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 1.25 | 2.5 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5ea94a4a-55ac-4ea1-8898-2b3971e94af6 | Grok 4 | grok-4 | 2025-07-10 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 3 | 15 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 64312f37-3701-4243-a4c9-7c07a58cd6b9 | Grok 4.20 0309 v2 (Non-reasoning) | grok-4-20-non-reasoning | 2026-04-07 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 1.25 | 2.5 | 0.2 |  |  |  |  |  |  |  |  |  |  |
@@ -1829,8 +1831,8 @@ Model count: 38
 | LLM Leaderboard | ec3b22e6-48ac-416a-b4ae-55565a4f3046 | Grok 3 Reasoning Beta | grok-3-reasoning | 2025-02-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | fe2c2289-d261-4433-8681-46448372c1f6 | Grok 4.3 (Low) | grok-4-3-low | 2026-04-30 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 1.25 | 2.5 | 0.2 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ff9bc5e5-a02f-4270-983e-4b3f834f3363 | Grok 3 mini Reasoning (High) | grok-3-mini-reasoning | 2025-02-19 | #736cd3 |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
-| Text-to-Image Arena | 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1165 | 11 | -11/+11 |
-| Text-to-Image Arena | bcc5b88d-1bb0-45e6-9940-2f8b99567b40 | grok-imagine-image | grok-imagine-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1022 | 10 | -10/+10 |
+| Text-to-Image Arena | 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1166 | 11 | -11/+11 |
+| Text-to-Image Arena | bcc5b88d-1bb0-45e6-9940-2f8b99567b40 | grok-imagine-image | grok-imagine-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1023 | 10 | -10/+10 |
 | Image Editing Arena | 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1117 | 11 | -11/+11 |
 | Image Editing Arena | bcc5b88d-1bb0-45e6-9940-2f8b99567b40 | grok-imagine-image | grok-imagine-image |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1073 | 11 | -11/+11 |
 | Text-to-Speech Arena | 549cd293-e561-4bf3-8e9a-440b61afe4bf | SpaceXAI TTS | xai-text-to-speech |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1166 | 11 | -11/+11 |
@@ -1856,7 +1858,7 @@ Model count: 10
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LLM Leaderboard | 094ea3e3-ce41-419e-8bd1-723389663158 | Step 5 Preview | step-5-preview | 2026-09-18 | #00F5E7 |  |  |  |  |  |  |  |  |  |  | 1 | 2.7 | 0.1 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 17822bbd-acfc-4d8f-8a6a-2fdd8296c259 | Step 5 | step-5 | 2026-11-30 | #00F5E7 | 36 |  |  | 52 | 53 | 48 | 45 | 43 | 50 |  | 1 | 2.7 | 0.1 |  |  |  |  |  | 1237.81 | 1.93 |  |  |  |
+| LLM Leaderboard | 17822bbd-acfc-4d8f-8a6a-2fdd8296c259 | Step 5 | step-5 | 2026-11-30 | #00F5E7 | 37 |  |  | 52 | 53 | 48 | 45 | 43 | 50 |  | 1 | 2.7 | 0.1 |  |  |  |  |  | 1223.6 | 1.9 |  |  |  |
 | LLM Leaderboard | 1aa3694e-b656-4dbe-8f84-0c65d8897abb | Step 3.5 Flash 2603 | step-3-5-flash | 2026-04-02 | #00F5E7 |  |  |  |  |  |  |  |  |  |  | 0.1 | 0.3 | 0.02 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 6c7b322e-2f35-48ff-9171-fb621a726fc0 | Step 3.7 Flash | step-3-7-flash | 2026-05-29 | #00F5E7 |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.15 | 0.04 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | acad0665-9457-4531-abd5-b59efd7a89ea | Step3 VL 10B | step-3-vl-10b | 2026-01-20 | #00F5E7 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1880,7 +1882,7 @@ Model count: 1
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LLM Leaderboard | 73d020ae-d00f-4285-b185-d163d464b33c | SubQ Savant 1.5 | subq-savant-1-5 | 2026-12-21 | #000000 | 37 |  |  | 46 | 55 | 41 | 41 | 40 | 44 | 538.95 | 0.89 | 0.1 | 0.5 | 0.01 |  |  |  |  |  |
+| LLM Leaderboard | 73d020ae-d00f-4285-b185-d163d464b33c | SubQ Savant 1.5 | subq-savant-1-5 | 2026-12-21 | #000000 | 38 |  |  | 46 | 55 | 41 | 41 | 40 | 44 | 552.16 | 0.92 | 0.1 | 0.5 | 0.01 |  |  |  |  |  |
 
 ## Swiss AI Initiative
 
@@ -1915,8 +1917,8 @@ Model count: 7
 | LLM Leaderboard | 7261504e-503c-4a66-a9d3-a3272cdf9ad6 | Inkling Small | inkling-small | 2026-07-30 | #676767 |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.06 |  |  |  |  |  |  |  |
 | LLM Leaderboard | 86143cec-92ed-42dc-98ab-222062133229 | Inkling Interaction | inkling-interaction | 2026-12-17 | #676767 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | ba83cb41-370c-4331-9e7e-3074d6cc66c4 | Inkling (High) | inkling-high | 2026-07-15 | #676767 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402 | Inkling 2 Mini | inkling-2-mini | 2026-11-20 | #676767 | 19 |  |  | 35 | 35 | 32 |  | 26 | 35 |  | 0.15 | 0.5 | 0.015 |  |  |  |  |  | 454.34 | 0.71 |
-| LLM Leaderboard | e2ed7885-d46b-4da7-a873-f12f88af0081 | Inkling 2 Small | inkling-2-small | 2026-11-05 | #676767 | 28 |  |  | 45 | 42 | 42 | 38 | 36 | 45 |  | 0.3 | 1 | 0.03 |  |  |  |  |  | 871.36 | 1.37 |
+| LLM Leaderboard | da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402 | Inkling 2 Mini | inkling-2-mini | 2026-11-20 | #676767 | 19 |  |  | 35 | 35 | 32 |  | 26 | 35 |  | 0.15 | 0.5 | 0.015 |  |  |  |  |  | 459.66 | 0.72 |
+| LLM Leaderboard | e2ed7885-d46b-4da7-a873-f12f88af0081 | Inkling 2 Small | inkling-2-small | 2026-11-05 | #676767 | 28 |  |  | 45 | 42 | 42 | 38 | 36 | 45 |  | 0.3 | 1 | 0.03 |  |  |  |  |  | 878.29 | 1.39 |
 | LLM Leaderboard | f586801a-2cff-4e77-8322-577cd57bbdd1 | Inkling Small (High) | inkling-small-high | 2026-07-30 | #676767 |  |  |  |  |  |  |  |  |  |  | 0.3 | 1.2 | 0.06 |  |  |  |  |  |  |  |
 
 ## TII UAE
@@ -1950,7 +1952,7 @@ Model count: 11
 | LLM Leaderboard | 7eabd8ca-bf43-4d56-b3df-efd1c4eebfb0 | Solar Open2 250B | solar-open2-250b | 2026-08-12 | #7c59f5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 8e78cf7a-5b76-4beb-beba-b99c6233b208 | Solar Pro 2 (Preview) (Reasoning) | solar-pro-2-preview-reasoning | 2025-05-20 | #7c59f5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | b89c4faf-219e-4171-a1aa-e3bd2fd0a924 | Solar Pro 3 | solar-pro-3 | 2026-04-06 | #7c59f5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | c59f8f9b-343a-4baf-9ac9-1845f16232b7 | Solar Mini 4.5 | solar-mini-4-5 | 2026-12-08 | #7c59f5 | 23 |  |  | 41 | 45 | 34 | 35 | 29 | 36 |  | 0.1 | 0.4 | 0.01 |  |  |  |  |  | 723.14 | 1.16 |
+| LLM Leaderboard | c59f8f9b-343a-4baf-9ac9-1845f16232b7 | Solar Mini 4.5 | solar-mini-4-5 | 2026-12-08 | #7c59f5 | 23 |  |  | 41 | 45 | 34 | 35 | 29 | 36 |  | 0.1 | 0.4 | 0.01 |  |  |  |  |  | 691.41 | 1.09 |
 | LLM Leaderboard | d97713f2-afa6-4f8d-b2f3-ac89a24c4d6c | Solar Mini | solar-mini | 2024-01-25 | #7c59f5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | eb689f7a-f210-4a87-b407-f249897f2764 | Solar Pro 2 (Reasoning) | solar-pro-2-reasoning | 2025-07-09 | #7c59f5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -2003,7 +2005,7 @@ Model count: 12
 | LLM Leaderboard | 127de816-57d3-4037-8484-480a613cd413 | MiMo-V2.6-Flash | mimo-v2-6-flash | 2026-09-21 | #ff6900 |  |  |  |  |  |  | 32 |  |  |  | 0.14 | 0.28 | 0.0028 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 1479f50b-d37f-4b55-bb8b-4212a15042eb | MiMo-V2-Flash (Feb 2026) | mimo-v2-0206 | 2025-12-16 | #ff6900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 22d09131-343b-4adf-8760-533e20a2155f | MiMo-V2.5 | mimo-v2-5-0424 | 2026-04-22 | #ff6900 |  |  |  |  |  |  |  |  |  |  | 0.11 | 0.22 | 0.002 |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 24d8fdfe-6241-424e-b7b7-1b6efb06e4fb | MiMo-V2.6-Pro | mimo-v2-6-pro | 2026-09-21 | #ff6900 | 27 |  |  | 40 | 46 | 36 | 34 | 31 | 39 |  | 0.43 | 0.87 | 0.0036 |  |  |  |  |  | 239.78 | 0.32 |  |  |  |
+| LLM Leaderboard | 24d8fdfe-6241-424e-b7b7-1b6efb06e4fb | MiMo-V2.6-Pro | mimo-v2-6-pro | 2026-09-21 | #ff6900 | 27 |  |  | 40 | 46 | 36 | 34 | 31 | 39 |  | 0.43 | 0.87 | 0.0036 |  |  |  |  |  | 239.6 | 0.32 |  |  |  |
 | LLM Leaderboard | 296ace9b-0815-43b2-bafa-fd6cec5cce36 | MiMo-V2-Omni-0327 | mimo-v2-omni-0327 | 2026-03-27 | #ff6900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 4764d31d-f4af-4297-8bd1-e993f26bcb64 | MiMo-V2.5-Pro (Non-reasoning) | mimo-v2-5-pro-non-reasoning | 2026-04-22 | #ff6900 |  |  |  |  |  |  |  |  |  |  | 0.35 | 0.7 | 0.002 |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 5d8183dc-24f4-46c5-a1d0-d937de149364 | MiMo-V2-Pro | mimo-v2-pro | 2026-03-18 | #ff6900 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2023,7 +2025,7 @@ Model count: 26
 | LLM Leaderboard | 19496b81-9f41-4214-a77a-1df803b3c5ae | GLM-5.3-Flash (Max) | glm-5-3-flash | 2026-08-26 | #1c7ff8 | 26 |  |  | 39 | 42 | 35 | 34 | 32 | 38 |  | 0.15 | 0.5 | 0.03 |  |  |  |  |  | 489.83 | 0.81 |
 | LLM Leaderboard | 1cf439b8-0cfd-47b2-9de2-9a2157e6762b | GLM-4.5 (Reasoning) | glm-4.5 | 2025-07-28 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 248deb0d-426c-4fa9-86fa-bc60aa9c3719 | GLM 5V Turbo (Reasoning) | glm-5v-turbo | 2026-04-01 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| LLM Leaderboard | 2a3c5c25-033f-441e-aa6b-6c0b6154b3f7 | GLM-5.4 (Low) | glm-5-4-low | 2026-12-02 | #1c7ff8 | 27 |  |  | 38 | 43 | 34 |  | 30 | 37 |  | 1.4 | 4.4 | 0.26 |  |  |  |  |  | 1983.54 | 3.47 |
+| LLM Leaderboard | 2a3c5c25-033f-441e-aa6b-6c0b6154b3f7 | GLM-5.4 (Low) | glm-5-4-low | 2026-12-02 | #1c7ff8 | 27 |  |  | 38 | 43 | 34 |  | 30 | 37 |  | 1.4 | 4.4 | 0.26 |  |  |  |  |  | 1966.18 | 3.43 |
 | LLM Leaderboard | 2c4394a2-b443-470a-908e-5c4a271b780c | GLM-4.7-Flash (Reasoning) | glm-4-7-flash | 2026-01-19 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  | 0.07 | 0.4 |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 3068def4-7270-4c06-a320-6f6a5623d564 | GLM-4.5V (Reasoning) | glm-4-5v-reasoning | 2025-08-11 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 40663ad2-b218-471e-bdd4-a1e0c2360e2b | GLM-5 (Reasoning) | glm-5 | 2026-02-11 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  | 1 | 3.2 | 0.2 |  |  |  |  |  |  |  |
@@ -2043,7 +2045,7 @@ Model count: 26
 | LLM Leaderboard | f164b41f-44c5-4675-bca3-fea1db4bd9ae | GLM-5 (Non-reasoning) | glm-5-non-reasoning | 2026-02-11 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  | 1 | 3.2 | 0.2 |  |  |  |  |  |  |  |
 | LLM Leaderboard | f2d8aa5d-0fc3-4596-815b-ee51d22b633b | GLM-5.4 (High) | glm-5-4-high | 2026-12-02 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  | 1.4 | 4.4 | 0.26 |  |  |  |  |  |  |  |
 | LLM Leaderboard | f7a4ea75-e548-4069-80d4-9be8bc7c009b | GLM-5.2 (Max) | glm-5-2 | 2026-06-16 | #1c7ff8 |  |  |  |  |  |  |  |  |  |  | 1.4 | 4.4 | 0.26 |  |  |  |  |  |  |  |
-| LLM Leaderboard | fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5 | GLM-5.4 (Max) | glm-5-4 | 2026-12-02 | #1c7ff8 | 37 |  |  | 50 | 50 | 45 | 42 | 43 | 50 |  | 1.4 | 4.4 | 0.26 |  |  |  |  |  | 4051.54 | 6.62 |
+| LLM Leaderboard | fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5 | GLM-5.4 (Max) | glm-5-4 | 2026-12-02 | #1c7ff8 | 37 |  |  | 50 | 50 | 45 | 42 | 43 | 50 |  | 1.4 | 4.4 | 0.26 |  |  |  |  |  | 4027.76 | 6.57 |
 
 ## Zyphra
 

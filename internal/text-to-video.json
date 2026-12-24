@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/media/text-to-video/models/free",
     "source_description": "Text-to-video arena Elo rankings (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 47,
-    "fetched_at": "2026-12-23T12:17:37.934377+00:00"
+    "model_count": 48,
+    "fetched_at": "2026-12-24T12:26:13.369459+00:00"
   },
   "models": [
     {
@@ -30,6 +30,18 @@
         "name": "KlingAI"
       },
       "elo": 1239,
+      "ci_95": 15,
+      "ci95_range": "-15/+15"
+    },
+    {
+      "id": "5cf4f073-39e5-48a7-9661-7ed4eacc51c6",
+      "name": "Dreamina Seedance 2.6",
+      "slug": "seedance-2-6-1080p",
+      "creator": {
+        "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
+        "name": "ByteDance Seed"
+      },
+      "elo": 1200,
       "ci_95": 15,
       "ci95_range": "-15/+15"
     },

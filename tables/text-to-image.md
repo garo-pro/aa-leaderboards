@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-image/models/free](https://artificialanalysis.ai/api/v2/media/text-to-image/models/free)
-- Fetched at: 2026-12-23T12:17:37.934377+00:00
+- Fetched at: 2026-12-24T12:26:13.369459+00:00
 - Model count: 87
 
 > Generated from `internal/text-to-image.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -11,91 +11,91 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | id | name | slug | creator.id | creator.name | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a126a6fd-2f15-4da2-8b9a-700b2973a4e3 | GPT Image 2.6 Sunburst (max) | gpt-image-2-6-sunburst | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1265 | 13 | -13/+13 |
-| ac1b5565-d063-480e-a593-ce244705cd43 | GPT Image 2.6 Flare (max) | gpt-image-2-6-flare | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1228 | 11 | -11/+11 |
-| 98833f93-0f33-4205-b83a-c4d42a25da4f | GPT Image 2.5 Sunburst (max) | gpt-image-2-5-sunburst | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1227 | 10 | -10/+10 |
+| ac1b5565-d063-480e-a593-ce244705cd43 | GPT Image 2.6 Flare (max) | gpt-image-2-6-flare | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1229 | 11 | -11/+11 |
+| 98833f93-0f33-4205-b83a-c4d42a25da4f | GPT Image 2.5 Sunburst (max) | gpt-image-2-5-sunburst | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1229 | 10 | -10/+10 |
 | ac3abe51-14ca-4c04-b215-01a85f3a36ac | GPT Image 2.5 Flare (max) | gpt-image-2-5-flare | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1214 | 10 | -10/+10 |
-| 6c67c1ee-4f87-402f-b612-151864736d31 | Nano Banana 3 | nano-banana-3 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1213 | 13 | -13/+13 |
+| 6c67c1ee-4f87-402f-b612-151864736d31 | Nano Banana 3 | nano-banana-3 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1214 | 13 | -13/+13 |
 | 19495b13-2819-4280-a705-97b7700687d5 | MAI-Image-2.7 | mai-image-2-7 | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1206 | 12 | -12/+12 |
-| 9570e1d0-a390-48c1-a270-1317570fe3d5 | GPT Image 2 (high) | gpt-image-2 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1199 | 11 | -11/+11 |
+| 9570e1d0-a390-48c1-a270-1317570fe3d5 | GPT Image 2 (high) | gpt-image-2 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | 1200 | 11 | -11/+11 |
+| b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | 1186 | 15 | -15/+15 |
 | 9d1bf57a-e701-4583-963a-81d0146e0a99 | FLUX 3.1 Image (Fast) | flux-3-1-image-fast | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1185 | 12 | -12/+12 |
-| b1eb02af-fec7-482b-b73c-bd17387b5a0f | Muse Image 2 | muse-image-2.0 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | 1185 | 15 | -15/+15 |
-| b0751958-4d0b-4fda-a056-efeb47fa076d | FLUX 3.1 Image (Quality) | flux-3-1-image-quality | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1182 | 12 | -12/+12 |
-| c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 62cc833b-f55a-4489-bcae-54806d4b04ff | KlingAI | 1177 | 12 | -12/+12 |
-| b6f834da-1ca2-4f4c-a215-158970a058fa | Nano Banana 2.1 | nano-banana-2-1 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1170 | 11 | -11/+11 |
-| 5d931c2e-797e-406e-8eb9-83ce18b5710c | MAI-Image-2.6 | mai-image-2-6 | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1168 | 11 | -11/+11 |
-| 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1165 | 11 | -11/+11 |
-| 03e11c81-0db5-4eb2-934e-0a91d6138276 | MAI-Image-2.7-Flash | mai-image-2-7-flash | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1161 | 11 | -11/+11 |
-| 5724146e-3b38-4387-9814-6c45a22aff75 | Canva Craft | canva-craft | 3c6251ab-f0f9-426a-af83-64cf0e15fa7d | Canva | 1156 | 12 | -12/+12 |
+| b0751958-4d0b-4fda-a056-efeb47fa076d | FLUX 3.1 Image (Quality) | flux-3-1-image-quality | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1183 | 12 | -12/+12 |
+| c1c59bcb-5836-4bd0-aac8-09fdee960eec | Kling Image 4.0 | kling-image-4-0 | 62cc833b-f55a-4489-bcae-54806d4b04ff | KlingAI | 1178 | 11 | -11/+11 |
+| b6f834da-1ca2-4f4c-a215-158970a058fa | Nano Banana 2.1 | nano-banana-2-1 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1169 | 11 | -11/+11 |
+| 5d931c2e-797e-406e-8eb9-83ce18b5710c | MAI-Image-2.6 | mai-image-2-6 | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1169 | 11 | -11/+11 |
+| 748fadd1-ecd9-41d0-9b43-f5fccd4fb843 | Grok Imagine Image 2.0 | grok-imagine-image-2-0 | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1166 | 11 | -11/+11 |
+| 03e11c81-0db5-4eb2-934e-0a91d6138276 | MAI-Image-2.7-Flash | mai-image-2-7-flash | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1163 | 11 | -11/+11 |
+| 5724146e-3b38-4387-9814-6c45a22aff75 | Canva Craft | canva-craft | 3c6251ab-f0f9-426a-af83-64cf0e15fa7d | Canva | 1157 | 11 | -11/+11 |
 | 3180162e-693d-487d-adbb-721f859f768d | Nano Banana 2 (Gemini 3.1 Flash Image) | nano-banana-2 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1146 | 10 | -10/+10 |
 | b8852bf6-1e75-4209-ac4d-a135170dc1f3 | Seedream 5.5 | seedream-5-5 | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1134 | 11 | -11/+11 |
-| 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | 1127 | 11 | -11/+11 |
+| 0a7b7bb4-caa5-4334-aff3-57ad2bdead0d | Muse Image | muse-image-1.0 | e1694725-0192-4e54-b1b8-c97e816c6cbe | Meta | 1127 | 10 | -10/+10 |
 | daa01918-0450-4825-992a-eade1f981683 | MAI-Image-2.6-Flash | mai-image-2-6-flash | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1124 | 11 | -11/+11 |
-| 3f8a2d6b-9c4e-4f1a-b7d2-8e5a0c3d71f9 | MAI-Image-2.5 | mai-image-2-5 | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1118 | 10 | -10/+10 |
-| 6a5056eb-6854-43c4-bf18-01d185ce9e2f | Nano Banana Pro (Gemini 3 Pro Image) | gemini_nano-banana-pro | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1117 | 10 | -10/+10 |
-| 503fdcd1-5895-4145-8484-1ab301320f6d | MAI-Image-2.5-Pro | mai-image-2-5-pro | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1115 | 9 | -9/+9 |
-| 952cb4e8-6155-45f4-a653-f426669cf80a | FLUX 3 Image | flux-3-image | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1114 | 11 | -11/+11 |
+| 3f8a2d6b-9c4e-4f1a-b7d2-8e5a0c3d71f9 | MAI-Image-2.5 | mai-image-2-5 | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1119 | 10 | -10/+10 |
+| 6a5056eb-6854-43c4-bf18-01d185ce9e2f | Nano Banana Pro (Gemini 3 Pro Image) | gemini_nano-banana-pro | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1118 | 10 | -10/+10 |
+| 503fdcd1-5895-4145-8484-1ab301320f6d | MAI-Image-2.5-Pro | mai-image-2-5-pro | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1116 | 9 | -9/+9 |
+| 952cb4e8-6155-45f4-a653-f426669cf80a | FLUX 3 Image | flux-3-image | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1115 | 11 | -11/+11 |
 | 7f1079f3-b886-4ac1-bd3e-7059da87ff28 | Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) | nano-banana-2-lite | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1108 | 10 | -10/+10 |
-| c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3 | Seedream 5.0 Pro | seedream-5-0-pro | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1104 | 10 | -10/+10 |
+| c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3 | Seedream 5.0 Pro | seedream-5-0-pro | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1105 | 10 | -10/+10 |
 | 735df01c-b832-43c4-a267-5633dc2d7f91 | Ming-Image-0.2-Design | ming-image-0-2-design | 4df238a9-d4fd-4cf2-ab1e-d12956c41f9b | InclusionAI | 1094 | 12 | -12/+12 |
 | 5538a039-fb86-4cd7-a207-4d692f358032 | Qwen-Image-3.0-Pro | qwen-image-3-0-pro | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1093 | 11 | -11/+11 |
 | 2253749f-b609-4016-b639-0ce39a42375a | Qwen-Image-3.0 | qwen-image-3-0 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1078 | 11 | -11/+11 |
-| 5c408cba-eb9a-4806-a44c-1d77030e9990 | H3-Image Highspeed | minimax-h3-image-highspeed | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1067 | 13 | -13/+13 |
-| 9b61629e-500e-452f-bfaa-5e3cd11f545d | H3-Image | minimax-h3-image | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1063 | 13 | -13/+13 |
-| 74eeddb9-9c0b-4dbc-b188-27f91a811bd3 | Qwen-Image-2.1-Pro | qwen-image-2-1-pro | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1058 | 11 | -11/+11 |
+| 5c408cba-eb9a-4806-a44c-1d77030e9990 | H3-Image Highspeed | minimax-h3-image-highspeed | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1068 | 13 | -13/+13 |
+| 9b61629e-500e-452f-bfaa-5e3cd11f545d | H3-Image | minimax-h3-image | a31a9071-6144-4dbb-92dc-2e02d653ecea | MiniMax | 1064 | 13 | -13/+13 |
+| 74eeddb9-9c0b-4dbc-b188-27f91a811bd3 | Qwen-Image-2.1-Pro | qwen-image-2-1-pro | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1057 | 11 | -11/+11 |
 | dea37206-747e-49f3-8bed-6541ca505d03 | Qwen-Image-2.1 | qwen-image-2-1 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1046 | 11 | -11/+11 |
-| e23a6328-1441-4633-b53c-bb2c40c5a647 | MAI-Image-2.5-Flash | mai-image-2-5-flash | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1038 | 11 | -11/+11 |
+| e23a6328-1441-4633-b53c-bb2c40c5a647 | MAI-Image-2.5-Flash | mai-image-2-5-flash | 4756ee95-5ddf-45e8-a9d1-075d0e5b5200 | Microsoft AI | 1039 | 11 | -11/+11 |
 | 2fcb2223-b343-48c5-b6ed-31bdc0e0678c | FLUX 3 Image Klein | flux-3-image-klein | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1037 | 11 | -11/+11 |
 | 5aa06cdc-2d14-44d2-ae75-cd1230bca9f7 | Fibo 2.0 | fibo-2-0 | 95c9bc82-f015-4ed4-8da0-4729f2d14f09 | Bria | 1036 | 11 | -11/+11 |
 | 4f4bff18-e48f-4f7f-aa6b-94e9a9a11b68 | Krea 2 Large | krea-2-large | da6aca5c-fe97-453a-b5cb-43de1ac7210b | Krea | 1035 | 9 | -9/+9 |
-| 16e22800-1485-4b5f-b28c-bf802ca160ac | Qwen Image 2.0 Pro (2026-04-22) | qwen-image-2-0-pro-alibaba-cloud-may-2026 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1033 | 11 | -11/+11 |
+| 16e22800-1485-4b5f-b28c-bf802ca160ac | Qwen Image 2.0 Pro (2026-04-22) | qwen-image-2-0-pro-alibaba-cloud-may-2026 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1033 | 10 | -10/+10 |
 | 08f19008-675e-4d70-98b2-49ad3178c1f0 | Seedream 4.5 | seedream-4-5 | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1030 | 11 | -11/+11 |
-| a71a9c1d-a20f-4237-8e36-8a58558e2edc | Luma UNI 1 Max | luma-uni-1-max | 09468924-69a9-499b-8dd6-d0bb4c05285d | Luma Labs | 1026 | 11 | -11/+11 |
 | c8a7698c-a595-476d-a56b-8b3ef4f239b7 | Wan 2.6 Image | wan_wan-2-6 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1026 | 11 | -11/+11 |
+| a71a9c1d-a20f-4237-8e36-8a58558e2edc | Luma UNI 1 Max | luma-uni-1-max | 09468924-69a9-499b-8dd6-d0bb4c05285d | Luma Labs | 1026 | 11 | -11/+11 |
 | 3c29418c-ff63-459d-9d78-b9cceea260ce | Qwen-Image-2.1-Turbo | qwen-image-2-1-turbo | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1025 | 11 | -11/+11 |
 | e633cd0c-68a3-4c73-a020-98e2d75a03a6 | Recraft V4.1 Utility | recraft-v4-1-utility | 02845eed-a64f-4ddd-af96-8409678c890a | Recraft | 1025 | 10 | -10/+10 |
 | e2201d15-3e29-48c6-89ba-e63ccf3dde15 | FLUX.2 [flex] | flux_flux-2--flex | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1024 | 10 | -10/+10 |
-| f625feda-2695-40cc-ba87-a5e65b914021 | Ideogram 4.0 (Quality) | ideogram-v4-quality | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 1024 | 10 | -10/+10 |
-| bcc5b88d-1bb0-45e6-9940-2f8b99567b40 | grok-imagine-image | grok-imagine-image | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1022 | 10 | -10/+10 |
+| f625feda-2695-40cc-ba87-a5e65b914021 | Ideogram 4.0 (Quality) | ideogram-v4-quality | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 1024 | 9 | -9/+9 |
+| bcc5b88d-1bb0-45e6-9940-2f8b99567b40 | grok-imagine-image | grok-imagine-image | a1e3ddcf-d3e4-44a5-9e8f-029a69850875 | SpaceXAI | 1023 | 10 | -10/+10 |
 | 1308be83-54a3-4284-880e-bd31996a9225 | HiDream-O1-Image-1.5 | hidream-o1-image-1-5 | 040f2c41-5df4-4708-8c77-6a2030be2539 | HiDream | 1021 | 10 | -10/+10 |
 | 4ead8ffd-aa90-4fab-93f3-d3f4495657f8 | Recraft V4.1 Utility Pro | recraft-v4-1-utility-pro | 02845eed-a64f-4ddd-af96-8409678c890a | Recraft | 1020 | 9 | -9/+9 |
-| 6a398b55-7f36-4039-bbbf-2045ef8ab525 | FLUX.2 [max] | black_forest_labs_flux-2-max | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1019 | 10 | -10/+10 |
+| 6a398b55-7f36-4039-bbbf-2045ef8ab525 | FLUX.2 [max] | black_forest_labs_flux-2-max | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1020 | 10 | -10/+10 |
 | b461c47d-a141-4f70-8ed1-c42f808ee44c | Krea 2 Medium Turbo | krea-2-medium-turbo | da6aca5c-fe97-453a-b5cb-43de1ac7210b | Krea | 1018 | 10 | -10/+10 |
-| 8358ca21-5c7b-48f2-9b26-a1a1fa770f46 | Ideogram 4.5 (High) | ideogram-v4-5-high | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 1017 | 13 | -13/+13 |
+| 8358ca21-5c7b-48f2-9b26-a1a1fa770f46 | Ideogram 4.5 (High) | ideogram-v4-5-high | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 1018 | 13 | -13/+13 |
 | d82c66de-d55a-4b6a-af16-f5bf808431cc | Seedream 5.0 Lite | seedream-5-0-lite | 2354746c-4775-4a06-b64d-0ba4137785b8 | ByteDance Seed | 1016 | 11 | -11/+11 |
 | caa670a4-e827-4a4b-84fb-2dd240205fe2 | Wan2.6 Text to Image | wan_wan-2-6-text-to-image-v2 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 1015 | 11 | -11/+11 |
-| 01ec8e55-dad9-4e6f-9036-e1da2a5226b6 | Krea 2 Medium | krea-2-medium | da6aca5c-fe97-453a-b5cb-43de1ac7210b | Krea | 1012 | 9 | -9/+9 |
-| a035e463-270c-4ad4-aa7e-d31509b300f7 | Ming-Image-0.1-Design | ming-image-0-1-design | 4df238a9-d4fd-4cf2-ab1e-d12956c41f9b | InclusionAI | 1002 | 9 | -9/+9 |
+| 01ec8e55-dad9-4e6f-9036-e1da2a5226b6 | Krea 2 Medium | krea-2-medium | da6aca5c-fe97-453a-b5cb-43de1ac7210b | Krea | 1013 | 9 | -9/+9 |
+| a035e463-270c-4ad4-aa7e-d31509b300f7 | Ming-Image-0.1-Design | ming-image-0-1-design | 4df238a9-d4fd-4cf2-ab1e-d12956c41f9b | InclusionAI | 1003 | 9 | -9/+9 |
 | 18874791-11a3-4cb7-bc0e-6ca10138eec7 | FLUX.2 [pro] | flux_flux-2--pro | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1002 | 10 | -10/+10 |
-| ffb60b61-95c2-414d-a4d1-7070e2daad59 | Ideogram 4.0 | ideogram-v4 | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 1001 | 10 | -10/+10 |
+| ffb60b61-95c2-414d-a4d1-7070e2daad59 | Ideogram 4.0 | ideogram-v4 | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 1001 | 9 | -9/+9 |
 | df44f7b5-8035-4a99-a0bb-ff22149d0464 | FLUX.2 [dev] | flux_flux-2--dev | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 1000 | 0 | -0/+0 |
-| db7a9087-0b50-41f8-ac41-fb48db3aa459 | FLUX.2 [dev] Turbo | fal_flux-2-dev-turbo | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 999 | 10 | -10/+10 |
+| db7a9087-0b50-41f8-ac41-fb48db3aa459 | FLUX.2 [dev] Turbo | fal_flux-2-dev-turbo | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 1000 | 10 | -10/+10 |
 | 6cd594e7-1871-45e2-a33d-dc73fd4aac11 | Luma UNI 1 | luma-uni-1 | 09468924-69a9-499b-8dd6-d0bb4c05285d | Luma Labs | 997 | 11 | -11/+11 |
-| 3ab1625b-0838-4314-a684-3d34328dfe65 | Cosmos3-Super-Text2Image (agentic) | cosmos3-super-text2image-agentic | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | 996 | 9 | -9/+9 |
-| fe1a6e08-b922-4996-b029-4601b8248806 | P-Image-Ideogram (Very High) | p-image-ideogram-very-high | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 993 | 13 | -13/+13 |
+| 3ab1625b-0838-4314-a684-3d34328dfe65 | Cosmos3-Super-Text2Image (agentic) | cosmos3-super-text2image-agentic | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | 997 | 9 | -9/+9 |
+| fe1a6e08-b922-4996-b029-4601b8248806 | P-Image-Ideogram (Very High) | p-image-ideogram-very-high | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 994 | 13 | -13/+13 |
 | 9a73193a-8830-4fa8-98f4-0230cd749914 | P-Image-Ideogram (High) | p-image-ideogram-high | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 993 | 12 | -12/+12 |
-| 7795ac1e-7098-4dc0-9507-cfa8478cda6d | Wan 2.7 | wan-2-7 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 989 | 11 | -11/+11 |
+| 7795ac1e-7098-4dc0-9507-cfa8478cda6d | Wan 2.7 | wan-2-7 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 990 | 11 | -11/+11 |
 | 59b0cb98-b550-40f1-b863-a2daca08ab81 | Qwen Image 2.0 (2026-03-03) | qwen-image-2-0-alibaba-cloud-may-2026 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 989 | 13 | -13/+13 |
-| ead01c00-8518-4f8d-8033-76fcaef910fd | Nano Banana (Gemini 2.5 Flash Image) | google_gemini-2-5-flash | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 986 | 11 | -11/+11 |
-| 498395f7-5cde-4443-9f05-1dfc164caa6f | Cosmos3-Super-Text2Image | cosmos3-super-text2image | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | 986 | 10 | -10/+10 |
+| ead01c00-8518-4f8d-8033-76fcaef910fd | Nano Banana (Gemini 2.5 Flash Image) | google_gemini-2-5-flash | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 987 | 11 | -11/+11 |
+| 498395f7-5cde-4443-9f05-1dfc164caa6f | Cosmos3-Super-Text2Image | cosmos3-super-text2image | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | 986 | 9 | -9/+9 |
 | c1843eeb-10df-475b-b966-b3d2f203903f | Ideogram 4.6 (High) | ideogram-4-6 | a8b2ac11-1f36-44cb-9e88-383c4e0d749f | Ideogram | 985 | 12 | -12/+12 |
+| d587cfaa-e0f2-495c-a012-5f1cfcdf5c09 | Wan 2.7 Pro | wan-2-7-pro | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 984 | 11 | -11/+11 |
 | 740929c5-09b6-4a81-b98e-00e903e27d84 | Ideogram 4.0 Instant | ideogram-v4-instant | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 983 | 11 | -11/+11 |
-| d587cfaa-e0f2-495c-a012-5f1cfcdf5c09 | Wan 2.7 Pro | wan-2-7-pro | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 983 | 11 | -11/+11 |
 | 16ecb9ee-9d8d-4151-a9f6-e6ef2aa12d26 | Ideogram 4.0 Fast (Quality) | ideogram-v4-fast-quality | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 983 | 11 | -11/+11 |
 | 0413f436-9aa3-4f92-aa34-9432841c1830 | FLUX.2 [dev] Flash | fal_flux-2-dev-flash | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 981 | 11 | -11/+11 |
 | 5eb8a48a-334c-4770-b722-3bf5a1842c12 | HiDream-O1-Image | hidream-o1-image | 040f2c41-5df4-4708-8c77-6a2030be2539 | HiDream | 979 | 9 | -9/+9 |
-| d74e176c-b2ca-4132-b641-fc4932c2314d | P-Image-Ideogram (Medium) | p-image-ideogram-medium | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 975 | 12 | -12/+12 |
-| a972f679-3043-42fd-a8d2-a866b5acb516 | Cosmos3-Super-Text2Image-4Step | cosmos3-super-text2image-4step | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | 971 | 10 | -10/+10 |
+| d74e176c-b2ca-4132-b641-fc4932c2314d | P-Image-Ideogram (Medium) | p-image-ideogram-medium | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 976 | 12 | -12/+12 |
+| a972f679-3043-42fd-a8d2-a866b5acb516 | Cosmos3-Super-Text2Image-4Step | cosmos3-super-text2image-4step | 0c303112-430d-4367-a484-51defaa2e166 | NVIDIA | 972 | 10 | -10/+10 |
 | ac3abb25-ef1d-43be-967e-9cd48d9d786a | HunyuanImage 3.5 (Preview) | hunyuanimage-3-5-preview | a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826 | Tencent | 971 | 11 | -11/+11 |
-| a7537dba-f8c0-4e26-9693-c593a69a3db8 | Ideogram 4.0 Fast | ideogram-v4-fast | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 964 | 11 | -11/+11 |
-| d5a99ffc-7fb6-48c3-8543-75c4c07706f0 | P-Image-Ideogram (Low) | p-image-ideogram-low | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 962 | 12 | -12/+12 |
+| a7537dba-f8c0-4e26-9693-c593a69a3db8 | Ideogram 4.0 Fast | ideogram-v4-fast | d3f67dc4-ba4d-4103-ba79-ee321ca99b40 | Fal | 965 | 11 | -11/+11 |
+| d5a99ffc-7fb6-48c3-8543-75c4c07706f0 | P-Image-Ideogram (Low) | p-image-ideogram-low | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 963 | 12 | -12/+12 |
 | 2106ec2e-158c-4978-82e0-9049e3d8d90f | Recraft V4.1 Flash | recraft-v4-1-flash | 02845eed-a64f-4ddd-af96-8409678c890a | Recraft | 949 | 11 | -11/+11 |
-| d48735c9-9f0f-45b6-ad45-cc03eec252c8 | Z-Image Turbo | alibaba_z-image-turbo | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 934 | 10 | -10/+10 |
-| 3a03722d-32c0-44f3-adde-188c51b639f1 | FLUX.2 [klein] 9B | flux_flux-2-klein-9b | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 928 | 10 | -10/+10 |
+| d48735c9-9f0f-45b6-ad45-cc03eec252c8 | Z-Image Turbo | alibaba_z-image-turbo | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 935 | 10 | -10/+10 |
+| 3a03722d-32c0-44f3-adde-188c51b639f1 | FLUX.2 [klein] 9B | flux_flux-2-klein-9b | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 929 | 10 | -10/+10 |
 | e2fa2f78-4a0c-4e2f-b3cf-53d213a18872 | P-Image-Ideogram (Very Low) | p-image-ideogram-very-low | a98e0396-4ef1-4a39-bb12-b004c7590bee | Pruna AI | 913 | 13 | -13/+13 |
-| f703abde-dd2d-4d74-8c2e-32f15528eda6 | ADM 3 Cloud (Image) | adm-3-cloud-image | a6e9b0b5-766c-4bb1-a72c-e1d6d66b9e81 | Apple | 912 | 14 | -14/+14 |
+| f703abde-dd2d-4d74-8c2e-32f15528eda6 | ADM 3 Cloud (Image) | adm-3-cloud-image | a6e9b0b5-766c-4bb1-a72c-e1d6d66b9e81 | Apple | 913 | 14 | -14/+14 |
 | a7ce8a95-072f-4ca2-b574-35400c21d005 | Qwen Image | qwen-image | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | 910 | 15 | -15/+15 |
 | 6443510e-aedc-423b-9a16-478534b16269 | FLUX.2 [klein] 4B | flux_flux-2-klein-4b | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 835 | 12 | -12/+12 |
-| 42f6daca-7146-4620-8977-d190d7fac51a | FLUX.1 [dev] | flux-1-dev | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 810 | 25 | -25/+25 |
+| 42f6daca-7146-4620-8977-d190d7fac51a | FLUX.1 [dev] | flux-1-dev | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 812 | 24 | -24/+24 |
 | d77cfc0a-2fa1-4f8e-9f7f-a666b348b1e9 | FLUX.1 [schnell] | flux-1-schnell | d427ad30-eba3-4945-857a-4eb0ead82e87 | Black Forest Labs | 743 | 17 | -17/+17 |
 
 ---

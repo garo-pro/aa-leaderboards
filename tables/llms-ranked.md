@@ -2,7 +2,7 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-- Fetched at: 2026-12-23T12:17:37.934377+00:00
+- Fetched at: 2026-12-24T12:26:13.369459+00:00
 - Model count: 47
 
 Models with an Intelligence Index, sorted by it. Variants of the same model (effort levels) are collapsed to the highest-scoring one.
@@ -21,29 +21,29 @@ Models with an Intelligence Index, sorted by it. Variants of the same model (eff
 | 8 | Claude Opus 5.5 (Max, Default Fallback) | Anthropic | 55 |  |  | 4 | 20 |  | 2026-09-22 |
 | 9 | GPT-6.2 Sol (Max) | OpenAI | 54 |  |  | 2 | 10 |  | 2026-11-17 |
 | 10 | Claude Sonnet 5.5 (Max, Default Fallback) | Anthropic | 52 |  |  | 2 | 10 |  | 2026-09-28 |
-| 11 | Gemini 4 Hydrogen (Xhigh) | Google | 50 |  |  | 1.5 | 7.5 |  | 2026-11-12 |
+| 11 | Gemini 4 Hydrogen (Xhigh) | Google | 51 |  |  | 1.5 | 7.5 |  | 2026-11-12 |
 | 12 | GPT-6.1 Terra (Max) | OpenAI | 47 |  |  | 1 | 5 |  | 2026-10-26 |
 | 13 | Muse Wonder Full (Max) | Meta | 46 |  |  |  |  |  | 2026-10-12 |
-| 14 | MiniMax-M4 (Max) | MiniMax | 43 |  |  | 0.8 | 3.1 |  | 2026-12-03 |
-| 15 | Kimi K3.1 Pro (Max) | Kimi | 43 |  |  | 2 | 10 |  | 2026-10-23 |
-| 16 | Kimi K3.2 Flash (Max) | Kimi | 43 |  |  | 0.3 | 1.2 |  | 2026-12-21 |
+| 14 | Kimi K3.2 Flash (Max) | Kimi | 44 |  |  | 0.3 | 1.2 |  | 2026-12-21 |
+| 15 | MiniMax-M4 (Max) | MiniMax | 43 |  |  | 0.8 | 3.1 |  | 2026-12-03 |
+| 16 | Kimi K3.1 Pro (Max) | Kimi | 43 |  |  | 2 | 10 |  | 2026-10-23 |
 | 17 | Muse Wonder (Max) | Meta | 40 |  |  | 4 | 20 |  | 2026-10-12 |
-| 18 | Qwen4 Max | Alibaba | 39 |  |  | 1.5 | 4.5 |  | 2026-11-16 |
-| 19 | DeepSeek V4.1 Flash 1214 (Max) | DeepSeek | 38 |  |  | 0.3 | 1.2 |  | 2026-12-14 |
-| 20 | Muse Ember 1.1 (Max) | Meta | 37 |  |  | 0.07 | 0.35 |  | 2026-12-08 |
-| 21 | GLM-5.4 (Max) | Z.ai | 37 |  |  | 1.4 | 4.4 |  | 2026-12-02 |
-| 22 | Mistral 5 Flash (Max) | Mistral | 37 |  |  | 0.21 | 0.6 |  | 2026-12-17 |
-| 23 | SubQ Savant 1.5 | Subquadratic | 37 |  |  | 0.1 | 0.5 |  | 2026-12-21 |
-| 24 | Step 5 | StepFun | 36 |  |  | 1 | 2.7 |  | 2026-11-30 |
+| 18 | DeepSeek V4.1 Flash 1214 (Max) | DeepSeek | 40 |  |  | 0.3 | 1.2 |  | 2026-12-14 |
+| 19 | Qwen4 Max | Alibaba | 39 |  |  | 1.5 | 4.5 |  | 2026-11-16 |
+| 20 | SubQ Savant 1.5 | Subquadratic | 38 |  |  | 0.1 | 0.5 |  | 2026-12-21 |
+| 21 | Muse Ember 1.1 (Max) | Meta | 37 |  |  | 0.07 | 0.35 |  | 2026-12-08 |
+| 22 | Step 5 | StepFun | 37 |  |  | 1 | 2.7 |  | 2026-11-30 |
+| 23 | GLM-5.4 (Max) | Z.ai | 37 |  |  | 1.4 | 4.4 |  | 2026-12-02 |
+| 24 | Mistral 5 Flash (Max) | Mistral | 37 |  |  | 0.21 | 0.6 |  | 2026-12-17 |
 | 25 | Amazon Ergo | Amazon | 35 |  |  | 1 | 3 |  | 2026-12-01 |
 | 26 | Claude Haiku 5.5 (Max) | Anthropic | 34 |  |  | 0.1 | 0.5 |  | 2026-10-07 |
-| 27 | Grok 4.7 (Xhigh) | SpaceXAI | 34 |  |  | 2 | 6 |  | 2026-09-21 |
-| 28 | Mistral 5 Nano (Max) | Mistral | 33 |  |  | 0.1 | 0.3 |  | 2026-12-17 |
+| 27 | Grok 4.7 (High) | SpaceXAI | 34 |  |  | 2 | 6 |  | 2026-09-21 |
+| 28 | Mistral 5 Nano (Max) | Mistral | 34 |  |  | 0.1 | 0.3 |  | 2026-12-17 |
 | 29 | Tencent Hy4 | Tencent | 32 |  |  | 0.83 | 2.5 |  | 2026-11-03 |
 | 30 | Muse Glimmer 1.5 (Xhigh) | Meta | 31 |  |  | 0.3 | 1.2 |  | 2026-12-18 |
 | 31 | DeepSeek V4.1 Flash 1017 (Max) | DeepSeek | 31 |  |  | 0.3 | 1.2 |  | 2026-10-17 |
-| 32 | ERNIE 5.5 Flash Preview | Baidu | 29 |  |  | 0.28 | 1.13 |  | 2026-11-23 |
-| 33 | Ling 3.2 Flash | InclusionAI | 29 |  |  | 0.3 | 0.9 |  | 2026-12-05 |
+| 32 | Ling 3.2 Flash | InclusionAI | 30 |  |  | 0.3 | 0.9 |  | 2026-12-05 |
+| 33 | ERNIE 5.5 Flash Preview | Baidu | 29 |  |  | 0.28 | 1.13 |  | 2026-11-23 |
 | 34 | Inkling 2 Small | Thinking Machines | 28 |  |  | 0.3 | 1 |  | 2026-11-05 |
 | 35 | MiMo-V2.6-Pro | Xiaomi | 27 |  |  | 0.43 | 0.87 |  | 2026-09-21 |
 | 36 | GLM-5.3-Flash (Max) | Z.ai | 26 |  |  | 0.15 | 0.5 |  | 2026-08-26 |

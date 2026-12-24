@@ -3,7 +3,7 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free](https://artificialanalysis.ai/api/v2/media/text-to-speech/models/free)
-- Fetched at: 2026-12-23T12:17:37.934377+00:00
+- Fetched at: 2026-12-24T12:26:13.369459+00:00
 - Model count: 113
 
 > Generated from `internal/text-to-speech.json` by `scripts/render_tables.py`. Do not edit by hand.
@@ -18,9 +18,9 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 2b4a0975-2444-413e-a68d-8085651556b5 | MOSS-TTS-2.0-Pro-Preview | moss-tts-2-0-pro-preview | e29a151f-9037-4b84-88c9-cd551a0cc92f | MOSS AI | 1311 | 16 | -16/+16 |
 | 115a5db6-9345-48df-a046-918f3126f8f6 | StepAudio 3 TTS | stepaudio-3-tts | ce2e2e8b-7a22-4020-98ec-8ef71000dd42 | StepFun | 1308 | 14 | -14/+14 |
 | f65ccaf3-a765-4f09-9813-acbac77de69e | Simba 3.5 | simba-3-5 | 237d1944-ea14-43ed-82e6-3ab69698c9b4 | SpeechifyAI | 1300 | 14 | -14/+14 |
+| ea2dcac4-5e02-470c-a0ab-04253f86746b | Lightning V3.1 Pro (Oct 2026) | lightning-v3-1-pro-oct-2026 | 000cfce6-a1fa-478d-a83c-16a4928d91cf | Smallest.ai | 1299 | 16 | -16/+16 |
 | d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be | Sonic 3.6 | sonic-3-6 | 1fa5b287-d75e-4268-a1c1-c04c0a9e512a | Cartesia | 1298 | 12 | -12/+12 |
 | e4a3c98a-0ac3-4039-a189-a820368ec76c | Gemini 3.8 Flash TTS | gemini-3-8-flash-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1289 | 11 | -11/+11 |
-| 7cb7b052-fd60-41ca-b718-b298f4ebf5a0 | Lightning V3.1 Pro (Oct 2026) | lightning-v3-1-pro-oct-2026 | 000cfce6-a1fa-478d-a83c-16a4928d91cf | Smallest.ai | 1282 | 13 | -13/+13 |
 | 93cb64af-01fd-4f98-bec7-4f70c6c07abb | Fish Audio Drama 3 | drama3 | b28a9155-95e8-460a-82fe-8271e5f2bc77 | Fish Audio | 1281 | 14 | -14/+14 |
 | 359b0666-ac70-4eb2-9804-c2bd02e06f9a | Realtime TTS-2 | realtime-tts-2 | 3aab6d2e-04b0-43ee-996f-d8ef76ac3232 | Inworld | 1277 | 12 | -12/+12 |
 | 0bacd380-cb3b-4fc9-956d-dd50711ba8bf | Gemini 3.8 Flash-Lite TTS | gemini-3-8-flash-lite-tts | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | 1269 | 11 | -11/+11 |
