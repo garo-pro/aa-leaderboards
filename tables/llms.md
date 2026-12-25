@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-24T12:26:13.369459+00:00
-- Model count: 826
+- Fetched at: 2026-12-25T12:11:57.166838+00:00
+- Model count: 827
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -428,6 +428,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 7a7b52f6-fdef-4dae-9203-58c710ccc81d | Mistral Saba | mistral-saba | 2025-02-17 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 7ae943a9-9310-4472-a834-c61f0ab68485 | Qwen3 Max | qwen3-max | 2025-09-23 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 7b269763-ecc0-41ef-aa29-47ef632ac065 | Gemini 2.0 Flash-Lite (Feb '25) | gemini-2-0-flash-lite-001 | 2025-02-25 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 7bae97a8-99a8-4927-ba6c-5a81c4e8fc39 | dfs-flash1 | dfs-flash1 | 2026-12-22 | 70a572e4-db38-49b2-a9d3-facd0be40679 | depthfirst | #7366FF |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 7c045ca0-b331-488d-af31-df0fd331dfd1 | Mistral Small (Sep '24) | mistral-small | 2024-09-17 | b5c0639a-cc9c-443b-a07e-bae6b7088933 | Mistral | #f32e02 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 7c4d1e30-6ecb-46cf-880c-41446d7b51f1 | GPT-5.6 Sol (Non-reasoning) | gpt-5-6-sol-non-reasoning | 2026-07-09 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 5 | 30 | 0.5 | 6.25 |  |  |  |  |  |  |
 | 7c667f2d-0149-4eb1-864c-7e66c166ad88 | Gemini 4 Neon (Xhigh) | gemini-4-neon | 2026-11-18 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 | 59 |  |  | 66 | 68 | 66 | 62 | 64 | 64 |  | 3 | 15 | 0.15 | 3 |  |  |  |  | 7699.74 | 7.54 |
