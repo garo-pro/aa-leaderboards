@@ -2,9 +2,9 @@
 
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
-Snapshot fetched at: 2026-12-25T12:11:57.166838+00:00
+Snapshot fetched at: 2026-12-26T11:40:03.300117+00:00
 - Provider count: 124
-- Model count: 1187
+- Model count: 1188
 
 > Generated from `internal/*.json` by `scripts/render_by_provider.py`. Do not edit by hand.
 
@@ -876,7 +876,7 @@ Model count: 2
 
 ## InclusionAI
 
-Model count: 19
+Model count: 20
 
 | endpoint | id | name | slug | release_date | creator.color | evaluations.artificial_analysis_intelligence_index | evaluations.artificial_analysis_coding_index | evaluations.artificial_analysis_agentic_index | evaluations.artificial_analysis_finance_and_accounting_index | evaluations.artificial_analysis_strategy_and_ops_index | evaluations.artificial_analysis_legal_index | evaluations.artificial_analysis_healthcare_and_medical_index | evaluations.artificial_analysis_engineering_index | evaluations.artificial_analysis_economics_index | intelligence_index_cost | pricing.price_1m_input_tokens | pricing.price_1m_output_tokens | pricing.price_1m_cache_hit_tokens | pricing.price_1m_cache_write_tokens | performance.median_output_tokens_per_second | performance.median_time_to_first_token_seconds | performance.median_time_to_first_answer_token_seconds | performance.median_end_to_end_response_time_seconds | intelligence_index_cost.total_cost | intelligence_index_cost.cost_per_task.total_cost | elo | ci_95 | ci95_range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -891,6 +891,7 @@ Model count: 19
 | LLM Leaderboard | 7658b3fe-bf11-42c1-a82b-05166eae1755 | Ling 3.2 Flash | ling-3-2-flash | 2026-12-05 | #4fb5ff | 30 |  |  | 44 | 46 | 38 | 36 | 34 | 41 |  | 0.3 | 0.9 | 0.06 |  |  |  |  |  | 2415.41 | 4.06 |  |  |  |
 | LLM Leaderboard | 7eaf926c-5f39-4e58-ae50-c38b5fc630fc | Ling 3.0 Tiny | ling-3-0-tiny | 2026-08-06 | #4fb5ff |  |  |  |  |  |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 882a5da3-94ca-4602-8693-c45970df17e2 | Ling-flash-2.0 | ling-flash-2-0 | 2025-09-17 | #4fb5ff |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.57 |  |  |  |  |  |  |  |  |  |  |  |
+| LLM Leaderboard | 883e83b3-b4f0-4045-9f0b-5a98405cb38e | Ling 3.3 Flash | ling-3-3-flash | 2026-12-25 | #4fb5ff | 41 |  |  | 54 | 57 | 45 |  | 46 | 50 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | 91f3a4c8-b000-4513-942c-bfe283375c35 | Ling 2.6 Flash | ling-2-6-flash | 2026-04-21 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | a29e66d6-1c3c-456a-8770-59ee3845b35d | Ring-1T | ring-1t | 2025-10-13 | #4fb5ff |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | LLM Leaderboard | a6043b9b-628a-4a76-a021-2834e0627d05 | Ling 3.1 Flash | ling-3-1-flash-1001 | 2026-10-01 | #4fb5ff |  |  |  |  |  |  |  |  |  |  | 0.3 | 0.9 | 0.06 |  |  |  |  |  |  |  |  |  |  |

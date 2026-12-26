@@ -5,8 +5,8 @@
     "source_url": "https://artificialanalysis.ai/api/v2/language/models/free",
     "source_description": "LLM leaderboard (Free tier)",
     "parser_version": "official-api-v1",
-    "model_count": 827,
-    "fetched_at": "2026-12-25T12:11:57.166838+00:00"
+    "model_count": 828,
+    "fetched_at": "2026-12-26T11:40:03.300117+00:00"
   },
   "models": [
     {
@@ -16359,6 +16359,41 @@
       "pricing": {
         "price_1m_input_tokens": 0.14,
         "price_1m_output_tokens": 0.57,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      }
+    },
+    {
+      "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+      "name": "Ling 3.3 Flash",
+      "slug": "ling-3-3-flash",
+      "release_date": "2026-12-25",
+      "creator": {
+        "id": "4df238a9-d4fd-4cf2-ab1e-d12956c41f9b",
+        "name": "InclusionAI",
+        "color": "#4fb5ff"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 41,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 54,
+        "artificial_analysis_strategy_and_ops_index": 57,
+        "artificial_analysis_legal_index": 45,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 46,
+        "artificial_analysis_economics_index": 50
+      },
+      "intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },

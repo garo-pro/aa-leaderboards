@@ -3,8 +3,8 @@
 Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data API](https://artificialanalysis.ai/data-api).
 
 - Source: [https://artificialanalysis.ai/api/v2/language/models/free](https://artificialanalysis.ai/api/v2/language/models/free)
-- Fetched at: 2026-12-25T12:11:57.166838+00:00
-- Model count: 827
+- Fetched at: 2026-12-26T11:40:03.300117+00:00
+- Model count: 828
 
 > Generated from `internal/llms.json` by `scripts/render_tables.py`. Do not edit by hand.
 
@@ -469,6 +469,7 @@ Data by [Artificial Analysis](https://artificialanalysis.ai/), via their [Data A
 | 877fdfc9-2026-477a-af96-e4fd602c0131 | Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning) | gemini-2-5-flash-preview-09-2025 | 2025-09-25 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 8823351e-8232-4c9c-8a1d-cd2c1d2c1196 | QwQ 32B-Preview | QwQ-32B-Preview | 2024-11-27 | d874d370-74d3-4fa0-ba00-5272f92f946b | Alibaba | #ff7018 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 882a5da3-94ca-4602-8693-c45970df17e2 | Ling-flash-2.0 | ling-flash-2-0 | 2025-09-17 | 4df238a9-d4fd-4cf2-ab1e-d12956c41f9b | InclusionAI | #4fb5ff |  |  |  |  |  |  |  |  |  |  | 0.14 | 0.57 |  |  |  |  |  |  |  |  |
+| 883e83b3-b4f0-4045-9f0b-5a98405cb38e | Ling 3.3 Flash | ling-3-3-flash | 2026-12-25 | 4df238a9-d4fd-4cf2-ab1e-d12956c41f9b | InclusionAI | #4fb5ff | 41 |  |  | 54 | 57 | 45 |  | 46 | 50 |  |  |  |  |  |  |  |  |  |  |  |
 | 8869f28a-a6ff-487f-8d32-93fe335fdda5 | GPT-5.4 nano (Medium) | gpt-5-4-nano-medium | 2026-03-17 | e67e56e3-15cd-43db-b679-da4660a69f41 | OpenAI | #1f1f1f |  |  |  |  |  |  |  |  |  |  | 0.2 | 1.25 | 0.02 |  |  |  |  |  |  |  |
 | 88c68c50-03c1-458a-9292-bd398c27adc5 | Gemini 4 Hydrogen (Low) | gemini-4-hydrogen-low | 2026-11-12 | faddc6d9-2c14-445f-9b28-56726f59c793 | Google | #34A853 | 22 |  |  | 40 | 39 | 41 | 35 | 32 | 39 |  | 1.5 | 7.5 | 0.075 |  |  |  |  |  | 306.53 | 0.41 |
 | 891bcdf2-8dd2-4dc3-829b-d963fde25876 | Apertus 8B Instruct | apertus-8b-instruct | 2025-09-02 | fd857f01-736c-46f7-92f0-09490f4bbc8b | Swiss AI Initiative | #bee9fa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
